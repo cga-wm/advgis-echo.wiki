@@ -1,4 +1,4 @@
-# Weekly Report
+# A Log of Weekly Activities
 
 ### 09 August
 This week, I began updating the GitHub resources for the Fall 2021 semester.
