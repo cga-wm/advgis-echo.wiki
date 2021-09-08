@@ -1,4 +1,4 @@
-# 1. September 9/6-9/10
+# 1. Week 2: September 9/6-9/10
 * created my own master checklist and started filling out the tasks I have completed (many of which are listed below).
 * set up my Github and AGOL accounts with a picture and bio. 
   * accepted invitations to join the relevant groups.
