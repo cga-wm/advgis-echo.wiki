@@ -1,5 +1,11 @@
-#September 9/6-9/10
-*created my own master checklist and started filling out the tasks I have completed so far here#21.
-*set up my Github and AGOL accounts
+# September 9/6-9/10
+* created my own master checklist and started filling out the tasks I have completed (many of which are listed below).
+* set up my Github and AGOL accounts with a picture and bio. 
+  * accepted invitations to join the relevant groups.
+* reviewed the Performance Accomplishments google doc and made my own copy.
+* joined Groupme.
+* signed up for discussion posts this semester. 
+* I would like my focus to be programming as that is an area of weakness in my ArcGIS skillset.
+
 
 
