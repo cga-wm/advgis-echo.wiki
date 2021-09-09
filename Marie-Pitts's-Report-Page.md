@@ -1,5 +1,5 @@
 # A Log of Weekly Activities  
-
+----------
 
 ### [](https://github.com/cga-wm/advgis-echo/wiki/Marie-Pitts's-Report-Page#27-September)09 September
 
@@ -11,7 +11,7 @@ Attempt to use the Wiki as a means for creating and maintaining the weekly repor
 
 ----------
 
-## *I am keeping the text below for future reference.*
+# *I am keeping the text below for future reference.*
 
 1 hour
 
