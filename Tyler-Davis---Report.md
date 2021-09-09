@@ -13,8 +13,11 @@
 - [x] Review how to create work logs.
 - [ ] Take time for the class to introduce themselves and think about their consultancies.
 - [x] Demo markdown
+- [ ] Check out this great video: [YouTube](https://youtu.be/zTMKtG0vYJU)
 
 ![Image of a globe.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Blank_globe.svg/240px-Blank_globe.svg.png)
+
+
 
 ---
 
