@@ -27,7 +27,7 @@ Other Tasks
 
 ----------
 
-### [](https://github.com/cga-wm/advgis-echo/wiki/Tyler-Davis---Report#09-august)09 August
+### [](https://github.com/cga-wm/advgis-echo/wiki/Tyler-Davis---Report#27-august)09 August
 
 This week, I began updating the GitHub resources for the Fall 2021 semester.
 
