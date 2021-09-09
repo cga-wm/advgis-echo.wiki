@@ -7,3 +7,9 @@ This week we only had one class on the second day of classes. I went over the sy
 
 ### Week 2 (9/7, 9/9)
 This week I focused on getting everything organized for the course. I set up [my master checklist](https://github.com/cga-wm/advgis-echo/issues/9), created this page, signed up for the weekly topics. Again most of my work this week was done in class this week, probably closer to an hour and a half.
+***
+
+###Week 3 (9/14, 9/16)
+amt of time
+* task 1
+* task 2
