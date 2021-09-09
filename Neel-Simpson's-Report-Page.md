@@ -1,3 +1,16 @@
-# Here is where I'll write my weekly reports for GIS 420.
+# Neel's weekly reports for GIS 420.
 
-### Week 2 (06-10 August)
+### Week 2 (06-10 September)
+### Week 3 (13-17 September)
+### Week 4 (20-24 September)
+### Week 5 (27 September- 01 October)
+### Week 6 (04 October-08 October)
+### Week 7 (11 October-15 October)
+### Week 8 (18 October-22 October)
+### Week 9 (25 October-29 October)
+### Week 10 (01 November-05 November)
+### Week 11 (08 November-12 November)
+### Week 12 (15 November-19 November)
+### Week 13 (22 November-26 November)
+### Week 14 (29 November- 03 December)
+### Week 15 (06 December- 10 December)
