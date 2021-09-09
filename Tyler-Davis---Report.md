@@ -9,7 +9,7 @@
 
 **Looking Ahead**
 
-- [ ] Review how to create work logs.
+- [x] Review how to create work logs.
 - [ ] Take time for the class to introduce themselves and think about their consulancies.
 
 ### 09 August
