@@ -1,0 +1,1 @@
+Here is where I'll write my weekly reports for GIS 420.
