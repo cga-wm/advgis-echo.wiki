@@ -1,6 +1,6 @@
 # A Log of Weekly Activities
 
-### Week 2 | 09 September
+### Week 2 | 09 Sep
 
 1 hour 20 minutes - Thu
 
@@ -34,10 +34,15 @@
 Image of a globe
 :   ![Image of a globe.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Blank_globe.svg/240px-Blank_globe.svg.png)
 
+---
+
+### Week 1 | 02 Sep
+
+**The Ice-Breaker Challenge** (1 hour 20 min)
 
 ---
 
-### Pre-Semester | 09 August
+### Pre-Semester | 09 Aug
 This week, I began updating the GitHub resources for the Fall 2021 semester.
 
 * Create new repository (`advgis-echo`)
