@@ -8,5 +8,5 @@ This week, I began looking at GitHub and got started on the Master Checklist.
 * reviewed the syllabus
 * updated by AGOL and GitHub account
 * joined the GroupMe
-* created my own issue for the Master Checklist
+* created my own issue for the [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/11)
 * signed up for my [weekly topics](https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit#gid=1329632067)
