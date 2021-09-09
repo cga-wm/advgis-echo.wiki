@@ -1,4 +1,5 @@
 # Week 1 - 9/2
+This week we had our first day of class where we all participated in a ice breaker activity
 * Completed the icebreaker challenge!
 # Week 2 - 9/6-9/10
 This week I began working through the Getting Stared section of the Master Checklist and generally getting organized for the class:
