@@ -1,5 +1,21 @@
-# Week 1 Report
-In Week 1, I took part in the icebreaker challenge in order to re-familiarize myself with the basics of ArcGIS. I gained valuable experience working with a team to solve real world problems as a result of undertaking this task. I helped collect the initial research for the icebreaker challenge, finding coordinates for the Mauna Loa volcano as well as lava hazard zones on the island of Hawaii, and also began to write the report before we ran out of time to complete the project. I spent roughly one hour preparing for and carrying out the work as a part of this challenge.
+## Week 1 Report
+Week 1 was mainly spent re-familiarizing myself with the basics of ArcGIS.
 
-# Week 2 Report
+* Took part in the Icebreaker Challenge representing the Blue Team. 
+* Gained valuable experience working with a team to solve real world problems. 
+* Helped collect the initial research for the Icebreaker Challenge.
+* Found coordinates for the Mauna Loa volcano as well as lava hazard zones on the island of Hawaii.
+* Began to write the Icebreaker Challenge report before we ran out of time to complete the project. 
+* Spent roughly one hour preparing for and carrying out the work as a part of the Icebreaker Challenge.
+* Spent 30 minutes discussing class expectations.
+
+## Week 2 Report
 Week 2 was mainly spent becoming familiar with the structure of the class.
+* Reviewed the syllabus for the class.
+* Set up my GitHub account to prepare for the upcoming semester.
+* Created my own copy of the master checklist to track my personal progress.
+* Created personal report page in the repository wiki.
+* Joined the class GroupMe chat.
+* Logged into ArcGIS and updated my personal profile.
+* Signed up for future weekly topics.
+* Spent roughly three hours accomplishing the above tasks.
