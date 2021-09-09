@@ -1,5 +1,17 @@
 # A Log of Weekly Activities
 
+### 09 September
+
+- We began by looking over the syllabus. (30 min)
+- Then we looked at GitHub. (30 min)
+- Answered some questions. (20 min)
+- Then we ran out of time. _**To be continued on Thursday.**_
+
+**Looking Ahead**
+
+- [ ] Review how to create work logs.
+- [ ] Take time for the class to introduce themselves and think about their consulancies.
+
 ### 09 August
 This week, I began updating the GitHub resources for the Fall 2021 semester.
 
