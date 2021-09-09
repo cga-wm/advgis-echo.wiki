@@ -1,6 +1,6 @@
 # Log of Weekly Activities
 
-## Week 1 and 2
+## Weeks 1 and 2
 These weeks I set up personal profiles, pages, and checklists. I also signed up for semester long assignments.
 * Reviewed the Syllabus 
 * Attended Class
