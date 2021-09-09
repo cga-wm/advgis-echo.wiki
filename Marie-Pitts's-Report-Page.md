@@ -12,7 +12,7 @@ Attempt to use the Wiki as a means for creating and maintaining the weekly repor
 ----------
 *I am keeping the text below for future reference.*
 
-### Week 2 | 09 Sep
+Week 2 | 09 Sep
 
 1 hour 20 minutes - Thu
 
