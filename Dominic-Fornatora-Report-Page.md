@@ -1,7 +1,7 @@
 # A Log of Weekly Activities
 
 ## Week 1
-This week, I completed the Ice Breaker Challenge on the first day of class
+This week, I completed the Ice Breaker Challenge on the first day of class (1hr)
 ## Week 2
 This week, I began looking at GitHub and got started on the Master Checklist
 * reviewed the calendar
