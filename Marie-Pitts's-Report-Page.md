@@ -1,4 +1,4 @@
-# A Log of Weekly Activities
+# A Log of Weekly Activities  *This is currently copied from Davis's page to be edited by me later*
 
 ### [](https://github.com/cga-wm/advgis-echo/wiki/Tyler-Davis---Report#09-september)09 September
 
