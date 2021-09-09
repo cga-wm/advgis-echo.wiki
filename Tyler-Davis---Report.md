@@ -1,14 +1,22 @@
 # A Log of Weekly Activities
 
-### 09 September
+### Week 2 | 09 September
 
-1 hour
+1 hour 20 minutes - Thu
 
-- Researched my paper
-- Tried to find data
-- Texted my teammates
+- Review the weekly engagement: 
+    * discussion topics (sign up [here][dis_sign] and post them [here][dis_post]) and
+    * weekly work reports (this wiki)
 
-Other Tasks
+    Notice how GitHub uses markdown for both discussions and wiki. This is also true for the documentation in the special works project and how you will type information when using Notebooks. Markdown is a fairly universal syntax for web-based text editing and it's a good practice to start using it. There are additional resources linked in the master checklist.
+- Review navigating GitHub
+    * Our GitHub team is for discussions
+    * Our GitHub repo is for Code (e.g., special works project descriptions), Issues (e.g., master checklist), Wiki (i.e., weekly work reports)
+
+[dis_sign]: https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit?usp=sharing
+[dis_post]: https://github.com/orgs/cga-wm/teams/echo-squad
+
+1 hour 20 minutes - Tue
 
 - We began by looking over the syllabus. (30 min)
 - Then we looked at GitHub. (30 min)
@@ -17,19 +25,19 @@ Other Tasks
 
 **Looking Ahead**
 
-- [ ] Do [Method of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/4) discussion
+- [x] Do [Method of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/4) discussion
 - [x] Review how to create work logs.
 - [ ] Take time for the class to introduce themselves and think about their consultancies.
 - [x] Demo markdown
-- [ ] Check out this great video: [YouTube](https://youtu.be/zTMKtG0vYJU)
+- [x] Check out this great video: [YouTube](https://youtu.be/zTMKtG0vYJU)
 
-![Image of a globe.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Blank_globe.svg/240px-Blank_globe.svg.png)
-
+Image of a globe
+:   ![Image of a globe.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Blank_globe.svg/240px-Blank_globe.svg.png)
 
 
 ---
 
-### 09 August
+### Pre-Semester | 09 August
 This week, I began updating the GitHub resources for the Fall 2021 semester.
 
 * Create new repository (`advgis-echo`)
