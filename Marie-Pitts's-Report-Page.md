@@ -10,8 +10,7 @@ This week I spent ~4 hours completing the Getting Started tasks:
 Attempt to use the Wiki as a means for creating and maintaining the weekly report. This is just a test.
 
 ----------
-
-# *I am keeping the text below for future reference.*
+*I am keeping the text below for future reference.*
 
 1 hour
 
