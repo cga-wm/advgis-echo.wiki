@@ -7,5 +7,6 @@ This week I began working through the Getting Stared section of the Master Check
 * Updated ArcGIS online and GitHub accounts, got added to the echo squad/ advanced GIS class, and joined the class GroupMe (30 min)
 * Chose the **programming** focus (2 min)
 * created my Report Wiki (30 min)
+* Introduced myself on the Welcome page (10 min)
 
 
