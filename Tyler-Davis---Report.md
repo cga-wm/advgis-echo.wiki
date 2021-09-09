@@ -9,8 +9,14 @@
 
 **Looking Ahead**
 
+- [ ] Do [Method of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/4) discussion
 - [x] Review how to create work logs.
-- [ ] Take time for the class to introduce themselves and think about their consulancies.
+- [ ] Take time for the class to introduce themselves and think about their consultancies.
+- [x] Demo markdown
+
+![Image of a globe.](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Blank_globe.svg/240px-Blank_globe.svg.png)
+
+---
 
 ### 09 August
 This week, I began updating the GitHub resources for the Fall 2021 semester.
