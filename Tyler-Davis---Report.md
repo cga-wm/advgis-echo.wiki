@@ -2,6 +2,14 @@
 
 ### 09 September
 
+1 hour
+
+- Researched my paper
+- Tried to find data
+- Texted my teammates
+
+Other Tasks
+
 - We began by looking over the syllabus. (30 min)
 - Then we looked at GitHub. (30 min)
 - Answered some questions. (20 min)
