@@ -1,6 +1,6 @@
-# Week 1
+# Week 1 - end 9/3
 This week I attended the first class and did the Ice Breaker Challenge.
 
-# Week 2
+# Week 2 - end 9/10
 This week I went through the syllabus and created a copy of the master checklist
 * I edited the checklist by deleting the actions only for certificate students
