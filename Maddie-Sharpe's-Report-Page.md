@@ -1,7 +1,7 @@
 # Log of Weekly Activities
 
-## Week 1
-This week I set up personal profiles, pages, and checklists. I also signed up for semester long assignments:
+## Week 1 and 2
+These weeks I set up personal profiles, pages, and checklists. I also signed up for semester long assignments.
 * Reviewed the Syllabus 
 * Attended Class
 * Maddie Sharpe's [Checklist](https://github.com/cga-wm/advgis-echo/issues/19)
