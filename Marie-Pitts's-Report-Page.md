@@ -14,6 +14,8 @@ This week I spent maybe ~4 hours completing the Getting Started tasks, including
 [eval_sign]: https://docs.google.com/spreadsheets/d/1kv8LPCiDE9u-cu4gYRv5q9OsniGa8btOIAqOhGLMFi8/edit#gid=1329632067
 [disc_topic1]:  https://github.com/orgs/cga-wm/teams/echo-squad/discussions/5 
 
+<a href="www.squarespace.com" target="_blank">Squarespace</a>
+
 ----------
 ### Reference Markdown Text
 *I am keeping the text below for future reference.*
