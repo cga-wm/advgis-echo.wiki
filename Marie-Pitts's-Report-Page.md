@@ -28,6 +28,7 @@ Week 2 | 09 Sep
     * Our GitHub repo is for Code (e.g., special works project descriptions), Issues (e.g., master checklist), Wiki (i.e., weekly work reports)
 
 *You can designate short code for links to make it easier to reference them in text.*
+
 [dis_sign]: https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit?usp=sharing
 [dis_post]: https://github.com/orgs/cga-wm/teams/echo-squad
 
