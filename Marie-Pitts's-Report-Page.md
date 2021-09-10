@@ -4,10 +4,10 @@
 ### Week 1-2 | 09 Sept
 
 This week I spent maybe ~4 hours completing the Getting Started tasks, including: \**I will try to pay closer attention to time starting next week.*
--   Started working with Markdown language for the first time.
+-   Started working with Markdown language for the first time. (The [StackEdit! app](https://stackedit.io/app#) is neat!)
 -   Created my initial lists and intro posts.
 -   Signed up for [Discussion posts][disc_sign] and [Evaluation dates][eval_sign].
--   Posted my first [Discussion topic][disc_topic1].
+-   Posted my first [Discussion topic][disc_topic1]. 
 
 
 [disc_sign]: https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit#gid=1329632067
