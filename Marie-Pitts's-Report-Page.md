@@ -7,7 +7,7 @@ This week I spent ~4 hours completing the Getting Started tasks, including:
 -   Started working with Markdown language for the first time.
 -   Created my initial lists and intro posts.
 -   Signed up for [Discussion posts][disc_sign] and [Evaluation dates][eval_sign].
--   Posted my first [Discussion topic][disc_topic1]
+-   Posted my first [Discussion topic][disc_topic1].
 
 
 [disc_sign]: https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit#gid=1329632067
