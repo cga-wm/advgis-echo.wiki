@@ -1,13 +1,16 @@
 # A Log of Weekly Activities  
 ----------
+----------
 
-### Week 2 | 09 Sept
+### Week 1-2 | 09 Sept
 
-This week I spent ~4 hours completing the Getting Started tasks:
+This week I spent ~4 hours completing the Getting Started tasks, including:
 -   Started working with Markdown language for the first time.
 -   Created my initial lists and intro posts.
+-   Signing up for Discussion posts and Evaluation dates.
 
-Attempt to use the Wiki as a means for creating and maintaining the weekly report. This is just a test.
+
+
 
 ----------
 *I am keeping the text below for future reference.*
