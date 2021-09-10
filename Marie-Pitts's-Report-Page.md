@@ -1,6 +1,5 @@
 # A Log of Weekly Activities  
-----------
-----------
+
 
 ### Week 1-2 | 09 Sept
 
@@ -13,7 +12,7 @@ This week I spent ~4 hours completing the Getting Started tasks, including:
 
 
 ----------
-*I am keeping the text below for future reference.*
+## *I am keeping the text below for future reference.*
 
 Week 2 | 09 Sep
 
