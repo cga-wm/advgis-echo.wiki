@@ -12,7 +12,8 @@ This week I spent ~4 hours completing the Getting Started tasks, including:
 
 
 ----------
-## *I am keeping the text below for future reference.*
+### Reference Markdown Text
+*I am keeping the text below for future reference.*
 
 Week 2 | 09 Sep
 
