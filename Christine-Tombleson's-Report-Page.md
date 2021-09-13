@@ -33,6 +33,7 @@ _Total Hours: 1.5 hours_
 * Posted my Introduction in Discussions
 * Updated my Weekly Log
 * Reviewed and updated My Master Checklist
+* Copied GIS 520 Performance Evaluation and shared with Prof Davis (editor) (Christine.Breddy@gmail.com) 
 
 _Total Hours: 2.5 hours_
 
