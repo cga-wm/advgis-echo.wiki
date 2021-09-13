@@ -28,7 +28,7 @@ _Total Hours: 1.5 hours_
 
 ## **September 13, 2021**
 * Made a "cheat sheet" of links, username, passwords, what each link does to improve my class logistics  
-* Posted my Topic of the Week - Ethics Question
+* Posted my Topic of the Week - Ethics Question [Ethics Discussion Topic - Sept 10](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/7)
 * Responded to other classmate discussions
 * Posted my Introduction in Discussions
 * Updated my Weekly Log
