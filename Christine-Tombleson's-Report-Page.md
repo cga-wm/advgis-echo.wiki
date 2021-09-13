@@ -23,14 +23,17 @@ Class:
 * Went over Git Hub, Prof Davis showed us how to make our master checklist and edit it as necessary. 
 * Discussed the Topics of the Week and how that would work
 * Went over Syllabus items 
-Total Hours: 1.5 hours   
+
+_Total Hours: 1.5 hours_   
 
 ## **September 13, 2021**
 * Made a "cheat sheet" of links, username, passwords, what each link does to improve my class logistics  
 * Posted my Topic of the Week - Ethics Question
 * Responded to other classmate discussions
 * Posted my Introduction in Discussions
-* Updated by Weekly Log
+* Updated my Weekly Log
 * Reviewed and updated My Master Checklist
+
+_Total Hours: 2.5 hours_
 
  
