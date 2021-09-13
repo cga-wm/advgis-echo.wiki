@@ -1,8 +1,11 @@
 # Weekly Log Activities
 
 ## **September 2, 2021**
-* First Class, Completed the Icebreaker Challenge with California Fire exercise 
+Class:
+* Completed the Icebreaker Challenge with California Fire exercise 
+
   _Time: 1.5 hours_
+
 ## **September 6**
 Worked through the Getting Started Checklist. 
 * Reviewed the academic calendar
@@ -12,7 +15,8 @@ Worked through the Getting Started Checklist.
 * Not sure how to choose a focus (programming or analysis).  My choice would be Analysis.
 * I joined the GroupMe chat and left a comment 
 * I logged into AGOL and confirmed I am a member of "AdvGIS - Fall 2021" group
-Total Hours: 2 hours
+
+_Total Hours: 2 hours_
 
 ## **September 7, 2021**
 Class:
