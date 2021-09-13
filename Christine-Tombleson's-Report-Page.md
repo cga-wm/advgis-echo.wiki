@@ -1,6 +1,8 @@
 # Weekly Log Activities
- ## **September 6, 2021** 
+ ## **September 2, 2021** 
+* First Class, Completed the Icebreaker Challenge with California Fire exercise (1.5 hours)
 
+**## September 6**
 Worked through the Getting Started Checklist. 
 * Reviewed the academic calendar
 * Reviewed the syllabus
@@ -9,4 +11,20 @@ Worked through the Getting Started Checklist.
 * Not sure how to choose a focus (programming or analysis).  My choice would be Analysis.
 * I joined the GroupMe chat and left a comment 
 * I logged into AGOL and confirmed I am a member of "AdvGIS - Fall 2021" group
-* Sept 2, 2021, I completed the Ice Breaker challenge on the first day of class 
+Total Hours: 2 hours
+
+**##  September 7, 2021 Class **
+* Went over Git Hub, Prof Davis showed us how to make our master checklist and edit it as necessary. 
+* Discussed the Topics of the Week and how that would work
+* Went over Syllabus items 
+Total Hours: 1.5 hours   
+
+## **September 13, 2021**
+* Made a "cheat sheet" of links, username, passwords, what each link does to improve my class logistics  
+* Posted my Topic of the Week - Ethics Question
+* Responded to other classmate discussions
+* Posted my Introduction in Discussions
+* Updated by Weekly Log
+* Reviewed and updated My Master Checklist
+
+ 
