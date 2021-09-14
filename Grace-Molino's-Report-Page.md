@@ -15,4 +15,7 @@
 * commented on two other posts.
 * introduced myself in the Welcome Discussion.
 
+# 2. Week 3: September 9/13-9/17
 
+1 hour
+* meet with Davis for our first of three meetings this semester to go over the Performance Accomplishments document and answer any questions I have about the course requirements. 
