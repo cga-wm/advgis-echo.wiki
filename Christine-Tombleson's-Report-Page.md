@@ -47,5 +47,8 @@ Class
 
 _Total Hours: 4 hours_
 
+[ ] Finish Special Work Project #1
+[ ] 
+
 
  
