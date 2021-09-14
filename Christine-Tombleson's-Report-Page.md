@@ -39,9 +39,13 @@ _Total Hours: 2.5 hours_
 
 ## **September 14, 2021**
 * Prior to class reviewed Special Works Project #1 and started doing steps (1.5 hours)
+
 Class
 * Class and Prof Davis worked through beginning of Special Works Project #1 (1.5 hours)
-* Reviewed Markdown language links
+
+* Reviewed Markdown language links (1 hour)
+
+_Total Hours: 4 hours_
 
 
  
