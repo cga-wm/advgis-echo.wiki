@@ -44,11 +44,14 @@ Class
 * Class and Prof Davis worked through beginning of Special Works Project #1 (1.5 hours)
 
 * Reviewed Markdown language links (1 hour)
+* Posted Question of the Week: [Vocabulary of the Week: Geodesy](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/8) (.3 hours)
+* Updated Weekly Report
 
-_Total Hours: 4 hours_
+_Total Hours: 4.3 hours_
 
+To Do:
 [ ] Finish Special Work Project #1
-[ ] 
+
 
 
  
