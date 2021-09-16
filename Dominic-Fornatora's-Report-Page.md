@@ -11,7 +11,7 @@ This week, I began looking at GitHub and got started on the Master Checklist.
 * created my own issue for the [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/11)
 * signed up for my [weekly topics](https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit#gid=1329632067)
 ## Week 3
-This week, I looked over [special works #1](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p1) in class (1 hr)
+This week, I looked over [special works #1](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p1) in class on Tuesday (1 hr)
 and formed a consultancy in during class on Thursday (1.5 hrs)
 
 As a consultancy, we created a:
