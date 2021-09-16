@@ -10,6 +10,7 @@ This week I focused on getting everything organized for the course. I set up [my
 ***
 
 ### Week 3 (9/14, 9/16)
+This week we had zoom class! Tuesday not much was accomplished in terms of the checklist, but we walked through a special works project. Thursday we formed consultancies.
 amt of time
 * task 1
 * task 2
