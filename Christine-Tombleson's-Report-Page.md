@@ -56,6 +56,7 @@ To Do:
 
 * Worked on developing webpage for consultancy (40 minutes)
 * Met with Prof. Davis and Marie Pitts for _Semester Start Meeting_ (2 hours 15 minutes)
+   * Went over Performance Assessment Document [Performance Accomplishments Document](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#)
    * Signed up for 30 min Live Solution to Special Works Project of my choosing for Dec 9 class 
    * Signed up for Final Evaluation Dec 14   [Sign Up Sheet](https://docs.google.com/spreadsheets/d/1kv8LPCiDE9u-cu4gYRv5q9OsniGa8btOIAqOhGLMFi8/edit#gid=1329632067)
 * Updated Report 
