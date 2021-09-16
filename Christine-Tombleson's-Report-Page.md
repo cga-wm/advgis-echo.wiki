@@ -33,7 +33,7 @@ _Total Hours: 1.5 hours_
 * Posted my Introduction in Discussions
 * Updated my Weekly Log
 * Reviewed and updated My Master Checklist
-* Copied GIS 520 Performance Evaluation and shared with Prof Davis (editor) [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)
+* Copied [GIS 520 Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) and shared with Prof Davis (editor) 
 
 _Total Hours: 2.5 hours_
 
