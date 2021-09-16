@@ -52,6 +52,13 @@ _Total Hours: 4.3 hours_
 To Do:
 [ ] Finish Special Work Project #1
 
+## **September 16, 2021**
+
+* Worked on developing webpage for consultancy (40 minutes)
+* Met with Prof. Davis and Marie Pitts for Semester Start Meeting (2 hours 15 minutes)
+   * Signed up for 30 min Live Solution to Special Works Project of my choosing for Dec 9 class 
+   * Signed up for Final Evaluation Dec 14
+* Updated Report 
 
 
  
