@@ -7,4 +7,4 @@ This week I went through the syllabus and created a copy of the master checklist
 
 # Week 3 - end 9/17
 This week I formed my consultancy
-I also posted my *Question of the Week*
+* I also posted my *Question of the Week*
