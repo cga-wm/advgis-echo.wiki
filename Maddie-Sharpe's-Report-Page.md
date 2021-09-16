@@ -1,5 +1,13 @@
 # Log of Weekly Activities
 
+## Week 3
+This week I attended class, focused on engagement and reviewing old GIS material.
+* Attended class (2 hours 40 mins)
+* Engaged with weekly posts (20 minutes)
+* Reviewed old GIS material (45 minutes)
+
+
+
 ## Weeks 1 and 2
 These weeks I set up personal profiles, pages, and checklists. I also signed up for semester long assignments.
 * Reviewed the Syllabus (30 minutes)
@@ -8,3 +16,4 @@ These weeks I set up personal profiles, pages, and checklists. I also signed up 
 * Weekly Engagement [Sign Up](https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit#gid=1329632067)
 * Maddie Sharpe's Wiki [Report Page](https://github.com/cga-wm/advgis-echo/wiki/Maddie-Sharpe's-Report-Page)
 * Joined the Class Groupme
+
