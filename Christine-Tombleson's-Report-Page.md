@@ -40,9 +40,9 @@ _Total Hours: 2.5 hours_
 ## **September 14, 2021**
 * Prior to class reviewed Special Works Project #1 and started doing steps (1.5 hours)
 
-Class
-* Class and Prof Davis worked through beginning of Special Works Project #1 (1.5 hours)
-
+Class:
+ 
+  Class and Prof Davis worked through beginning of Special Works Project #1 (1.5 hours)
 * Reviewed Markdown language links (1 hour)
 * Posted Question of the Week: [Vocabulary of the Week: Geodesy](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/8) (.3 hours)
 * Updated Weekly Report
@@ -55,9 +55,9 @@ To Do:
 ## **September 16, 2021**
 
 * Worked on developing webpage for consultancy (40 minutes)
-* Met with Prof. Davis and Marie Pitts for Semester Start Meeting (2 hours 15 minutes)
+* Met with Prof. Davis and Marie Pitts for _Semester Start Meeting_ (2 hours 15 minutes)
    * Signed up for 30 min Live Solution to Special Works Project of my choosing for Dec 9 class 
-   * Signed up for Final Evaluation Dec 14
+   * Signed up for Final Evaluation Dec 14   [Sign Up Sheet](https://docs.google.com/spreadsheets/d/1kv8LPCiDE9u-cu4gYRv5q9OsniGa8btOIAqOhGLMFi8/edit#gid=1329632067)
 * Updated Report 
 
 
