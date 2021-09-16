@@ -19,3 +19,6 @@ Week 2 was mainly spent becoming familiar with the structure of the class.
 * Logged into ArcGIS and updated my personal profile.
 * Signed up for future weekly topics.
 * Spent roughly three hours accomplishing the above tasks.
+
+## Week 3 Report
+Week 3 was spent beginning work on various projects that should continue throughout the semester.
