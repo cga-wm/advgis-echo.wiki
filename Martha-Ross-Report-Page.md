@@ -25,5 +25,22 @@ To do next week:
 
 [x] Organize due dates for discussion participation
 
-[ ] Respond to a discussion post
+[] Respond to a discussion post
 
+
+
+## Week 3
+
+Tuesday, 9/14
+
+- Started solving Special Works 1 in class
+
+- Reviewed some GIS skills and terms
+
+- __Need to review more GIS terms such as GCS vs PCS__
+
+To do next class:
+
+[]  Work on Special Works 1
+
+[] Start working on schedule for the semester
