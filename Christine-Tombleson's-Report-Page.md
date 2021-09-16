@@ -63,5 +63,13 @@ To Do:
    * Signed up for Final Evaluation Dec 14   [Sign Up Sheet](https://docs.google.com/spreadsheets/d/1kv8LPCiDE9u-cu4gYRv5q9OsniGa8btOIAqOhGLMFi8/edit#gid=1329632067)
 * Updated Report 
 
+To do:
 
+[ ] Find GIS paper to evaluation
+ 
+[ ] Finish creating consultancy
+
+[ ] Read [Definition of Geoethics](https://www.geoethics.org/definition)
+   
+[ ] Read [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf)
  
