@@ -9,6 +9,7 @@ This week I began working through the Getting Stared section of the Master Check
 * created my Report Wiki (30 min)
 * Introduced myself on the Welcome page (10 min)
 # Week 3 - 9/13-9/19
+This week we did class on zoom - we talked about special works #1 on Tuesday, and created our consultancies on Thursday
 *
 
 
