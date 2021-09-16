@@ -13,8 +13,10 @@ This week, I began looking at GitHub and got started on the Master Checklist.
 ## Week 3
 This week, I looked over [special works #1](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p1) in class (1 hr)
 and formed a consultancy in during class on Thursday (1.5 hrs)
+
 As a consultancy, we created a:
 * name
 * logo
 * slogan
+
 We also began the process of making a website and searching for possible paper for the Reproducibility Project.
