@@ -23,7 +23,7 @@ Thursday, 9/9
 -------
 To do next week:
 
-[x] Organize due dates for discussion participation
+-[x] Organize due dates for discussion participation
 
 [] Respond to a discussion post
 
