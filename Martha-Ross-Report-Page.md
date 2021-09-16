@@ -45,9 +45,13 @@ To do next class:
 
 [] Start working on schedule for the semester
 
+---------
+
 
 Thursday, 9/16
 
 -Created consultancy name, logo, slogan, and website.
 
 -Made a plan for each member of the consultancy to find 1-2 articles to choose from for the project/novel dataset creation.
+
+-Look at Special Works 2 before class on Tuesday.
