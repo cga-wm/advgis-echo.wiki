@@ -54,6 +54,7 @@ To Do:
 
 ## **September 16, 2021**
 
+* Watched [Geoethics Lecture Video](https://cga-wm.github.io/course/adv-gis/lecture-geoethics.html) (9 minutes)
 * Worked on developing webpage for consultancy (40 minutes)
 * Met with Prof. Davis and Marie Pitts for _Semester Start Meeting_ (2 hours 15 minutes)
    * Went over Performance Assessment Document [Performance Accomplishments Document](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#)
