@@ -65,11 +65,8 @@ To Do:
 
 To do:
 
-[ ] Find GIS paper to evaluation
- 
-[ ] Finish creating consultancy
-
-[ ] Read [Definition of Geoethics](https://www.geoethics.org/definition)
-   
+[ ] Find GIS paper to evaluation<p>
+[ ] Finish creating consultancy<p>
+[ ] Read [Definition of Geoethics](https://www.geoethics.org/definition)<p>
 [ ] Read [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf)
  
