@@ -8,5 +8,7 @@ This week I began working through the Getting Stared section of the Master Check
 * Chose the **programming** focus (2 min)
 * created my Report Wiki (30 min)
 * Introduced myself on the Welcome page (10 min)
+# Week 3 - 9/13-9/19
+*
 
 
