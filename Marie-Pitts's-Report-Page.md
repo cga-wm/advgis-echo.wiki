@@ -2,14 +2,16 @@
 
 ### Week 3 | Sept 17
 
+Total: ~4 hrs
 -   2.5 hrs - Completed the first meeting with Dr. Davis and Christine about items due and expectations. ~2.5 hrs
 -   1 hr - Spent too much time trying to figure out how to embed an image using Markdown language in my GitHub Data of the Week post. I Googled it and did eventually figure it out with the help of [StackEdit!](https://stackedit.io/app#) (I knew it would come in handy). But it has me worrying already about my time management - was it worth me spending all that time just learning how to embed a picture?
--   5 min - Discussion posts, comments, and catchup from the beginning of class.
+-   25 min - Discussion posts, comments, and catchup from the beginning of class.
 -   Discussion Post Count: 2
 -   Discussion Text Comment Count: 3  
 
 ### Weeks 1-2 | Sept 09
 
+Total: ~4 hrs
 This week I spent maybe ~4 hours completing the Getting Started tasks, including: \**I will try to pay closer attention to time starting next week.*
 -   Started working with Markdown language for the first time. (The [StackEdit! app](https://stackedit.io/app#) is neat!)
 -   Created my initial lists and intro posts.
