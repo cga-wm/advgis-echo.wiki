@@ -24,7 +24,7 @@ This week I spent maybe ~4 hours completing the Getting Started tasks, including
 [disc_sign]: https://docs.google.com/spreadsheets/d/1_s_BHjU_0AUkzKyrgEiL-YqQzHp_CI8miEg5EkQoMpg/edit#gid=1329632067
 [eval_sign]: https://docs.google.com/spreadsheets/d/1kv8LPCiDE9u-cu4gYRv5q9OsniGa8btOIAqOhGLMFi8/edit#gid=1329632067
 [disc_topic1]:  https://github.com/orgs/cga-wm/teams/echo-squad/discussions/5 
-
+<br/>
 ----------
 ### Reference Markdown Text
 *I am keeping the text below for future reference.*
