@@ -24,3 +24,6 @@
 * read through discussion posts and commented.
 * listened to geoethics podcase by former student, Andrew.
 * posted my discussion [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/9) for the week which was about the podcast.
+
+1 hour
+* Read this week's discussion posts. Commented on two. 
