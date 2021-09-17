@@ -20,4 +20,5 @@ As a consultancy, we created a:
 * slogan
 
 We also began the process of making a website and searching for possible paper for the Reproducibility Project.
+
 I also organized some of my content in AGOL.
