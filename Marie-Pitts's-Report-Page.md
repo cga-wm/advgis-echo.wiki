@@ -10,6 +10,7 @@ Total: ~4 hrs
 -   Discussion Text Comment Count: 3  
 
 
+
 ### Weeks 1-2 | Sept 09
 
 Total: ~4 hrs
