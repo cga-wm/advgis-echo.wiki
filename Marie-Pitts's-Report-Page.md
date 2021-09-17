@@ -8,8 +8,7 @@ Total: ~4 hrs
 -   25 min - Discussion posts, comments, and catchup from the beginning of class.
 -   Discussion Post Count: 2
 -   Discussion Text Comment Count: 3  
-
-
+<br/>
 
 ### Weeks 1-2 | Sept 09
 
