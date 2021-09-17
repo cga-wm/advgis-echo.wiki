@@ -12,6 +12,7 @@ Total: ~4 hrs
 ### Weeks 1-2 | Sept 09
 
 Total: ~4 hrs
+
 This week I spent maybe ~4 hours completing the Getting Started tasks, including: \**I will try to pay closer attention to time starting next week.*
 -   Started working with Markdown language for the first time. (The [StackEdit! app](https://stackedit.io/app#) is neat!)
 -   Created my initial lists and intro posts.
