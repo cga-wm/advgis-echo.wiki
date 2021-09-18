@@ -1,3 +1,41 @@
+***
+
+## Week 3: 17 September
+> I used the third week to create my consultancy and plan out how I will finish some of the tasks on the master checklist this semester...
+
+### Consultancy
+
+I'm looking forward to working with my consultancy, all three of us have similar interests which will make the process easier!
+
+* Name: Atlas Consultancy
+* Slogan: “It is not Atlas who carries the world on his shoulders, but women.”
+* Logo: https://docs.google.com/document/d/1tF-4oDl_0Y-ZhYi38Bqq5fELzNskKiVIEGUgtC0OkS8/edit?usp=sharing
+* Website: https://sites.google.com/email.wm.edu/atlas-consultancy/overview
+
+Our next steps:
+- [ ] Find and propose a paper
+- [ ] Add more to our website
+
+### Master Checklist
+
+* Finish these tasks by Week 4
+
+- [ ] Listen to [Geoethics Lecture](https://cga-wm.github.io/course/adv-gis/lectures/geoethics/#/what-are-geoethics)
+- [ ] Complete 2 additional tutorials
+- [ ] Complete 3 notebooks
+
+* Finish these tasks by Week 5
+
+- [ ] Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata)
+- [ ] Complete 2 additional tutorials
+- [ ] Complete 3 notebooks
+
+* Finish these tasks by Week 6
+
+- [ ] Listen to a [VerySpatial Podcast](https://veryspatial.com/)
+- [ ] Complete 2 additional tutorials
+- [ ] Complete 3 notebooks
+
 
 ***
 
@@ -7,9 +45,9 @@
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
 
-![20%](https://progress-bar.dev/20)
+![30%](https://progress-bar.dev/30)
 
-I have never taken a class that uses a checklist so I am _very_ excited track my progress. I will update the progress bar above to reflect my grade as it changes based on the Master Checklist.
+I have never taken a class that uses a checklist so I am _very_ excited track my progress. I will update the progress bar above to reflect my grade as it changes!
 
 - [x] Posted on the Welcome discussion including one GIS *strength* and one *skill to work on*
 - [x] Signed up for weekly discussions
