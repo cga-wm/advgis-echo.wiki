@@ -13,5 +13,8 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Reviewed special works project 1 before class - found map article and brainstormed (30 min)
 * Tuesday - went over special works project 1 in class (90 min)
 * Thursday - created consultancies, decided on our consultancy name, logo, and began creating the website (90 min)
+# Week 4 - 9/20-2/26
+* Monday - worked on creating website for our consultancy (60 min)
+
 
 
