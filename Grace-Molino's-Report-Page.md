@@ -21,8 +21,8 @@
 * meet with Davis for our first of three meetings this semester to go over the Performance Accomplishments document and answer any questions I have about the course requirements. 
 
 1 hour
-* read through discussion posts and commented.
-* listened to geoethics podcase by former student, Andrew.
+* read through discussion posts, commented and reacted to them.
+* listened to geoethics podcast by former student, Andrew.
 * posted my discussion [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/9) for the week which was about the podcast.
 
 1 hour
@@ -32,3 +32,5 @@
 * researched different options for making a consultancy website. 
 
 # 3. Week 4: September 20-24
+
+* commented on 1 Discussion post. 
