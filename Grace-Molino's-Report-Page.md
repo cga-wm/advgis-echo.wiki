@@ -1,4 +1,4 @@
-# 1. Week 2: September 9/6-9/10
+# 1. Week 2: September 6-10
 
 1.5 hour
 * reviewed syllabus and GitHub pages. 
@@ -15,7 +15,7 @@
 * commented on two other posts.
 * introduced myself in the Welcome Discussion.
 
-# 2. Week 3: September 9/13-9/17
+# 2. Week 3: September 13-17
 
 1 hour
 * meet with Davis for our first of three meetings this semester to go over the Performance Accomplishments document and answer any questions I have about the course requirements. 
@@ -28,5 +28,7 @@
 1 hour
 * Read this week's discussion posts. Commented on two. 
 
-2 hour
+2 hours
 * researched different options for making a consultancy website. 
+
+# 3. Week 4: September 20-24
