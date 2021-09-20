@@ -27,3 +27,6 @@
 
 1 hour
 * Read this week's discussion posts. Commented on two. 
+
+2 hour
+* researched different options for making a consultancy website. 
