@@ -22,3 +22,10 @@ Week 2 was mainly spent becoming familiar with the structure of the class.
 
 ## Week 3 Report
 Week 3 was spent beginning work on various projects that should continue throughout the semester.
+* Studied the basis of Special Works Project 1.
+* Discussed elements of the case that could be solved working as a group.
+* Found basic data required for part of Project 1, including latitude and longitude for map data.
+* Finished updating ArcGIS and GitHub personal profiles.
+* Began to prepare for Question of the Week in Week 4.
+* Formed a consultancy with three other students.
+* Spent roughly 2.5 hours accomplishing the above tasks.
