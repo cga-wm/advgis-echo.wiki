@@ -10,7 +10,17 @@ This week I focused on getting everything organized for the course. I set up [my
 ***
 
 ### Week 3 (9/14, 9/16)
-This week we had zoom class! Tuesday not much was accomplished in terms of the checklist, but we walked through a special works project. Thursday we formed consultancies.
+This week we had zoom class! Tuesday not much was accomplished in terms of the checklist, but we walked through a special works project. Thursday we formed consultancies, set up our [website](https://cartoconsulting.weebly.com/), and started looking for papers for the reproducibility project. After this week I finally feel like I have a good grasp on what is expected in the course and how to go about accomplishing it. This week I again didn't spend much time outside on class on work, but would say the class time was very productive.
+***
+
+### Week 4 (9/21, 9/23)
 amt of time
 * task 1
 * task 2
+***
+
+### Week 5 (9/28, 9/30)
+
+***
+
+### Week 6 (10/5, 10/7)
