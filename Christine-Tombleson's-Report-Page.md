@@ -65,8 +65,15 @@ To Do:
 
 To do:
 
-[ ] Find GIS paper to evaluation<p>
-[ ] Finish creating consultancy<p>
+[ ] Find GIS paper to evaluation<p>  [ ] Finish creating consultancy<p>
 [ ] Read [Definition of Geoethics](https://www.geoethics.org/definition)<p>
 [ ] Read [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf)
  
+## **September 17, 2021**
+* Sent proposed paper to evaluate to Prof Davis:  _Fossil site prediction using geographic information systems and suitability analysis: The Two Medicine Formation, MT._
+
+## **September 20, 2021**
+
+* Worked on solving Special Works Project 2 (5 hours)
+* Replied to fellow student discussion posts (15 min) 
+* Updated Weekly Report (5 min)
