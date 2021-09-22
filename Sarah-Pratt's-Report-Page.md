@@ -59,7 +59,7 @@ Our next steps:
 ***
 
 ## Week 1-2: 09 September
-> I used the first two weeks to get acquainted with all the course materials such as the syllabus, Github, ArcGIS Online...
+> I used the first two weeks to get acquainted with all the course materials such as the syllabus, Github, ArcGIS Online, and more...
 ### Github
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
