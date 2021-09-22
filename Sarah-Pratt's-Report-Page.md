@@ -18,7 +18,7 @@ What we need to do next:
 - [X] Respond to more than ten discussions
 - [ ] Take a selfie in Swem
 
-I responded to lots of discussions in one sitting, I just love procrastinating work with other work.
+I responded to a lot of discussions in one sitting, gotta love procrastinating work with other work.
 
 ***
 
@@ -27,7 +27,7 @@ I responded to lots of discussions in one sitting, I just love procrastinating w
 
 ### Consultancy 
 
-I'm looking forward to working with my consultancy, all three of us have similar interests which will make the process easier!
+I'm looking forward to working with my consultancy, all three of us have similar interests which will definitely make the process easier.
 
 * Name: Atlas Consultancy
 * Slogan: “It is not Atlas who carries the world on his shoulders, but women.”
@@ -68,7 +68,7 @@ Our next steps:
 
 ![30%](https://progress-bar.dev/30)
 
-I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes!
+I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes.
 
 - [x] Posted on the Welcome discussion including one GIS *strength* and one *skill to work on*
 - [x] Signed up for weekly discussions
