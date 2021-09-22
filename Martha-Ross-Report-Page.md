@@ -23,9 +23,9 @@ Thursday, 9/9
 -------
 To do next week:
 
--[x] Organize due dates for discussion participation
+-[X] Organize due dates for discussion participation
 
--[ ] Respond to a discussion post
+-[X] Respond to a discussion post
 
 
 
@@ -74,3 +74,5 @@ To do next class:
 [ ] Watch 8 min. lecture on geoethics.
 
 [ ] Review articles to choose from for reproducibility. 
+
+[X] Respond to discussion post for the week.
