@@ -18,6 +18,8 @@ What we need to do next:
 - [X] Respond to more than ten discussions
 - [ ] Take a selfie in Swem
 
+I responded to lots of discussions in one sitting, I just love procrastinating work with other work.
+
 ***
 
 ## Week 3: 17 September
@@ -66,7 +68,7 @@ Our next steps:
 
 ![30%](https://progress-bar.dev/30)
 
-I have never taken a class that uses a checklist so I am _very_ excited track my progress. I will update the progress bar above to reflect my grade as it changes!
+I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes!
 
 - [x] Posted on the Welcome discussion including one GIS *strength* and one *skill to work on*
 - [x] Signed up for weekly discussions
