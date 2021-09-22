@@ -76,4 +76,15 @@ To do:
 
 * Worked on solving Special Works Project 2 (5 hours)
 * Replied to fellow student discussion posts (15 min) 
+
 * Updated Weekly Report (5 min)
+
+## **September 21, 2021**
+Class 
+     * Discussed Special Works Project 2 (1.5 hours)
+
+* Watched the [What are Geoethics - Class Geoethics Lecture Video](https://cga-wm.github.io/course/adv-gis/lectures/geoethics/index.html#/what-are-geoethics) (10 min)
+
+## **September 22, 2021**
+* Read the paper [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf) (30 min)
+
