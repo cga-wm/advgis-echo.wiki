@@ -55,3 +55,20 @@ Thursday, 9/16
 -Made a plan for each member of the consultancy to find 1-2 articles to choose from for the project/novel dataset creation.
 
 -Look at Special Works 2 before class on Tuesday.
+
+
+## Week 3 
+
+Tuesday, 9/21
+
+-Worked on Special Works 2
+
+-Met briefly with consultancy, reviewed our plan for next meeting (9/23).
+
+-Consultancy decided to work on Special Works 2 as a team.
+
+To do next class:
+
+[ ] Watch 8 min. lecture on geoethics.
+
+[ ] Review articles to choose from for reproducibility. 
