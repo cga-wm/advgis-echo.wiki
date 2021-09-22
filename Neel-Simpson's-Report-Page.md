@@ -1,8 +1,11 @@
 # Neel's weekly reports for GIS 420.
 
 ### Week 2 (06-10 September)
+This week I got more familiar with the class and GitHub, setting up my report page.
 ### Week 3 (13-17 September)
+This week I formed my consultancy and began setting up our webpage, as well as posted a methodology of the week. 
 ### Week 4 (20-24 September)
+This week I continued to work with my consultancy to narrow down a topic and learned a lot from everyone's discussion posts!
 ### Week 5 (27 September- 01 October)
 ### Week 6 (04 October-08 October)
 ### Week 7 (11 October-15 October)
