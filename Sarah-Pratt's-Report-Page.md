@@ -16,7 +16,7 @@ What we need to do next:
 ### Tasks Completed
 - [X] Respond to more than five discussions
 - [X] Respond to more than ten discussions
-- [ ] Take a selfie in Swem
+- [X] Take a selfie in Swem
 
 I responded to a lot of discussions in one sitting, gotta love procrastinating work with other work.
 
