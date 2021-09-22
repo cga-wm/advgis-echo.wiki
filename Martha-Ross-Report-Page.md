@@ -52,7 +52,7 @@ Thursday, 9/16
 
 -Created consultancy name, logo, slogan, and website.
      
-    See [website](https://sites.google.com/email.wm.edu/atlas-consultancy/overview) 
+    *See [website](https://sites.google.com/email.wm.edu/atlas-consultancy/overview) 
 
 -Made a plan for each member of the consultancy to find 1-2 articles to choose from for the project/novel dataset creation.
 
