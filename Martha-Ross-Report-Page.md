@@ -25,7 +25,7 @@ To do next week:
 
 -[x] Organize due dates for discussion participation
 
-[] Respond to a discussion post
+-[ ] Respond to a discussion post
 
 
 
@@ -41,9 +41,9 @@ Tuesday, 9/14
 
 To do next class:
 
-[X]  Work on Special Works 1
+-[X]  Work on Special Works 1
 
-[] Start working on schedule for the semester
+-[ ] Start working on schedule for the semester
 
 ---------
 
@@ -51,6 +51,7 @@ To do next class:
 Thursday, 9/16
 
 -Created consultancy name, logo, slogan, and website.
+     * See website [here]. 
 
 -Made a plan for each member of the consultancy to find 1-2 articles to choose from for the project/novel dataset creation.
 
