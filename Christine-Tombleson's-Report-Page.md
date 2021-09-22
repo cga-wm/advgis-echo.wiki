@@ -87,4 +87,5 @@ Class
 
 ## **September 22, 2021**
 * Read the paper [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf) (30 min)
+* Read website [Definition of Geoethics](https://www.geoethics.org/definition) (10 min)
 
