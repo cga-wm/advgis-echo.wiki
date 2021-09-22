@@ -1,9 +1,29 @@
+
+***
+
+## Week 4: 24 September
+> I used the fourth week to revisit my consultancy, propose a paper, and finish some of the smaller tasks on the Master Checklist...
+
+### Consultancy
+
+What we need to do next:
+* Propose a paper:
+* Decide on a Special Works project:
+* Work on website
+   - [ ] Start the blog
+   - [ ] Add proposed paper link
+
+### Tasks Completed
+- [X] Respond to more than five discussions
+- [X] Respond to more than ten discussions
+- [ ] Take a selfie in Swem
+
 ***
 
 ## Week 3: 17 September
 > I used the third week to create my consultancy and plan out how I will finish some of the tasks on the master checklist this semester...
 
-### Consultancy
+### Consultancy 
 
 I'm looking forward to working with my consultancy, all three of us have similar interests which will make the process easier!
 
@@ -13,7 +33,7 @@ I'm looking forward to working with my consultancy, all three of us have similar
 * Website: https://sites.google.com/email.wm.edu/atlas-consultancy/overview
 
 Our next steps:
-- [ ] Find and propose a paper
+- [ ] Find a paper
 - [ ] Add more to our website
 
 ### Master Checklist
@@ -35,7 +55,6 @@ Our next steps:
 - [ ] Listen to a [VerySpatial Podcast](https://veryspatial.com/)
 - [ ] Complete 2 additional tutorials
 - [ ] Complete 3 notebooks
-
 
 ***
 
