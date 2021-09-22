@@ -33,4 +33,4 @@
 
 # 3. Week 4: September 20-24
 
-* commented on 1 Discussion post. 
+* commented on 2 Discussion posts. 
