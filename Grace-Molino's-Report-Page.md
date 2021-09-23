@@ -36,7 +36,7 @@
 1 hour
 * commented on 3 Discussion posts and reacted to others.
 
-2 hour
+2 hours
 * watched geoethics lecture for class.
 * listened to A VerySpatial Podcast [Episode 624](https://veryspatial.com/2019/08/a-veryspatial-podcast-episode-624/) about open source data.
 * posted my weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/22) summarizing the podcast.
