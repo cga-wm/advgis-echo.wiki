@@ -92,6 +92,6 @@ To do:
 * Responded to some classmates' discussion posts (10 min)
 * Updated Weekly Report (3 min)
 
-#3 **September 23, 2021**
+# **September 23, 2021**
 Class: Talked about geoethics (45 min)
 * Listened to Very Spatial 
