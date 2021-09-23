@@ -28,6 +28,7 @@ On the topic of meta data I learned that meta data should include
 * Distribution Information
 * Metadata extension information
 * application schema information
+
 After reading this and starting to understand more about the importance of metadata, it's crazy to me how rare good, comprehensive metadata is in arcgis online and other online data portals.
 ***
 
