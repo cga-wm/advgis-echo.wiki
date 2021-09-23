@@ -91,3 +91,7 @@ To do:
 * Added [Method of the Week: Spatial Join](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/18) to discussion board. (15 Min)
 * Responded to some classmates' discussion posts (10 min)
 * Updated Weekly Report (3 min)
+
+#3 **September 23, 2021**
+Class: Talked about geoethics (45 min)
+* Listened to Very Spatial 
