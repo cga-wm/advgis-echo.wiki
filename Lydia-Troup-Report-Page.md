@@ -14,9 +14,21 @@ This week we had zoom class! Tuesday not much was accomplished in terms of the c
 ***
 
 ### Week 4 (9/21, 9/23)
-amt of time
-* task 1
-* task 2
+outside of work done in class (consultancy work and geoethics lecture), I read about metadata and started organizing my files.
+On the topic of meta data I learned that meta data should include
+* metadata record information
+* Identification Information
+* Constraints Information
+* Data Quality Information
+* Maintenance Information
+* Spatial Representation
+* Reference System Information
+* Content Information
+* Symbology Information
+* Distribution Information
+* Metadata extension information
+* application schema information
+After reading this and starting to understand more about the importance of metadata, it's crazy to me how rare good, comprehensive metadata is in arcgis online and other online data portals.
 ***
 
 ### Week 5 (9/28, 9/30)
