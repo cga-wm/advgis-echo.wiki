@@ -33,4 +33,9 @@
 
 # 3. Week 4: September 20-24
 
-* commented on 2 Discussion posts. 
+1 hour
+* commented on 3 Discussion posts and reacted to others.
+
+1.5 hour
+* watched geoethics lecture for class.
+* listened to A VerySpatial Podcast [Episode 624](https://veryspatial.com/2019/08/a-veryspatial-podcast-episode-624/) about open source data.
