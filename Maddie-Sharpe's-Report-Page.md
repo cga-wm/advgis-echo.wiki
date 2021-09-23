@@ -3,6 +3,9 @@
 ## Week 4
 This week I attended class, formed by consultancy group, created an image for my consultancy group, and worked with them to select an article to focus on this semester
 * Attended class (2 hours 40 mins)
+    * Formed consultancy
+    * Created vision for consultancy
+    * Chose special works 2
 * Worked on consultancy website (30 minutes)
 * Looked for articles about conservation that use GIS (30 minutes)
 
