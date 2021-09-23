@@ -94,4 +94,5 @@ To do:
 
 # **September 23, 2021**
 Class: Talked about geoethics (45 min)
-* Listened to Very Spatial 
+* Selfie in SWEM [The Map That Changed The World - William Smith](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/23) (20 min)
+* Listened to Very Spatial PodCast
