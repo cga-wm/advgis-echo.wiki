@@ -1,5 +1,11 @@
 # Log of Weekly Activities
 
+## Week 4
+This week I attended class, formed by consultancy group, created an image for my consultancy group, and worked with them to select an article to focus on this semester
+* Attended class (2 hours 40 mins)
+* Worked on consultancy website (30 minutes)
+* Looked for articles about conservation that use GIS (30 minutes)
+
 ## Week 3
 This week I attended class, focused on engagement and reviewing old GIS material.
 * Attended class (2 hours 40 mins)
