@@ -92,7 +92,7 @@ To do:
 * Responded to some classmates' discussion posts (10 min)
 * Updated Weekly Report (3 min)
 
-# **September 23, 2021**
+## **September 23, 2021**
 Class: Talked about Geoethics (45 min)
 * Selfie in SWEM [The Map That Changed The World - William Smith](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/23) (20 min)
 * Listened to [Very Spatial PodCast-Episode 637](https://veryspatial.com/2020/03/a-veryspatial-podcast-episode-637/) (1 hours)
