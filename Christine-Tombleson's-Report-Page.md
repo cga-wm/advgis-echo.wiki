@@ -74,13 +74,13 @@ To do:
 
 ## **September 20, 2021**
 
-* Worked on solving Special Works Project 2 (5 hours)
+* Worked on solving [Special Works Project 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (5 hours)
 * Replied to fellow student discussion posts (15 min) 
 
 * Updated Weekly Report (5 min)
 
 ## **September 21, 2021**
-* Class:  Discussed Special Works Project 2 (1.5 hours)
+* Class:  Discussed [Special Works Projects 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (1.5 hours)
 
 * Watched the [What are Geoethics - Class Geoethics Lecture Video](https://cga-wm.github.io/course/adv-gis/lecture-geoethics.html) (10 min)
 
@@ -90,6 +90,7 @@ To do:
 * Watched [Spatial Join YouTube Video ](https://www.youtube.com/watch?v=PWUfmCPHSew) (9 min)
 * Added [Method of the Week: Spatial Join](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/18) to discussion board. (15 Min)
 * Responded to some classmates' discussion posts (10 min)
+* Worked on [Special Works Project 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (3 hours)
 * Updated Weekly Report (3 min)
 
 ## **September 23, 2021**
