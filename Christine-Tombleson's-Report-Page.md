@@ -98,3 +98,9 @@ To do:
 * Selfie in SWEM [The Map That Changed The World - William Smith](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/23) (20 min)
 * Listened to [Very Spatial PodCast-Episode 637](https://veryspatial.com/2020/03/a-veryspatial-podcast-episode-637/) (1 hours)
 * Summarized Podcast and posted on Discussion Page [Very Spatial PodCast Summary - FCC Finds Wireless Carriers Break the Law](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/24) (1.5 hours)
+
+## **September 24, 2021**
+* Brainstormed a name, slogan, and logo for my consultancy (1 hour)
+* Worked on creating pages and content for my Consultancy Website [Geolytic Solutions - The Geospatial Experts](http://geolyticsolutions.weebly.com/) (3.5 hours)
+* Started reading paper to review [Fossil Site Prediction Paper](https://www.sciencedirect.com/science/article/abs/pii/S0031018207002362?via%3Dihub) (30 min) 
+
