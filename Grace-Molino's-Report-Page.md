@@ -43,3 +43,4 @@
 
 30 minutes
 * found a geospatial-related book in Swem and took a selfie. Posted in the [Discussion forum](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/27). 
+* responded to another discussion post. 
