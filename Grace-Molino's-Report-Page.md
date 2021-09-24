@@ -42,4 +42,4 @@
 * posted my weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/22) summarizing the podcast.
 
 30 minutes
-* found a geospatial-related book in Swem and took a selfie. Posted in the Discussion forum. 
+* found a geospatial-related book in Swem and took a selfie. Posted in the [Discussion forum](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/27). 
