@@ -6,7 +6,7 @@ Class:
 
   _Time: 1.5 hours_
 
-## **September 6**
+## **September 6, 2021**
 Worked through the Getting Started Checklist. 
 * Reviewed the academic calendar
 * Reviewed the syllabus
