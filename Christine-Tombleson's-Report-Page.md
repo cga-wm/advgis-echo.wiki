@@ -81,7 +81,6 @@ To do:
 
 ## **September 21, 2021**
 * Class:  Discussed [Special Works Projects 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (1.5 hours)
-
 * Watched the [What are Geoethics - Class Geoethics Lecture Video](https://cga-wm.github.io/course/adv-gis/lecture-geoethics.html) (10 min)
 
 ## **September 22, 2021**
