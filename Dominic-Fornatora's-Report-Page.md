@@ -19,6 +19,6 @@ As a consultancy, we created a:
 * logo
 * slogan
 
-We also began the process of making a website and searching for possible paper for the Reproducibility Project.
+We also began the process of making a [website](https://cartoconsulting.weebly.com/) and searching for possible paper for the Reproducibility Project.
 
 I also organized some of my content in AGOL on Friday.
