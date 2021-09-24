@@ -22,7 +22,7 @@ As a consultancy, we created a:
 We also began the process of making a [website](https://cartoconsulting.weebly.com/) and searching for possible paper for the Reproducibility Project.
 
 I also organized some of my content in AGOL on Friday.
-### Week 4
+## Week 4
 On Tuesday (9/21), we looked over [special works #2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) as a class and shared our first impressions and strategies on how to address the assignment (1 hr)
 
 On Thursday (9/23), our consultancy did the following (1 hr):
