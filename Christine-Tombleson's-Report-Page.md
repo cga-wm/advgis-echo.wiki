@@ -102,5 +102,5 @@ To do:
 * Brainstormed a name, slogan, and logo for my consultancy (1 hour)
 * Worked on creating pages and content for my Consultancy Website [Geolytic Solutions - The Geospatial Experts](http://geolyticsolutions.weebly.com/) (3.5 hours)
 * Started reading paper to review [Fossil Site Prediction Paper](https://www.sciencedirect.com/science/article/abs/pii/S0031018207002362?via%3Dihub) (30 min) 
-* -[x] Need to figure out how to build blog site in Weebly
+* -[ ] Need to figure out how to build blog site in Weebly
 
