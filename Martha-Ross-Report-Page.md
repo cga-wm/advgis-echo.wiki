@@ -2,7 +2,7 @@
 
 ## Week 2
 
-Tuesday, 9/7 (80 min)
+__Tuesday, 9/7 (80 min)__
 
 -Reviewed the syllabus and class expectations
 
@@ -14,7 +14,7 @@ Tuesday, 9/7 (80 min)
 
 ------
 
-Thursday, 9/9 (80 min)
+__Thursday, 9/9 (80 min)__
 
 -Spent time navigating and becoming comfortable with GitHub
 
@@ -31,7 +31,7 @@ To do next week:
 
 ## Week 3
 
-Tuesday, 9/14 (80 min)
+__Tuesday, 9/14 (80 min)__
 
 - Started solving Special Works 1 in class
 
@@ -48,7 +48,7 @@ To do next class:
 ---------
 
 
-Thursday, 9/16 (80 min)
+__Thursday, 9/16 (80 min)__
 
 -Created consultancy name, logo, slogan, and website.
     * See [website](https://sites.google.com/email.wm.edu/atlas-consultancy/overview) 
@@ -61,7 +61,7 @@ Thursday, 9/16 (80 min)
 
 ## Week 3 
 
-Tuesday, 9/21 (80 min)
+__Tuesday, 9/21 (80 min)__
 
 -Worked on Special Works 2
 
@@ -79,7 +79,7 @@ To do next class (30 min):
 
 ----------
 
-Thursday, 9/23 (80 min)
+__Thursday, 9/23 (80 min)__
 
 -Class reviewed geoethics and some issues in geoethics.
 
@@ -88,7 +88,7 @@ Thursday, 9/23 (80 min)
 -Spent the rest of the class working 
 
 
-To do next class:
+To do next class (30 min):
 
 [] Review Special Works 3
 
