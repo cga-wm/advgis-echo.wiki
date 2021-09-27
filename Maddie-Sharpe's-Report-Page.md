@@ -8,6 +8,7 @@ This week I attended class, formed by consultancy group, created an image for my
     * Chose special works 2
 * Worked on consultancy website (30 minutes)
 * Looked for articles about conservation that use GIS (30 minutes)
+* Did an ArcGIS tutorial (2 hours)
 
 ## Week 3
 This week I attended class, focused on engagement and reviewing old GIS material.
