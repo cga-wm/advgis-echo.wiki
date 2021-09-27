@@ -2,7 +2,7 @@
 
 ## Week 2
 
-Tuesday, 9/7
+Tuesday, 9/7 (80 min)
 
 -Reviewed the syllabus and class expectations
 
@@ -14,7 +14,7 @@ Tuesday, 9/7
 
 ------
 
-Thursday, 9/9
+Thursday, 9/9 (80 min)
 
 -Spent time navigating and becoming comfortable with GitHub
 
@@ -31,7 +31,7 @@ To do next week:
 
 ## Week 3
 
-Tuesday, 9/14
+Tuesday, 9/14 (80 min)
 
 - Started solving Special Works 1 in class
 
@@ -48,7 +48,7 @@ To do next class:
 ---------
 
 
-Thursday, 9/16
+Thursday, 9/16 (80 min)
 
 -Created consultancy name, logo, slogan, and website.
     * See [website](https://sites.google.com/email.wm.edu/atlas-consultancy/overview) 
@@ -61,7 +61,7 @@ Thursday, 9/16
 
 ## Week 3 
 
-Tuesday, 9/21
+Tuesday, 9/21 (80 min)
 
 -Worked on Special Works 2
 
@@ -71,8 +71,16 @@ Tuesday, 9/21
 
 To do next class:
 
-[ ] Watch 8 min. lecture on geoethics.
+[X] Watch 8 min. lecture on geoethics.
 
-[ ] Review articles to choose from for reproducibility. 
+[X] Review articles to choose from for reproducibility. 
 
 [X] Respond to discussion post for the week.
+
+
+Thursday, 9/23 (80 min)
+-Class reviewed geoethics and some issues in geoethics.
+
+-Worked in consultancy to pick an [article](https://peerj.com/articles/11830/) to use for our reproducibility project.
+
+-Spent the rest of the class working 
