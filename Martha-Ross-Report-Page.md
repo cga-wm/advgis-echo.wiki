@@ -69,7 +69,7 @@ Tuesday, 9/21 (80 min)
 
 -Consultancy decided to work on Special Works 2 as a team.
 
-To do next class:
+To do next class (30 min):
 
 [X] Watch 8 min. lecture on geoethics.
 
@@ -77,10 +77,19 @@ To do next class:
 
 [X] Respond to discussion post for the week.
 
+----------
 
 Thursday, 9/23 (80 min)
+
 -Class reviewed geoethics and some issues in geoethics.
 
 -Worked in consultancy to pick an [article](https://peerj.com/articles/11830/) to use for our reproducibility project.
 
 -Spent the rest of the class working 
+
+
+To do next class:
+
+[] Review Special Works 3
+
+[X] Update weekly report
