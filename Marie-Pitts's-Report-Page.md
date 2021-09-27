@@ -2,7 +2,7 @@
 
 ### Week 4 | Sept 26
 
-Total: 
+Total: 8 hrs
 -   0.5 hrs - Completed SWEM selfie. Realized I could drag/drop images into the Discussion post instead of putting the image on Google Drive and embedding the link.
 -   0.5 hrs - Discussion posts, comments, reactions 
 -   1 hr - **Reproducibility paper**: Searched for and selected paper, submitted for approval
