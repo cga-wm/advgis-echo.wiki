@@ -50,3 +50,4 @@
 1.5 hours
 * set up website and submitted paper for consultancy project.
 * reviewed discussion posts from the weekend. 
+* scheduled Progress Report and Final Eval with Davis. 
