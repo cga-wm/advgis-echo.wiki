@@ -7,6 +7,7 @@ Total:
 
 
 <br/>
+
 ### Week 4 | Sept 26
 
 Total: 8 hrs
