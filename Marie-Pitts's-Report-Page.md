@@ -7,11 +7,12 @@ Total:
 -   0.5 hrs - Discussion posts, comments, reactions 
 -   1 hr - **Reproducibility paper**: Searched for and selected paper, submitted for approval
 -   1 hr - **Special Works**: Explored Special Works, selected my two of interest, created graduate GroupMe chat group to organize what we present to class so we don't duplicate. Watched video for Special Works 3.
--   2 hr - **Consultancy**: 
+-   5 hr - **Consultancy**: 
     * Decided on name, slogan
     * created logo from creative commons Google Image search and PowerPoint. 
     * Posted Issue asking class why they chose whatever free website creation service they did.
     * Made Weebly account and played around with templates.
+    * Created homepage
 
 <br/>
 
