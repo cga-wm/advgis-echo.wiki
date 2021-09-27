@@ -1,5 +1,12 @@
 # A Log of Weekly Activities  
 
+### Week 5 | Oct 3
+
+Total: 
+-   0.5 hrs - Discussion posts, comments, reactions 
+
+
+<br/>
 ### Week 4 | Sept 26
 
 Total: 8 hrs
