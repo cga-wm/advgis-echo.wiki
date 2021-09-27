@@ -44,3 +44,9 @@
 30 minutes
 * found a geospatial-related book in Swem and took a selfie. Posted in the [Discussion forum](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/27). 
 * responded to another discussion post. 
+
+# 4. Week 5: September 27-October 1
+
+1.5 hours
+* set up website and submitted paper for consultancy project.
+* reviewed discussion posts from the weekend. 
