@@ -8,3 +8,10 @@ This week I went through the syllabus and created a copy of the master checklist
 # Week 3 - end 9/17
 This week I formed my consultancy
 * I also posted my *Question of the Week*
+
+# Week 4 - end 9/24
+This week I worked on the Special Works 2
+* I worked on picking an article with my consultancy (1 hour)
+* I made the logo for my consultancy group (10 minutes)
+
+# Week 5 - end 10/1
