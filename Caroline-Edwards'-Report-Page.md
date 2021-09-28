@@ -1,14 +1,14 @@
-# Week 1 - 9/2
+``````## Week 1 - 9/2``````
 This week we had our first day of class where we all participated in a ice breaker activity
 * Completed the icebreaker challenge! (60 min)
-# Week 2 - 9/6-9/10
+## Week 2 - 9/6-9/10
 This week I began working through the Getting Stared section of the Master Checklist and generally getting organized for the class:
 * Reviewed academic calendar & syllabus - both before and during class (60 min)
 * Updated ArcGIS online and GitHub accounts, got added to the echo squad/ advanced GIS class, and joined the class GroupMe (30 min)
 * Chose the **programming** focus (2 min)
 * created my Report Wiki (30 min)
 * Introduced myself on the Welcome page (10 min)
-# Week 3 - 9/13-9/19
+## Week 3 - 9/13-9/19
 This week we did class on zoom - we talked about special works #1 on Tuesday, and created our consultancies on Thursday
 * Reviewed special works project 1 before class - found map article and brainstormed (30 min)
 * Tuesday - went over special works project 1 in class (90 min)
