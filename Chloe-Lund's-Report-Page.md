@@ -13,5 +13,7 @@ This week I formed my consultancy
 This week I worked on the Special Works 2
 * I worked on picking an article with my consultancy (1 hour)
 * I made the logo for my consultancy group (10 minutes)
+* I found my data share for the week! (30 minutes)
 
 # Week 5 - end 10/1
+
