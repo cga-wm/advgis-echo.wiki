@@ -60,7 +60,7 @@ Our next steps:
 
 ***
 
-## Week 1-2: 09 September
+## Week 1-2: 10 September
 > I used the first two weeks to get acquainted with all the course materials such as the syllabus, Github, ArcGIS Online, and more...
 ### Github
 - [x] Created an account
