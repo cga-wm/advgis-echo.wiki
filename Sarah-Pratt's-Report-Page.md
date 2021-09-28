@@ -7,7 +7,7 @@
 ### Consultancy
 
 What we need to do next:
-* Propose a paper:
+* Propose a paper: https://peerj.com/articles/11830/
 * Decide on a Special Works project:
 * Work on website
    - [ ] Start the blog
