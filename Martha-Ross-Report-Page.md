@@ -95,7 +95,7 @@ To do next class (30 min):
 [X] Update weekly report
 
 
-*** Week 5
+## Week 5
 
 __Tuesday, 9/28 (80 min)__
 
