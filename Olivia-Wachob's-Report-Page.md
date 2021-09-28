@@ -14,5 +14,8 @@
 * Responded or reacted to discussion posts (30 mins)
 
 # Week 4
-
+* Worked on Special Works 2 in class (80 mins)
+* Continued editing and working on our consultancy's website (1 hour)
+* Looked for material and posted my selfie in swem in the discussions (1 hour)[here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/21)
+*Listened to an episode of the geospatial podcast (1 hr)
 
