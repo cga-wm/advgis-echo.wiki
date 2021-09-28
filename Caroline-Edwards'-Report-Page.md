@@ -1,4 +1,4 @@
-``````## Week 1 - 9/2``````
+## Week 1 - 9/2
 This week we had our first day of class where we all participated in a ice breaker activity
 * Completed the icebreaker challenge! (60 min)
 ## Week 2 - 9/6-9/10
@@ -13,11 +13,10 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Reviewed special works project 1 before class - found map article and brainstormed (30 min)
 * Tuesday - went over special works project 1 in class (90 min)
 * Thursday - created consultancies, decided on our consultancy name, logo, and began creating the website (90 min)
-# Week 4 - 9/20-2/26
+## Week 4 - 9/20-2/26
 * Monday - worked on creating website for our consultancy (60 min)
 * Monday - posted Question of the week - asked about the difference between ArcGIS and QGIS (15 min)
 * Tuesday - went through special works project 2 during class. Brainstormed what we were given and the methodologies we need to complete. Began thinking of how to approach the project. (90 min)
 * Thursday - Before class I listened to the Geoethics lecture. During class we got our reproducibility paper approved and then began looking for data and formulating a plan moving forward. (90 min)
-
-
-
+## Week 5 - 9/27-10/3
+* Monday - Spent some time looking for an interesting dataset to post for data share of the week. I found on dataset interesting to me that represented food deserts across the United States. Here's the [data share](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/29)!
