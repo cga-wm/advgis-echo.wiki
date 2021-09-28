@@ -5,3 +5,5 @@
 
 #  Week 2
 * This week I started going through the master checklist, and completed the getting started section (2 hours)
+* Started deciding who I wanted to work with for my consultancy based on similar interests and different strengths (1 hour)
+
