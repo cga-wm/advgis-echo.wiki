@@ -29,3 +29,11 @@ Week 3 was spent beginning work on various projects that should continue through
 * Began to prepare for Question of the Week in Week 4.
 * Formed a consultancy with three other students.
 * Spent roughly 2.5 hours accomplishing the above tasks.
+
+## Week 4 Report
+* Asked my Question of the Day on GitHub.
+* Began to examine Special Works Project 2.
+* Contemplated the ways that topographic data could be applied to solve this project.
+* Submitted consultancy paper proposal and received approval.
+* Began to collect data for variables for reproducibility project.
+* Spent roughly 3 hours on above tasks.
