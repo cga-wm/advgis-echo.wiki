@@ -59,7 +59,7 @@ __Thursday, 9/16 (80 min)__
 -Look at Special Works 2 before class on Tuesday.
 
 
-## Week 3 
+## Week 4 
 
 __Tuesday, 9/21 (80 min)__
 
@@ -93,3 +93,16 @@ To do next class (30 min):
 [] Review Special Works 3
 
 [X] Update weekly report
+
+
+*** Week 5
+
+__Tuesday, 9/28 (80 min)__
+
+- Reviewed Special Works 3 and discussed ways to solve it as a class.
+
+To do next class:
+
+[X] Update weekly report
+
+[] Read consultancy article and be prepared to talk about geoprocesses in consultancy.
