@@ -17,7 +17,7 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Monday - worked on creating website for our consultancy (60 min)
 * Monday - posted Question of the week - asked about the difference between ArcGIS and QGIS (15 min)
 * Tuesday - went through special works project 2 during class. Brainstormed what we were given and the methodologies we need to complete. Began thinking of how to approach the project. (90 min)
-* Thursday - 
+* Thursday - Before class I listened to the Geoethics lecture. During class we got our reproducibility paper approved and then began looking for data and formulating a plan moving forward. (90 min)
 
 
 
