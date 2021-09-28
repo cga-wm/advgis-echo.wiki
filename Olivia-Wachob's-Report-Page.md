@@ -18,4 +18,5 @@
 * Continued editing and working on our consultancy's website (1 hour)
 * Looked for material and posted my selfie in swem in the discussions [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/21)
 *Listened to an episode of the geospatial podcast (1 hr)
+* In class Thursday, continued working on the consultancy website and picking a new paper (80 mins).
 
