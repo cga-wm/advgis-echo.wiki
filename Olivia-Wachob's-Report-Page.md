@@ -11,4 +11,8 @@
 * In class this week, I worked on Special works 1 as a class and realized that I am not nearly as quick about pasting links as others (80 mins)
 * Prepared and researched my ethics topic of the week discussion [post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/11) (1 hour)
 * Officially formed consultancy on Thursday, spent the class time figuring out what site to build our website, and what paper we should choose(80 mins)
+* Responded or reacted to discussion posts (30 mins)
+
+#Week 4
+
 
