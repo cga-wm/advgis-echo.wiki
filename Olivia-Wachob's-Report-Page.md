@@ -4,4 +4,4 @@
 * **Time spent:** 1 hour outside class.
 
 #  Week 2
-*
+* This week I started going through the master checklist, and completed the getting started section (2 hours)
