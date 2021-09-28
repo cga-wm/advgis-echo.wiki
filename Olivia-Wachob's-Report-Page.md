@@ -13,6 +13,6 @@
 * Officially formed consultancy on Thursday, spent the class time figuring out what site to build our website, and what paper we should choose(80 mins)
 * Responded or reacted to discussion posts (30 mins)
 
-#Week 4
+# Week 4
 
 
