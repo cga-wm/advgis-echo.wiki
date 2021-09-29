@@ -1,3 +1,16 @@
+***
+
+## Week 5: 01 October
+> I used the fourth week to read through our proposed paper, discuss creating a video to summarize the paper, and try to keep up with the Master Checklist...
+
+### Paper
+
+* Create a Google Doc with the following:
+   - [ ] Background
+   - [ ] Methods
+   - [ ] Results
+   - [ ] First impressions
+* Find a good time to Zoom to create the video:
 
 ***
 
@@ -11,7 +24,7 @@ What we need to do next:
 * Decide on a Special Works project:
 * Work on website
    - [ ] Start the blog
-   - [ ] Add proposed paper link
+   - [X] Add proposed paper link
 
 ### Tasks Completed
 - [X] Respond to more than five discussions
@@ -35,8 +48,8 @@ I'm looking forward to working with my consultancy, all three of us have similar
 * Website: https://sites.google.com/email.wm.edu/atlas-consultancy/overview
 
 Our next steps:
-- [ ] Find a paper
-- [ ] Add more to our website
+- [X] Find a paper
+- [X] Add more to our website
 
 ### Master Checklist
 
