@@ -55,13 +55,13 @@ Our next steps:
 
 * Finish these tasks by Week 4
 
-- [ ] Listen to [Geoethics Lecture](https://cga-wm.github.io/course/adv-gis/lectures/geoethics/#/what-are-geoethics)
+- [X] Listen to [Geoethics Lecture](https://cga-wm.github.io/course/adv-gis/lectures/geoethics/#/what-are-geoethics)
 - [ ] Complete 2 additional tutorials
 - [ ] Complete 3 notebooks
 
 * Finish these tasks by Week 5
 
-- [ ] Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata)
+- [X] Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata)
 - [ ] Complete 2 additional tutorials
 - [ ] Complete 3 notebooks
 
@@ -79,7 +79,7 @@ Our next steps:
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
 
-![30%](https://progress-bar.dev/30)
+![40%](https://progress-bar.dev/40)
 
 I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes.
 
