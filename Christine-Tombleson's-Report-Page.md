@@ -106,3 +106,24 @@ To do:
 * Updated checklist, spreadsheets, and my calendar with client meeting, live special works solution, and final exam questions dates and times (10 min) 
 * -[ ] Need to figure out how to build blog site in Weebly
 
+## **September 27, 2021**
+* Reviewed Special Works Project 3 videos and mp3.  Looked for data. (3 hours)
+
+## **September 28, 2021**
+* Class - Discussed Special Works Project 3 - Watershed Delineation (1.5 hours)
+1. Talked about elevation data and cell size
+1. Resampling techniques to change the resolution of the data   
+1. Filling data, Flow Direction in pixels, Flow Accumulation in pixels
+1. Talked about where to find elevation data - National Map USGS 
+
+* Downloaded data - The pixel size of the data I downloaded was 10 feet (it was projected in CA state plane), I resampled to 32.8084 feet to equal 10 meters
+1. Ran Fill Raster
+1. Ran Flow Direction
+1. Ran Flow Accumulation
+1. Data got stuck and the raster showed data in content page put showed No Data using select.  Opened up a new ArcGIS Pro Project and it worked. 
+1. Was confused at pour point.  Data was getting messed up, it appeared  (3 hours)
+
+## **September 29 2021**
+* Posted Question of the Week 
+* Updated Weekly Log
+* Redid GIS steps to figure out to get rid of messed up layers 
