@@ -54,7 +54,7 @@
 * wrote weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/32).
 
 0.5 hours
-* read through new discussion posts and commented on one.
+* read through new discussion posts and commented on two.
 
 1.5 hours
 * worked on Special Works 3.
