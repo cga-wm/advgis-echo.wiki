@@ -124,6 +124,6 @@ To do:
 1. Was confused at pour point.  Data was getting messed up, it appeared  (3 hours)
 
 ## **September 29 2021**
-* Posted Question of the Week 
+* Posted Question of the Week [Using GIS ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/36)
 * Updated Weekly Log
 * Redid GIS steps to figure out to get rid of messed up layers 
