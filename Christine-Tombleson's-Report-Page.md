@@ -110,7 +110,7 @@ To do:
 * Reviewed Special Works Project 3 videos and mp3.  Looked for data. (3 hours)
 
 ## **September 28, 2021**
-* Class - Discussed Special Works Project 3 - Watershed Delineation (1.5 hours)
+* Class - Discussed [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) - Watershed Delineation (1.5 hours)
 1. Talked about elevation data and cell size
 1. Resampling techniques to change the resolution of the data   
 1. Filling data, Flow Direction in pixels, Flow Accumulation in pixels
