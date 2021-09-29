@@ -53,8 +53,9 @@
 * scheduled Progress Report and Final Eval with Davis. 
 * wrote weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/32).
 
-0.5 hours
+1 hour
 * read through new discussion posts and commented on two.
+* started drafting geoethics podcast script.
 
 2 hours
 * worked on Special Works 3. Posted in Issue to get some help with a problem I was stuck with. Learned how to use a new tool: Con.
