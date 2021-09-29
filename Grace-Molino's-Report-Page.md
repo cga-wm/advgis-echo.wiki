@@ -56,5 +56,11 @@
 0.5 hours
 * read through new discussion posts and commented on two.
 
-1.5 hours
-* worked on Special Works 3.
+2 hours
+* worked on Special Works 3. Posted in Issue to get some help with a problem I was stuck with. Learned how to use a new tool: Con.
+
+0.5 hours
+* paper was approved for reproducibility project. 
+* wrote blog post for website.
+
+
