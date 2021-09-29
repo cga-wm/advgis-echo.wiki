@@ -52,3 +52,9 @@
 * reviewed discussion posts from the weekend. 
 * scheduled Progress Report and Final Eval with Davis. 
 * wrote weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/32).
+
+0.5 hours
+* read through new discussion posts and commented on one.
+
+1.5 hours
+* worked on Special Works 3.
