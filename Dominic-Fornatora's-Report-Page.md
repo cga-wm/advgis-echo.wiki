@@ -31,3 +31,7 @@ In class, our consultancy did the following (1 hr):
 * Finalized our [paper](https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=2524&context=open_etd) for the reproducibility project
 * Began reading about the methods and data sources of the paper
 * Started researching the data sources 
+## Week 5
+On Tuesday (9/28), we looked over special works #3 as a class and shared our first impressions (1 hr)
+
+On Thursday, our consultancy divided up sections of our paper to handle individually. I also began making slides to show for our video that aims to summarize our article (1 hr)
