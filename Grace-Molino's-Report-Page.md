@@ -64,4 +64,8 @@
 * paper was approved for reproducibility project. 
 * wrote blog post for website.
 
+1 hour 
+* read approved paper again.
+* began looking for datasets.
+
 
