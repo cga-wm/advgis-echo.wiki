@@ -32,6 +32,7 @@ In class, our consultancy did the following (1 hr):
 * Began reading about the methods and data sources of the paper
 * Started researching the data sources 
 ## Week 5
-On Tuesday (9/28), we looked over special works #3 as a class and shared our first impressions (1 hr)
+On Tuesday (9/28), we looked over [special works #3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) as a class and shared our first impressions (1 hr)
 
-On Thursday, our consultancy divided up sections of our paper to handle individually. I also began making slides to show for our video that aims to summarize our article (1 hr)
+On Thursday, our consultancy divided up sections of our paper to handle individually. I will be focusing on section 6.2, which is scatter plot matrices of race, poverty, and median income.
+ I also began making slides to show for our video that aims to summarize our article (1 hr)
