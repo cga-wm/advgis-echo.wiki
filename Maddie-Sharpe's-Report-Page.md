@@ -1,5 +1,10 @@
 # Log of Weekly Activities
 
+## Week 5
+This week I attended class, and, with my consultancy group, began to dissect our article.
+* Attend class (2 hours 40 minutes)
+* Read and understood our chosen article (1 hour)
+
 ## Week 4
 This week I attended class, formed by consultancy group, created an image for my consultancy group, and worked with them to select an article to focus on this semester
 * Attended class (2 hours 40 mins)
