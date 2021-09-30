@@ -33,7 +33,7 @@ After reading this and starting to understand more about the importance of metad
 ***
 
 ### Week 5 (9/28, 9/30)
-
+This week I had my first data share for the discussion board, I shared the ethics of the week and discussed the US census privacy issues for Virginia. This writeup didn't take too long since it relates pretty closely to my one credit gis redistricting class I'm taking. Additionally, I organized all my arcGIS content into folders, and started adding metadata to publicly shared layers. The organizing into folders only took around 10 minutes, but I know the next part will take much longer. I also wrote up a short script for our reproducability project. 
 ***
 
 ### Week 6 (10/5, 10/7)
