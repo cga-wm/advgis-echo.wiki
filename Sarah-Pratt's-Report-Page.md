@@ -23,7 +23,7 @@ What we need to do next:
 * Propose a paper: https://peerj.com/articles/11830/
 * Decide on a Special Works project:
 * Work on website
-   - [ ] Start the blog
+   - [X] Start the blog
    - [X] Add proposed paper link
 
 ### Tasks Completed
