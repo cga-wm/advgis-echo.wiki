@@ -16,4 +16,5 @@ This week I worked on the Special Works 2
 * I found my data share for the week! (30 minutes)
 
 # Week 5 - end 10/1
+ This week I worked on my ethics share for the week and met with my consultancy group
 
