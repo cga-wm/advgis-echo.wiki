@@ -10,7 +10,7 @@
    - [ ] Methods
    - [ ] Results
    - [ ] First impressions
-* Find a good time to Zoom to create the video:
+* Find a good day to Zoom to create the video: 14 October
 
 ***
 
