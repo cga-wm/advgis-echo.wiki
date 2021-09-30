@@ -5,7 +5,7 @@
 
 ### Paper
 
-* Create a Google Doc with the following:
+* Create a Google Doc with the following: https://docs.google.com/document/d/1gDAKn5KTwSEawvgNIPjRBaaMd1MbCfVB4j9z-a02cM8/edit
    - [ ] Background
    - [ ] Methods
    - [ ] Results
