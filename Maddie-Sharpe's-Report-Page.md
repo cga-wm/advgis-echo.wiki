@@ -3,6 +3,10 @@
 ## Week 5
 This week I attended class, and, with my consultancy group, began to dissect our article.
 * Attend class (2 hours 40 minutes)
+    * Introduction to Special Works 3
+    * Created a Google Doc with my Consultancy to start collecting information to be used in our videos regarding our chosen [article](https://peerj.com/articles/11830/)
+    * Signed up for our client meeting
+    * Decided on deadlines for consultancy work
 * Read and understood our chosen article (1 hour)
 
 ## Week 4
