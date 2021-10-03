@@ -4,6 +4,8 @@
 
 Total: 
 -   0.75 hrs - Discussion posts, comments, reactions 
+-   1 hr - Scheduling out tasks for rest of semester
+
 
 
 <br/>
