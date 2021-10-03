@@ -3,7 +3,7 @@
 ### Week 5 | Oct 3
 
 Total: 
--   0.5 hrs - Discussion posts, comments, reactions 
+-   0.75 hrs - Discussion posts, comments, reactions 
 
 
 <br/>
