@@ -136,4 +136,4 @@ To do:
 
 ## **October 4, 2021**
 * Posted Data Share of the 
-* Read about Metadata
+* Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata) (10 min)
