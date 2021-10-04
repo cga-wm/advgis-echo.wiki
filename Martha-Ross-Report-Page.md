@@ -129,3 +129,6 @@ To do next class:
 ## Week 6
 
 __Tuesday, 10/5 (80 min)__
+
+- Reviewed Special Works 4 as a class.
+* See shared google doc [here](
