@@ -68,4 +68,7 @@
 * read approved paper again.
 * began looking for datasets.
 
+# 5. Week 6: October 4-8
 
+0.5 hours
+* responded to 2 discussion posts.
