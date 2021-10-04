@@ -131,4 +131,4 @@ To do next class:
 __Tuesday, 10/5 (80 min)__
 
 - Reviewed Special Works 4 as a class.
-* See shared google doc [here](
+* See shared google doc [here](https://docs.google.com/document/d/1lzVDGyGrbupVeWuNrusXDvVBA96kQxjzJvoPtz7ctew/edit?usp=sharing)
