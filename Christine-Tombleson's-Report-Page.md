@@ -129,4 +129,7 @@ To do:
 * Redid GIS steps to figure out to get rid of messed up layers 
 
 ## **September 30, 2021**
-* Worked on Special Works Project 3 
+* Worked on [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) (5 hours)
+
+## **October 1, 2021**
+* Worked on [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) (5 hours)
