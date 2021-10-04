@@ -135,5 +135,7 @@ To do:
 * Worked on [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) (5 hours)
 
 ## **October 4, 2021**
-* Posted Data Share of the 
+* Posted [Data Share of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/42) (15 min)
+* Responded to classmate posts (10 min)
 * Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata) (10 min)
+* Updated Weekly Report (10 min)
