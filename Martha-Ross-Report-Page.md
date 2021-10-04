@@ -103,6 +103,28 @@ __Tuesday, 9/28 (80 min)__
 
 To do next class:
 
-[X] Update weekly report
+-[X] Update weekly report
 
-[] Read consultancy article and be prepared to talk about geoprocesses in consultancy.
+-[X] Read consultancy article and be prepared to talk about geoprocesses in consultancy.
+
+
+__Thursday, 9/30 (80 min)__
+
+-Reviewed article
+
+-Planned dates to record consultancy videos
+
+-Chose client progress report meeting date. (See google sheets (here) [https://docs.google.com/spreadsheets/u/1/d/18rArUjK1Yq-Td0zPV9sLlIH4h9k0C4euAnDD3ljlhhI/edit?usp=sharing])
+
+- Outlined background, methods, and results of the paper to include in the website as well as the consultancy videos.
+
+To do next class:
+
+-[] Prepare Special Works 4 folder
+
+-[] Brainstorm ethics of the week discussion post. (See discussion link (here) [https://github.com/orgs/cga-wm/teams/echo-squad/discussions])
+--------
+
+## Week 6
+
+__Tuesday, 10/5 (80 min)__
