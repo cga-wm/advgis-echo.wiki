@@ -127,3 +127,6 @@ To do:
 * Posted Question of the Week [Using GIS ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/36)
 * Updated Weekly Log
 * Redid GIS steps to figure out to get rid of messed up layers 
+
+## **September 30, 2021**
+* Worked on Special Works Project 3 
