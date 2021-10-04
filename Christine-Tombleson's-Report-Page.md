@@ -133,3 +133,7 @@ To do:
 
 ## **October 1, 2021**
 * Worked on [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) (5 hours)
+
+## **October 4, 2021**
+* Posted Data Share of the 
+* Read about Metadata
