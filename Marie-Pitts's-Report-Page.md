@@ -2,10 +2,10 @@
 
 ### Week 5 | Oct 3
 
-Total: 
--   0.75 hrs - Discussion posts, comments, reactions 
+Total: 5
+-   1 hr - Discussion posts, comments, reactions 
 -   1 hr - Scheduling out tasks for rest of semester. I'm panicking because a third of the semester is gone and I haven't gotten nearly enough done yet. Maybe mapping out more items on the calendar will help, but it feels like throwing darts in the dark because I don't know how long each task will actually take me.
--   2.5 hrs - Trying to find another reproducibility article after finding out my original choice wasn't going to work. I searched for open source journals and open source data, but kept coming up empty-handed because 1) the topic seemed overwhelmingly complicated and/or 2) the data links were to non-English sites and/or 3) the article was open source but the data was not. The Open Data items were sometimes just the data itself. I tried looking at the articles other groups had chosen. I also contacted the other grad students for advice. 
+-   3 hrs - Trying to find another reproducibility article after finding out my original choice wasn't going to work. I searched for open source journals and open source data, but kept coming up empty-handed because 1) the topic seemed overwhelmingly complicated and/or 2) the data links were to non-English sites and/or 3) the article was open source but the data was not. The Open Data items were sometimes just the data itself. I tried looking at the articles other groups had chosen. I also contacted the other grad students for advice. 
 
 
 
