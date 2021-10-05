@@ -1,6 +1,6 @@
 # Log of Weekly Activities
 
-##Week 6 
+## Week 6 
 * Attended Class (2 hours 40 minutes)
 * Data Share of the Week (30 minutes)
 
