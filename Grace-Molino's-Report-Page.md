@@ -70,5 +70,6 @@
 
 # 5. Week 6: October 4-8
 
-0.5 hours
+1 hour
 * responded to 2 discussion posts.
+* picked a new paper for reproducibility project.
