@@ -143,9 +143,18 @@ To do:
 ## **October 5, 2021**
 * [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) Reviewed and started to fill out at least initially forming some thoughts (45 min)
 * Class - Workflows in GIS; Model Builder (1.5 hours)
-    a[] Read consultancy paper
+> Need to:
+- [ ] Read my consultancy paper
+- [ ] Start my blog
 
-    a[] Start Blog
-    
+![5%] (https://progress-bar.dev/5) 
+
+> I used the first two weeks to get acquainted with all the course materials such as the syllabus, Github, ArcGIS Online, and more...
+### Github
+- [x] Created an account
+- [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
+
+![40%](https://progress-bar.dev/40)
+
     
 
