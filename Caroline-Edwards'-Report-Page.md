@@ -20,5 +20,5 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Thursday - Before class I listened to the Geoethics lecture. During class we got our reproducibility paper approved and then began looking for data and formulating a plan moving forward. (90 min)
 ## Week 5 - 9/27-10/3
 * Monday - Spent some time looking for an interesting dataset to post for data share of the week. I found on dataset interesting to me that represented food deserts across the United States. Here's the [data share](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/29)! (20 min)
-* Tuesday - 
+* Tuesday - Worked through special works project 3 during class
 * Thursday - Worked with consultancy during class. Spent awhile troubleshooting some joins for our consultancy, but ended up completing it. 
