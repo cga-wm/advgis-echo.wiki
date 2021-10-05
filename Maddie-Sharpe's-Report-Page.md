@@ -1,5 +1,9 @@
 # Log of Weekly Activities
 
+##Week 6 
+* Attended Class (2 hours 40 minutes)
+* Data Share of the Week (30 minutes)
+
 ## Week 5
 This week I attended class, and, with my consultancy group, began to dissect our article.
 * Attend class (2 hours 40 minutes)
