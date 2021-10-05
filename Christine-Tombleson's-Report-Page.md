@@ -147,7 +147,7 @@ To do:
 - [ ] Read my consultancy paper
 - [ ] Start my blog
 
-![5%] (https://progress-bar.dev/5) 
+![5%](https://progress-bar.dev/5) 
 
 > I used the first two weeks to get acquainted with all the course materials such as the syllabus, Github, ArcGIS Online, and more...
 ### Github
