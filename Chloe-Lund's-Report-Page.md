@@ -18,3 +18,5 @@ This week I worked on the Special Works 2
 # Week 5 - end 10/1
  This week I worked on my ethics share for the week and met with my consultancy group
 
+# Week 6 - end 10/8
+
