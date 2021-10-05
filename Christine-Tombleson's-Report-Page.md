@@ -141,4 +141,5 @@ To do:
 * Updated Weekly Report (10 min)
 
 ## **October 5, 2021**
-* [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)Reviewed and started to fill out at least initially forming some thoughts
+* [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) Reviewed and started to fill out at least initially forming some thoughts (45 min)
+* Class - Workflows in GIS; Model Builder (1.5 hours)
