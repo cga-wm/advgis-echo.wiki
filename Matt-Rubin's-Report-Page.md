@@ -37,3 +37,11 @@ Week 3 was spent beginning work on various projects that should continue through
 * Submitted consultancy paper proposal and received approval.
 * Began to collect data for variables for reproducibility project.
 * Spent roughly 3 hours on above tasks.
+
+## Week 5 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Began to examine Special Works Project 3.
+* Examined how watersheds can best be implemented into ArcGIS.
+* Chose two maps to create for the Reproducibility Project.
+* Collected data on Hispanic percentage in Loudoun and El Paso counties.
+* Spent roughly 3 hours on above tasks.
