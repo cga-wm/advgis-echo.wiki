@@ -139,3 +139,6 @@ To do:
 * Responded to classmate posts (10 min)
 * Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata) (10 min)
 * Updated Weekly Report (10 min)
+
+## **October 5, 2021**
+* [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)Reviewed and started to fill out at least initially forming some thoughts
