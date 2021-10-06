@@ -143,6 +143,7 @@ To do:
 ## **October 5, 2021**
 * [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) Reviewed and started to fill out at least initially forming some thoughts (45 min)
 * Class - Workflows in GIS; Model Builder (1.5 hours)
+* Watched [AdvGIS GIS Workflow Tutorial Part 9](https://youtu.be/9cyURd31Ceg?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) (5 min)
 > Need to:
 - [ ] Read my consultancy paper
 - [ ] Start my blog
