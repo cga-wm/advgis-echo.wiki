@@ -7,6 +7,7 @@ Total:
 -   0.75 hrs - Tried again to search for a reproducibility paper. This time focusing on habitat suitability models. Found a promising wolf one, but the data was behind a pay wall on an Indian government site. Found a prairie-chicken HSM but when I tried to follow the citation trail to the lek data, it was an article that W&M did not have access to. Finally found one dealing with python HSM in southern FL.
 -   0.5 hrs - Added consultancy site About Us section.
 -   0.5 hrs - Added Blog page photo and first post.
+-   0.5 hrs - Geoethics podcast: Consulted with Christine as cohost and started outline.
 
 
 <br/>
