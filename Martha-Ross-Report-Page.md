@@ -4,6 +4,9 @@ __Quick Links__
 
 * [Advanced GIS Class Notes](https://docs.google.com/document/d/19VIEx2RmSeRGt9t4qvzwSHnEqA7bcxyWBzMmEcR1hAo/edit)
 * [Advanced GIS Website](https://cga-wm.github.io/course/adv-gis/index.html)
+* [Martha Ross Master Checklist](https://github.com/cga-wm/advgis-echo/issues/20)
+* [Advanced GIS Discussions](https://github.com/orgs/cga-wm/teams/echo-squad/discussions)
+* [Special Works General Link](https://github.com/cga-wm/advgis-echo/tree/main/special_works)
 
 ## Week 2
 
@@ -145,6 +148,8 @@ To do next class:
 -[] Look over Special Works 1 and 2
 
 -[] Choose one to do for reproducibility project
+
+- Completed some items on the master checklist 
 
 - Come prepared to choose a Special Works and work on in with groups on Thursday
 
