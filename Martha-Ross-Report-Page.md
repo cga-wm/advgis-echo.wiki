@@ -148,6 +148,6 @@ To do next class:
 
 - Come prepared to choose a Special Works and work on in with groups on Thursday
 
-__Thursday, 10/7 (80 min)
+__Thursday, 10/7 (80 min)__
 
 -Consultancy work 
