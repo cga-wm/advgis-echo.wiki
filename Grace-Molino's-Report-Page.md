@@ -73,3 +73,7 @@
 1 hour
 * responded to 2 discussion posts.
 * picked a new paper for reproducibility project.
+
+1 hour
+* posted [Discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/46) for this week.
+* read through other posts, commented on 1 and reacted to others. 
