@@ -150,6 +150,8 @@ To do:
 
 ![5%](https://progress-bar.dev/5) 
 
+[AdvGIS GIS Workflow Tutorial Part 10](https://www.youtube.com/watch?v=o5-6A1TTpeE&list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv&index=10)(30 min) 
+
 
     
 
