@@ -1,6 +1,6 @@
 ***
 
-## Week 5: 01 October
+## Week 5
 > I used the fourth week to read through our proposed paper, discuss creating a video to summarize the paper, and try to keep up with the Master Checklist...
 
 ### Paper
@@ -14,7 +14,7 @@
 
 ***
 
-## Week 4: 24 September
+## Week 4
 > I used the fourth week to revisit my consultancy, propose a paper, and finish some of the smaller tasks on the Master Checklist...
 
 ### Consultancy
@@ -35,7 +35,7 @@ I responded to a lot of discussions in one sitting, gotta love procrastinating w
 
 ***
 
-## Week 3: 17 September
+## Week 3
 > I used the third week to create my consultancy and plan out how I will finish some of the tasks on the master checklist this semester...
 
 ### Consultancy 
@@ -73,7 +73,7 @@ Our next steps:
 
 ***
 
-## Week 1-2: 10 September
+## Week 1-2
 > I used the first two weeks to get acquainted with all the course materials such as the syllabus, Github, ArcGIS Online, and more...
 ### Github
 - [x] Created an account
