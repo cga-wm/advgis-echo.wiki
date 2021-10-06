@@ -1,5 +1,10 @@
 # Weekly Reports and Scheduling Updates
 
+__Quick Links__
+
+* [Advanced GIS Class Notes](https://docs.google.com/document/d/19VIEx2RmSeRGt9t4qvzwSHnEqA7bcxyWBzMmEcR1hAo/edit)
+* [Advanced GIS Website](https://cga-wm.github.io/course/adv-gis/index.html)
+
 ## Week 2
 
 __Tuesday, 9/7 (80 min)__
@@ -130,5 +135,19 @@ To do next class:
 
 __Tuesday, 10/5 (80 min)__
 
-- Reviewed Special Works 4 as a class.
-* See shared google doc [here](https://docs.google.com/document/d/1lzVDGyGrbupVeWuNrusXDvVBA96kQxjzJvoPtz7ctew/edit?usp=sharing)
+- Introduction to automation and work flows in ArcGIS Pro
+* Check [Lecture](https://cga-wm.github.io/course/adv-gis/lecture-programming.html)
+
+-Applied work flows to Special Works 3 (watershed delineation) 
+
+To do next class:
+
+-[] Look over Special Works 1 and 2
+
+-[] Choose one to do for reproducibility project
+
+- Come prepared to choose a Special Works and work on in with groups on Thursday
+
+__Thursday, 10/7 (80 min)
+
+-Consultancy work 
