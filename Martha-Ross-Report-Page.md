@@ -158,7 +158,7 @@ __Thursday, 10/7 (80 min)__
 
 - Consultancy work, decided to address Special Works 3 (watershed delineation) as a group
 
-- [x] Mastering Markdown (3 min)
+- [x] Mastering markdown and familiarizing myself with markdown (15 min)
 
 
 
