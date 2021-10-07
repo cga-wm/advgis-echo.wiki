@@ -1,7 +1,23 @@
 ***
 
+## Week 6
+> I used the sixth week to keep adding to the Article Script Google Doc, take a closer look at the Special Works Projects, and do some more Checklist tasks...
+
+### Paper
+
+* Article Script
+   - [ ] Finish Results section
+   - [ ] Create Slideshow:
+
+My consultancy scheduled our Client meeting for 11/11 at 11am.
+
+### Tasks Completed
+   - [ ] Listen to a VerySpatial Podcast
+   - [ ] Additional Tutorials:
+
+
 ## Week 5
-> I used the fourth week to read through our proposed paper, discuss creating a video to summarize the paper, and try to keep up with the Master Checklist...
+> I used the fifth week to read through our proposed paper, discuss creating a video to summarize the paper, and try to keep up with the Master Checklist...
 
 ### Paper
 
@@ -53,13 +69,13 @@ Our next steps:
 
 ### Master Checklist
 
-* Finish these tasks by Week 4
+* Finish these tasks by Week 6
 
 - [X] Listen to [Geoethics Lecture](https://cga-wm.github.io/course/adv-gis/lectures/geoethics/#/what-are-geoethics)
 - [ ] Complete 2 additional tutorials
 - [ ] Complete 3 notebooks
 
-* Finish these tasks by Week 5
+* Finish these tasks by Week 6
 
 - [X] Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata)
 - [ ] Complete 2 additional tutorials
