@@ -38,3 +38,9 @@ On Tuesday (9/28), we looked over [special works #3](https://github.com/cga-wm/a
 
 On Thursday (9/30), our consultancy divided up sections of our paper to handle individually. I will be focusing on section 6.2, which is scatter plot matrices of race, poverty, and median income.
  I also began making slides to show for our video that aims to summarize our article (1 hr)
+## Week 6
+On Tuesday (10/5), we began our introduction to automation in class, which included workflows in GIS and ModelBuilder (1.5 hrs)
+
+On Wednesday (10/6), I worked on Carto Consultancy's slides for our video that will introduce our paper for the reproducibility project (.75 hrs)
+
+On Tuesday (10/7), I worked on beginning the process in section 6.2 of our paper (1.5 hrs)
