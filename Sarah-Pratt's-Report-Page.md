@@ -1,7 +1,13 @@
 ***
 
 ## Week 6
-> I used the sixth week to keep adding to the Article Script Google Doc, take a closer look at the Special Works Projects, and do some more Checklist tasks...
+> I used the sixth week to keep adding to the Article Script Google Doc, take a closer look at the Special Works Projects, keep working on through the paper, and do some more Checklist tasks...
+
+### Special Works
+
+We decided on Special Works 3: https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3
+   - [ ] Find Data
+   - [ ] Clip the Raster
 
 ### Paper
 
@@ -37,7 +43,7 @@ My consultancy scheduled our Client meeting for 11/11 at 11am.
 
 What we need to do next:
 * Propose a paper: https://peerj.com/articles/11830/
-* Decide on a Special Works project:
+* Decide on a Special Works project: https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3
 * Work on website
    - [X] Start the blog
    - [X] Add proposed paper link
