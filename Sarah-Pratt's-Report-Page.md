@@ -13,12 +13,12 @@ We decided on Special Works 3: https://github.com/cga-wm/advgis-echo/tree/main/s
 
 * Article Script
    - [ ] Finish Results section
-   - [ ] Create Slideshow:
+   - [ ] Create Slideshow: https://docs.google.com/presentation/d/1d23YO801a65AP74QrBssjlXzjHOIGY_cZAfHURmMvMk/edit#slide=id.p
 
 My consultancy scheduled our Client meeting for 11/11 at 11am.
 
 ### Tasks Completed
-   - [ ] Listen to a VerySpatial Podcast
+   - [ ] Listen to a VerySpatial Podcast: https://veryspatial.com/2019/08/a-veryspatial-podcast-episode-624/
    - [ ] Additional Tutorials:
 
 
