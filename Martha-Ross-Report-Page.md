@@ -3,6 +3,7 @@
 __Quick Links__
 
 * [Advanced GIS Class Notes](https://docs.google.com/document/d/19VIEx2RmSeRGt9t4qvzwSHnEqA7bcxyWBzMmEcR1hAo/edit)
+* [Consultancy Shared Drive](https://drive.google.com/drive/u/1/folders/1GK90nAvsFgq-fg35LvHdhnISws-99mee)
 * [Advanced GIS Website](https://cga-wm.github.io/course/adv-gis/index.html)
 * [Martha Ross Master Checklist](https://github.com/cga-wm/advgis-echo/issues/20)
 * [Advanced GIS Discussions](https://github.com/orgs/cga-wm/teams/echo-squad/discussions)
@@ -155,4 +156,9 @@ To do next class:
 
 __Thursday, 10/7 (80 min)__
 
--Consultancy work 
+- Couldn't attend class
+
+- Consultancy work, decided to address Special Works 3 (watershed delineation) as a group
+
+
+
