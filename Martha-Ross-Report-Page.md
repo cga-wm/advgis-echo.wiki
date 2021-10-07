@@ -32,9 +32,9 @@ __Thursday, 9/9 (80 min)__
 -------
 To do next week:
 
--[X] Organize due dates for discussion participation
+- [x] Organize due dates for discussion participation
 
--[X] Respond to a discussion post
+- [x] Respond to a discussion post
 
 
 
@@ -50,9 +50,9 @@ __Tuesday, 9/14 (80 min)__
 
 To do next class:
 
--[X]  Work on Special Works 1
+- [x]  Work on Special Works 1
 
--[ ] Start working on schedule for the semester
+- [x] Start working on schedule for the semester
 
 ---------
 
@@ -80,11 +80,11 @@ __Tuesday, 9/21 (80 min)__
 
 To do next class (30 min):
 
-[X] Watch 8 min. lecture on geoethics.
+- [x] Watch 8 min. lecture on geoethics.
 
-[X] Review articles to choose from for reproducibility. 
+- [x] Review articles to choose from for reproducibility. 
 
-[X] Respond to discussion post for the week.
+- [x] Respond to discussion post for the week.
 
 ----------
 
@@ -99,9 +99,9 @@ __Thursday, 9/23 (80 min)__
 
 To do next class (30 min):
 
-[] Review Special Works 3
+- [x] Review Special Works 3
 
-[X] Update weekly report
+- [x] Update weekly report
 
 
 ## Week 5
@@ -112,9 +112,9 @@ __Tuesday, 9/28 (80 min)__
 
 To do next class:
 
--[X] Update weekly report
+- [x] Update weekly report
 
--[X] Read consultancy article and be prepared to talk about geoprocesses in consultancy.
+- [x] Read consultancy article and be prepared to talk about geoprocesses in consultancy.
 
 
 __Thursday, 9/30 (80 min)__
@@ -129,9 +129,7 @@ __Thursday, 9/30 (80 min)__
 
 To do next class:
 
--[] Prepare Special Works 4 folder
-
--[] Brainstorm ethics of the week discussion post. See discussion link [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussion)
+- [x] Brainstorm ethics of the week discussion post. See discussion link [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussion)
 
 --------
 
@@ -146,9 +144,9 @@ __Tuesday, 10/5 (80 min)__
 
 To do next class:
 
--[] Look over Special Works 1 and 2
+- [ ] Look over Special Works 1 and 2
 
--[] Choose one to do for reproducibility project
+- [ ] Choose one to do for reproducibility project
 
 - Completed some items on the master checklist 
 
@@ -159,6 +157,8 @@ __Thursday, 10/7 (80 min)__
 - Couldn't attend class
 
 - Consultancy work, decided to address Special Works 3 (watershed delineation) as a group
+
+- [x] Mastering Markdown (3 min)
 
 
 
