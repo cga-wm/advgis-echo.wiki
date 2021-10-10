@@ -153,8 +153,13 @@ To do:
 * Watched [AdvGIS GIS Workflow Tutorial Part 10](https://www.youtube.com/watch?v=o5-6A1TTpeE&list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv&index=10) (30 min) 
 
 ## **October 9, 2021**
-* Started to review my [Consultancy Paper - Predicting Fossil Locations with GIS & Suitability Analysis](https://www.sciencedirect.com/science/article/abs/pii/S0031018207002362?via%3Dihub) (1 hours)
+* Started to review my [Consultancy Paper - Predicting Fossil Locations with GIS & Suitability Analysis](https://www.sciencedirect.com/science/article/abs/pii/S0031018207002362?via%3Dihub) (2 hours)
 * Looked up on the web [How to Create and Edit a Blog Page in Weebly](http://cpphspersonalproject.weebly.com/uploads/3/9/1/4/39143333/creating_and_editing_a_blog_page_in_weebly.pdf) and made my first blog entry (15 min)
 * Researched and posted GIS Vocabulary of the Week [Vertical Datum](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/48) (25 min) 
+
+## **October 10, 2021**
+* Finished reviewing consultancy paper and taking notes. (30 min)
+* Started looking for the datasets.  
+ 
     
 
