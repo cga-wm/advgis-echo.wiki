@@ -80,3 +80,5 @@
 
 3 hours
 * make slideshow and record summary video for Reproducibility Project
+
+# 6. Week 7: October 11-15
