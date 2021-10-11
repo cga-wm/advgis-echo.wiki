@@ -159,7 +159,12 @@ To do:
 
 ## **October 10, 2021**
 * Finished reviewing consultancy paper and taking notes. (30 min)
-* Started looking for the datasets.  
+* Started looking for and downloading the datasets (3 hours)  
+
+## **October 11, 2021**
+* Continued searching for and downloading datasets for reproducibility research paper (1 hour)
+* Took Esri Training [Suitability Modeling: Creating a Simple Suitability Model](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C609aa11d23a70353a4aba7bf-21268%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C609aa11d23a70353a4aba7bf-21268%21VersionId%7C0&tracking=True&forceReview=False) (2 hours)
+ 
  
     
 
