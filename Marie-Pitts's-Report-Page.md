@@ -10,8 +10,9 @@ Total:
 
 ### Week 6 | Oct 10
 
-Total: 4.25 hrs
+Total: 4.5 hrs
 -   0.5 hrs - Discussion posts, comments, reactions 
+-   0.25 hrs - Consultation blog update
 -   0.75 hrs - Tried again to search for a reproducibility paper. This time focusing on habitat suitability models. Found a promising wolf one, but the data was behind a pay wall on an Indian government site. Found a prairie-chicken HSM but when I tried to follow the citation trail to the lek data, it was an article that W&M did not have access to. Finally found one dealing with python HSM in southern FL.
 -   0.5 hrs - Added consultancy site About Us section.
 -   0.5 hrs - Added Blog page photo and first post.
