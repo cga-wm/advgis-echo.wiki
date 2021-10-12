@@ -1,7 +1,14 @@
+Optional Week 1: September 2
+
+2 hours
+* ice breaker challenge in class. 
+* reviewed syllabus and GitHub pages. 
+
+
 # 1. Week 2: September 6-10
 
 1.5 hour
-* reviewed syllabus and GitHub pages. 
+* finished reviewing syllabus and GitHub pages. 
 * created my own master checklist and started filling out the tasks I have completed (many of which are listed below).
 * set up my GitHub and AGOL accounts with a picture and bio. 
   * accepted invitations to join the relevant groups.
