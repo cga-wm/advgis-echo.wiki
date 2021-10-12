@@ -82,3 +82,7 @@
 * make slideshow and record summary video for Reproducibility Project
 
 # 6. Week 7: October 11-15
+
+1 hour
+*scheduled CGA client meeting for reproducibility project
+* read through discussion posts and reacted to them. 
