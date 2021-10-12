@@ -23,7 +23,7 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Tuesday - Worked through special works project 3 during class
 * Thursday - Worked with consultancy during class. Spent awhile troubleshooting some joins for our consultancy, but ended up completing it.
 ## Week 6 - 10/4 -10/10
-* Tuesday - Talked about special works 3
+* Tuesday - Talked about workflows in GIS and model builder!
 * Thursday - Consultancy work during class - finished cleaning and joining all of the data, began formatting it to match the journal
 ## Week 7
 * Monday - Listened to GeoEthics podcast on geofencing and posted ethics of the week relating to the content of the podcast
