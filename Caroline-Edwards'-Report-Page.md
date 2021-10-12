@@ -21,4 +21,12 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 ## Week 5 - 9/27-10/3
 * Monday - Spent some time looking for an interesting dataset to post for data share of the week. I found on dataset interesting to me that represented food deserts across the United States. Here's the [data share](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/29)! (20 min)
 * Tuesday - Worked through special works project 3 during class
-* Thursday - Worked with consultancy during class. Spent awhile troubleshooting some joins for our consultancy, but ended up completing it. 
+* Thursday - Worked with consultancy during class. Spent awhile troubleshooting some joins for our consultancy, but ended up completing it.
+## Week 6 - 10/4 -10/10
+* Tuesday - 
+* Thursday
+## Week 7
+* Monday - Listened to GeoEthics podcast on geofencing and posted ethics of the week relating to the content of the podcast
+* Tuesday - Worked on reproducibility project before class - finished making graduated colors maps of % hispancs in VA and TX, made sure colors were correct. During class we talked about notebooks and using Python for arcGIS online.
+* Thursday- 
+
