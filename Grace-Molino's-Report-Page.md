@@ -1,4 +1,4 @@
-Optional Week 1: September 2
+# Optional Week 1: September 2
 
 2 hours
 * ice breaker challenge in class. 
