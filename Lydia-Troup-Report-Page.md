@@ -37,3 +37,7 @@ This week I had my first data share for the discussion board, I shared the ethic
 ***
 
 ### Week 6 (10/5, 10/7)
+This week I completed the first chunk of my work for the reproducibility progress for our consultancy. Additionally I started going through the notebooks and found the lessons I want to complete for the tutorials section of the class.
+***
+
+### Week 7 (10/12, 10/14)
