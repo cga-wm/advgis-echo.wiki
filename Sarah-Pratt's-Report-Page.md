@@ -6,7 +6,7 @@
 ### Special Works
 
 We decided on Special Works 3: https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3
-   - [ ] Find Data
+   - [X] Find Data
    - [ ] Clip the Raster
 
 ### Paper
