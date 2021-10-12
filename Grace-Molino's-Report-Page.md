@@ -93,4 +93,4 @@
 1 hour
 *scheduled CGA client meeting for reproducibility project
 * read through discussion posts and reacted to them. 
-* wrote my weekly (Discussion post)[https://github.com/orgs/cga-wm/teams/echo-squad/discussions/52]. 
+* wrote my weekly [Discussion Post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/52). 
