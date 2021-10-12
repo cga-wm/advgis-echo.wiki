@@ -1,7 +1,13 @@
 # Log of Weekly Activities
 
+## Week 7
+* Attended Class (2 hours 40 minutes)
+
+
 ## Week 6 
 * Attended Class (2 hours 40 minutes)
+     * Worked on Special works with my consultancy
+     * Created presentation for article video
 * Data Share of the Week (30 minutes)
 
 ## Week 5
