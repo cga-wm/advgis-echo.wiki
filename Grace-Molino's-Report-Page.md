@@ -1,11 +1,11 @@
-# Optional Week 1: September 2
+# Week 1: September 2
 
 2 hours
 * ice breaker challenge in class. 
 * reviewed syllabus and GitHub pages. 
 
 
-# 1. Week 2: September 6-10
+# Week 2: September 6-10
 
 1.5 hour
 * finished reviewing syllabus and GitHub pages. 
@@ -22,7 +22,7 @@
 * commented on two other posts.
 * introduced myself in the Welcome Discussion.
 
-# 2. Week 3: September 13-17
+# Week 3: September 13-17
 
 1 hour
 * meet with Davis for our first of three meetings this semester to go over the Performance Accomplishments document and answer any questions I have about the course requirements. 
@@ -38,7 +38,7 @@
 2 hours
 * researched different options for making a consultancy website. 
 
-# 3. Week 4: September 20-24
+# Week 4: September 20-24
 
 1 hour
 * commented on 3 Discussion posts and reacted to others.
@@ -52,7 +52,7 @@
 * found a geospatial-related book in Swem and took a selfie. Posted in the [Discussion forum](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/27). 
 * responded to another discussion post. 
 
-# 4. Week 5: September 27-October 1
+# Week 5: September 27-October 1
 
 2 hours
 * set up website and submitted paper for consultancy project.
@@ -75,7 +75,7 @@
 * read approved paper again.
 * began looking for datasets.
 
-# 5. Week 6: October 4-8
+# Week 6: October 4-8
 
 1 hour
 * responded to 2 discussion posts.
@@ -88,7 +88,7 @@
 3 hours
 * make slideshow and record summary video for Reproducibility Project
 
-# 6. Week 7: October 11-15
+# Week 7: October 11-15
 
 1 hour
 *scheduled CGA client meeting for reproducibility project
