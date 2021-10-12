@@ -20,3 +20,12 @@
 *Listened to an episode of the geospatial podcast (1 hr)
 * In class Thursday, continued working on the consultancy website and picking a new paper (80 mins).
 
+#Week 5
+* Reviewed Special Works 3 in class and discussed with consultancy afterward potential ways to solve it (80 mins)
+* Thursday, worked on summarizing article for reproducibility project and scheduled when our client meeting was (80 mins)
+
+#Week 6
+* Learned about automation and Notebooks in class (80 mins)
+* Worked on our presentation for the client meeting and made progress on our website
+* Started to consider the geoethics section of our paper (80 mins) 
+
