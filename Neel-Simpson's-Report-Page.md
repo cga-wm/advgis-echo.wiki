@@ -9,6 +9,7 @@ This week I continued to work with my consultancy to narrow down a topic and lea
 ### Week 5 (27 September- 01 October)
 I spent this week learning about special works 3, which focused on GIS applications for hydrology. I also worked on our consultancy's paper and summary, where we wrote about the paper's data and methodology which will help us make our summary video. 
 ### Week 6 (04 October-08 October)
+We spent this week fine-tuning the presentation we will present at our client meeting in November. This was really exciting as we get to know our paper better and start to brainstorm our methodology.
 ### Week 7 (11 October-15 October)
 ### Week 8 (18 October-22 October)
 ### Week 9 (25 October-29 October)
