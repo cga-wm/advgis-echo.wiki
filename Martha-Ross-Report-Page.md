@@ -144,9 +144,9 @@ __Tuesday, 10/5 (80 min)__
 
 To do next class:
 
-- [ ] Look over Special Works 1 and 2
+- [X] Look over Special Works 1 and 2
 
-- [ ] Choose one to do for reproducibility project
+- [X] Choose one to do for reproducibility project
 
 - Completed some items on the master checklist 
 
@@ -159,6 +159,22 @@ __Thursday, 10/7 (80 min)__
 - Consultancy work, decided to address Special Works 3 (watershed delineation) as a group
 
 - [x] Mastering markdown and familiarizing myself with markdown (15 min)
+
+-----
+
+## Week 7
+
+__Tuesday, 9/12 (80 min)__
+
+-Introduction to GIS notebooks
+
+-Reviewed GIS workflows and Special Works 3 in class, then walked through AGOL Notebooks.
+
+To do next class:
+
+- [ ] Complete [Getting Started with Notebook](https://cga-wm.github.io/course/adv-gis/2020-10-29-getting-started-with-notebooks.html) Parts 1 (My First Notebook) and 2 (Python Fundamentals)
+
+- [ ] Make sure to respond to class discussion and check past discussions.
 
 
 
