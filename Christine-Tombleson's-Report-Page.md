@@ -165,6 +165,11 @@ To do:
 * Continued searching for and downloading datasets for reproducibility research paper (1 hour)
 * Took Esri Training [Suitability Modeling: Creating a Simple Suitability Model](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C609aa11d23a70353a4aba7bf-21268%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C609aa11d23a70353a4aba7bf-21268%21VersionId%7C0&tracking=True&forceReview=False) (2 hours)
  
+## **October 12, 2021**
+* Class - Talked about Notebooks in ArcGIS Pro and Online (1.5 hours)
+
+## **October 13, 2021**
+* Watched [Introduction to ArcGIS Notebooks](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) (10 min) 
  
     
 
