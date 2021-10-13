@@ -169,7 +169,7 @@ To do:
 * Class - Talked about Notebooks in ArcGIS Pro and Online (1.5 hours)
 
 ## **October 13, 2021**
-* Watched [Introduction to ArcGIS Notebooks](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) (10 min) 
+* Watched [Introduction to ArcGIS Notebooks](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) video (10 min) 
  
     
 
