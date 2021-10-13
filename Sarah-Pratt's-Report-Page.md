@@ -1,5 +1,21 @@
 ***
 
+## Week 7
+> I used the seventh week to finalize to the Article Script Google Doc, and post a discussion for a VerySpatial Podcast...
+
+### Article Script
+
+- [ ] Write talking points
+- [ ] Practice my part of the video
+
+### VerySpatial Podcast
+
+ - [ ] Post to Github
+
+Unfortunately we didn't have Thursday of this week to devote to Consultancy work so we postponed filming our video.
+
+***
+
 ## Week 6
 > I used the sixth week to keep adding to the Article Script Google Doc, take a closer look at the Special Works Projects, keep working on through the paper, and do some more Checklist tasks...
 
