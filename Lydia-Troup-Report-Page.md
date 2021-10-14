@@ -37,7 +37,8 @@ This week I had my first data share for the discussion board, I shared the ethic
 ***
 
 ### Week 6 (10/5, 10/7)
-This week I completed the first chunk of my work for the reproducibility progress for our consultancy. Additionally I started going through the notebooks and found the lessons I want to complete for the tutorials section of the class.
+This week I completed the first chunk of my work for the reproducibility progress for our consultancy. Additionally I started going through the notebooks and found the lessons I want to complete for the tutorials section of the class. I learned the file for our resproducibility project was made in arcmap, so the analysis tools have slightly different outputs.
 ***
 
 ### Week 7 (10/12, 10/14)
+This week we worked on notebooks and built a little on the model builder knowledge from last week. Additionally I worked on more notebooks and found the geoethics podcast i want to listen to.
