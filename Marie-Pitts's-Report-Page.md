@@ -3,7 +3,8 @@
 ### Week 7 | Oct 17
 
 Total: 
--   0.5 hrs - Discussion posts, comments, reactions 
+-   0.5 hrs - Discussion posts, comments, reactions
+-   1.5 hrs - Working with ArcGIS Notebooks: Review of My First Notebook, working through Python Fundamentals 
 
 <br/>
 
