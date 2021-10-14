@@ -44,3 +44,8 @@ On Tuesday (10/5), we began our introduction to automation in class, which inclu
 On Wednesday (10/6), I worked on Carto Consultancy's slides for our video that will introduce our paper for the reproducibility project (.75 hrs)
 
 On Tuesday (10/7), I worked on beginning the process in section 6.2 of our paper (1.5 hrs)
+## Week 7
+This week I:
+* Shared a discussion for [Data Share of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/49)
+* Shared a discussion on a [Student Example of a Geoethics Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/53)
+* Completed my first 2 notebooks in Arc Notebooks
