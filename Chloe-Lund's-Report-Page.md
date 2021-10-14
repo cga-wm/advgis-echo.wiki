@@ -19,6 +19,6 @@ This week I worked on the Special Works 2
  This week I worked on my ethics share for the week and met with my consultancy group
 
 # Week 6 - end 10/8
-This week I worked on my vocab term for the week
+This week I worked on my vocab term for the week and learned an intro to notebooks
 
 # Week 7 - end 10/15
