@@ -2,7 +2,8 @@
 
 ## Week 7
 * Attended Class (2 hours 40 minutes)
-
+* Communicated and scheduled with group a time to work on Consultancy videos (10 minutes)
+     * Created a script (30 minutes)
 
 ## Week 6 
 * Attended Class (2 hours 40 minutes)
