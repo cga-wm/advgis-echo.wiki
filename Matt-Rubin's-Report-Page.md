@@ -45,3 +45,12 @@ Week 3 was spent beginning work on various projects that should continue through
 * Chose two maps to create for the Reproducibility Project.
 * Collected data on Hispanic percentage in Loudoun and El Paso counties.
 * Spent roughly 3 hours on above tasks.
+
+## Week 6 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Began the class introduction to automation.
+* Listened to lecture regarding workflows in GIS.
+* Examined the ways to use ModelBuilder to complete projects in ArcGIS Pro.
+* Continued group collaboration on Carto Consulting.
+* Finished importing the necessary data shapefiles for El Paso and Loudoun counties.
+* Spent roughly three hours on above tasks.
