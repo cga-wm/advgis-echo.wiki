@@ -172,9 +172,9 @@ To do:
 * Watched [Introduction to ArcGIS Notebooks](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) video (10 min) 
 
 ## **October 14, 2021**
-*Went over how to use Notebooks and code in Python in the Notebook in class (1.5 hrs) 
+* Class: Went over [Files and Folders in Notebooks](https://wm-gis.maps.arcgis.com/home/item.html?id=67d191b2a0a94b6ebe6cc7f1aec50c48); demonstrated methods for managing files and folders using Python code in Notebooks (1.5 hrs) 
  
 ## **October 15, 2021**
-* Posted Data of the Week in Discussions [Socio-Environmental Systems Risk Triage](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/54) (15 min)
+* Posted Data of the Week in Discussions: [Socio-Environmental Systems Risk Triage](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/54) (15 min)
     
 
