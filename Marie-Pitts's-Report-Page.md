@@ -5,6 +5,7 @@
 Total: 
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Working with ArcGIS Notebooks: Review of My First Notebook, working through Python Fundamentals 
+-   1.25 hrs - Working with ArcGIS Notebooks: More Python Fundamentals, finishing Working with Files
 
 <br/>
 
