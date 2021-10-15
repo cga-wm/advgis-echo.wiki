@@ -98,5 +98,6 @@
 1 hour
 * met with Prof. Davis for our mid-semester progress meeting. 
 
-1 hour
-* completed first 3 Notebooks. 
+2 hours
+* completed first 4 Notebooks. 
+
