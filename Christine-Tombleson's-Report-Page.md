@@ -1,12 +1,13 @@
 # Weekly Log Activities
 
-## **September 2, 2021**
+## Week 1
+### **September 2, 2021**
 Class:
 * Completed the Icebreaker Challenge with California Fire exercise 
 
   _Time: 1.5 hours_
 
-## **September 6, 2021**
+### **September 6, 2021**
 Worked through the Getting Started Checklist. 
 * Reviewed the academic calendar
 * Reviewed the syllabus
@@ -18,15 +19,18 @@ Worked through the Getting Started Checklist.
 
 _Total Hours: 2 hours_
 
-## **September 7, 2021**
+### **September 7, 2021**
 Class:
 * Went over Git Hub, Prof Davis showed us how to make our master checklist and edit it as necessary. 
 * Discussed the Topics of the Week and how that would work
 * Went over Syllabus items 
-
 _Total Hours: 1.5 hours_   
 
-## **September 13, 2021**
+### September 9, 2021
+* Class: Went over Markdown language (1 hour)
+
+## Week 2
+### **September 13, 2021**
 * Made a "cheat sheet" of links, username, passwords, what each link does to improve my class logistics  
 * Posted my Topic of the Week - Ethics Question [Ethics Discussion Topic - Sept 10](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/7)
 * Responded to other classmate discussions
@@ -37,7 +41,8 @@ _Total Hours: 1.5 hours_
 
 _Total Hours: 2.5 hours_
 
-## **September 14, 2021**
+## Week 3
+### **September 14, 2021**
 * Prior to class reviewed Special Works Project #1 and started doing steps (1.5 hours)
 
 Class:
@@ -52,7 +57,7 @@ _Total Hours: 4.3 hours_
 To Do:
 [ ] Finish Special Work Project #1
 
-## **September 16, 2021**
+### **September 16, 2021**
 
 * Started searching for a paper using GIS to evaluate for my consultancy (haven't found one yet) (15 minutes)
 * Watched [Geoethics Lecture Video](https://cga-wm.github.io/course/adv-gis/lecture-geoethics.html) (9 minutes)
@@ -69,21 +74,21 @@ To do:
 [x] Read [Definition of Geoethics](https://www.geoethics.org/definition)<p>
 [x] Read [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf)
  
-## **September 17, 2021**
+### **September 17, 2021**
 * Reviewed several papers for consultancy evaluation and sent a selected paper for approval to Prof Davis:  _Fossil site prediction using geographic information systems and suitability analysis: The Two Medicine Formation, MT._
 
-## **September 20, 2021**
+### **September 20, 2021**
 
 * Worked on solving [Special Works Project 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (5 hours)
 * Replied to fellow student discussion posts (15 min) 
 
 * Updated Weekly Report (5 min)
-
-## **September 21, 2021**
+## Week 4
+### **September 21, 2021**
 * Class:  Discussed [Special Works Projects 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (1.5 hours)
 * Watched the [What are Geoethics - Class Geoethics Lecture Video](https://cga-wm.github.io/course/adv-gis/lecture-geoethics.html) (10 min)
 
-## **September 22, 2021**
+### **September 22, 2021**
 * Read the paper [The Meaning of Geoethics](https://f420cbad-ec08-4c39-902f-b0e5afecb44a.filesusr.com/ugd/5195a5_0156301931f9429da6db4bc4843eb605.pdf) (30 min)
 * Read website [Definition of Geoethics](https://www.geoethics.org/definition) (10 min)
 * Watched [Spatial Join YouTube Video ](https://www.youtube.com/watch?v=PWUfmCPHSew) (9 min)
@@ -92,13 +97,13 @@ To do:
 * Worked on [Special Works Project 2](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p2) (3 hours)
 * Updated Weekly Report (3 min)
 
-## **September 23, 2021**
+### **September 23, 2021**
 * Class: Talked about Geoethics (45 min)
 * Selfie in SWEM [The Map That Changed The World - William Smith](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/23) (20 min)
 * Listened to [Very Spatial PodCast-Episode 637](https://veryspatial.com/2020/03/a-veryspatial-podcast-episode-637/) (1 hours)
 * Summarized Podcast and posted on Discussion Page [Very Spatial PodCast Summary - FCC Finds Wireless Carriers Break the Law](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/24) (1.5 hours)
 
-## **September 24, 2021**
+### **September 24, 2021**
 * Brainstormed a name, slogan, and logo for my consultancy (1 hour)
 * Worked on creating pages and content for my Consultancy Website [Geolytic Solutions - The Geospatial Experts](http://geolyticsolutions.weebly.com/) (4 hours)
 * Started reading paper to review [Fossil Site Prediction Paper](https://www.sciencedirect.com/science/article/abs/pii/S0031018207002362?via%3Dihub) (30 min) 
@@ -106,10 +111,11 @@ To do:
 * Updated checklist, spreadsheets, and my calendar with client meeting, live special works solution, and final exam questions dates and times (10 min) 
 * -[ ] Need to figure out how to build blog site in Weebly
 
-## **September 27, 2021**
+### **September 27, 2021**
 * Reviewed Special Works Project 3 videos and mp3.  Looked for data. (3 hours)
 
-## **September 28, 2021**
+## Week 5 
+### **September 28, 2021**
 * Class - Discussed [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) - Watershed Delineation (1.5 hours)
 1. Talked about elevation data and cell size
 1. Resampling techniques to change the resolution of the data   
@@ -123,24 +129,25 @@ To do:
 1. Data got stuck and the raster showed data in content page put showed No Data using select.  Opened up a new ArcGIS Pro Project and it worked. 
 1. Was confused at pour point.  Data was getting messed up, it appeared  (3 hours)
 
-## **September 29 2021**
+### **September 29 2021**
 * Posted Question of the Week [Using GIS ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/36)
 * Updated Weekly Log
 * Redid GIS steps to figure out to get rid of messed up layers 
 
-## **September 30, 2021**
+### **September 30, 2021**
 * Worked on [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) (5 hours)
 
-## **October 1, 2021**
+### **October 1, 2021**
 * Worked on [Special Works Project 3](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3) (5 hours)
 
-## **October 4, 2021**
+### **October 4, 2021**
 * Posted [Data Share of the Week - Struve Geodetic Arc](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/42) (15 min)
 * Responded to classmate posts (10 min)
 * Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata) (10 min)
 * Updated Weekly Report (10 min)
 
-## **October 5, 2021**
+## Week 6
+### **October 5, 2021**
 * [Performance Accomplishments Document - Tombleson](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) Reviewed and started to fill out at least initially forming some thoughts (45 min)
 * Class - Workflows in GIS; Model Builder (1.5 hours)
 * Watched [AdvGIS GIS Workflow Tutorial Part 9](https://youtu.be/9cyURd31Ceg?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) (5 min)
@@ -152,29 +159,30 @@ To do:
 
 * Watched [AdvGIS GIS Workflow Tutorial Part 10](https://www.youtube.com/watch?v=o5-6A1TTpeE&list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv&index=10) (30 min) 
 
-## **October 9, 2021**
+### **October 9, 2021**
 * Started to review my [Consultancy Paper - Predicting Fossil Locations with GIS & Suitability Analysis](https://www.sciencedirect.com/science/article/abs/pii/S0031018207002362?via%3Dihub) (2 hours)
 * Looked up on the web [How to Create and Edit a Blog Page in Weebly](http://cpphspersonalproject.weebly.com/uploads/3/9/1/4/39143333/creating_and_editing_a_blog_page_in_weebly.pdf) and made my first blog entry (15 min)
 * Researched and posted GIS Vocabulary of the Week [Vertical Datum](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/48) (25 min) 
 
-## **October 10, 2021**
+### **October 10, 2021**
 * Finished reviewing consultancy paper and taking notes. (30 min)
 * Started looking for and downloading the datasets (3 hours)  
 
-## **October 11, 2021**
+### **October 11, 2021**
 * Continued searching for and downloading datasets for reproducibility research paper (1 hour)
 * Took Esri Training [Suitability Modeling: Creating a Simple Suitability Model](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C609aa11d23a70353a4aba7bf-21268%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C609aa11d23a70353a4aba7bf-21268%21VersionId%7C0&tracking=True&forceReview=False) (2 hours)
  
-## **October 12, 2021**
+## Week 7
+### **October 12, 2021**
 * Class - Talked about Notebooks in ArcGIS Pro and Online and went over [My First Notebook](https://wm-gis.maps.arcgis.com/home/item.html?id=c8cc47cf8c0f4f5aadcff34aed8b48b3)(1.5 hours)
 
-## **October 13, 2021**
+### **October 13, 2021**
 * Watched [Introduction to ArcGIS Notebooks](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw) video (10 min) 
 
-## **October 14, 2021**
+### **October 14, 2021**
 * Class: Went over [Files and Folders in Notebooks](https://wm-gis.maps.arcgis.com/home/item.html?id=67d191b2a0a94b6ebe6cc7f1aec50c48); demonstrated methods for managing files and folders using Python code in Notebooks (1.5 hrs) 
  
-## **October 15, 2021**
+### **October 15, 2021**
 * Posted Data of the Week in Discussions: [Socio-Environmental Systems Risk Triage](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/54) (15 min)
     
-
+## Week 8
