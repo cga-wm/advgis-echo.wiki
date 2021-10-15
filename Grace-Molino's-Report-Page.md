@@ -101,3 +101,5 @@
 2 hours
 * completed first 4 Notebooks. 
 
+2 hours
+* worked through some of the data to establish a method for recreating the main figure for the Reproducibility project.
