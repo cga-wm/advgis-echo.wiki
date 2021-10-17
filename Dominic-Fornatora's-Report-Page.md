@@ -49,3 +49,8 @@ This week I:
 * Shared a discussion for [Data Share of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/49)
 * Shared a discussion on a [Student Example of a Geoethics Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/53)
 * Completed my first 2 notebooks in Arc Notebooks
+
+## Week 8
+* Shared a discussion for [Ethics of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/56) (.5 hrs)
+* Shared a discussion about [Episode 644 of VerySpatial Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/57) (1 hr)
+* Completed notebook 3 in Arc Notebooks (.5 hrs)
