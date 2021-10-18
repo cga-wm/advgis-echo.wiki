@@ -172,9 +172,23 @@ __Tuesday, 9/12 (80 min)__
 
 To do next class:
 
-- [ ] Complete [Getting Started with Notebook](https://cga-wm.github.io/course/adv-gis/2020-10-29-getting-started-with-notebooks.html) Parts 1 (My First Notebook) and 2 (Python Fundamentals)
+- [X] Complete [Getting Started with Notebook](https://cga-wm.github.io/course/adv-gis/2020-10-29-getting-started-with-notebooks.html) Parts 1 (My First Notebook) and 2 (Python Fundamentals)
 
-- [ ] Make sure to respond to class discussion and check past discussions.
+- [X] Make sure to respond to class discussion and check past discussions.
+
+__Thursday, 9/14__
+
+-Could not attend class
+
+-Date for consultancy video recording got pushed to 10/21
+
+To do next class: 
+
+- [ ] Method of the week discussion post
+
+- [ ] Work on Special Works 3
+
+- [ ] Do missed programming work
 
 
 
