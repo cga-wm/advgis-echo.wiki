@@ -25,8 +25,9 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 ## Week 6 - 10/4 -10/10
 * Tuesday - Talked about workflows in GIS and model builder!
 * Thursday - Consultancy work during class - finished cleaning and joining all of the data, began formatting it to match the journal
-## Week 7
+## Week 7 - 10/11-10/17
 * Monday - Listened to GeoEthics podcast on geofencing and posted ethics of the week relating to the content of the podcast
 * Tuesday - Worked on reproducibility project before class - finished making graduated colors maps of % hispancs in VA and TX, made sure colors were correct. During class we talked about notebooks and using Python for arcGIS online.
-* Thursday- 
-
+* Thursday- Went through the Files and Folders ArcGis online Python Notebook
+## Week 8 - 10/18-10/24
+* Monday - Wrote and posted the vocab term of the week - GPS
