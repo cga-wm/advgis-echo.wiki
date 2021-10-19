@@ -186,3 +186,5 @@ To do:
 * Posted Data of the Week in Discussions: [Socio-Environmental Systems Risk Triage](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/54) (15 min)
     
 ## Week 8
+### **October 19, 2021**
+* Posted about a news article on Discussion Page [Virginia Health Dept Dashboard Issue](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)  
