@@ -188,3 +188,6 @@ To do:
 ## Week 8
 ### **October 19, 2021**
 * Posted about a news article on Discussion Page [Virginia Health Dept Dashboard Issue](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)  
+
+### **October 20, 2021**
+* Created and posted [Zoom Link for Consultancy Meeting](https://cwm.zoom.us/j/95851571596 )
