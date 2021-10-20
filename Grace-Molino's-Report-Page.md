@@ -103,3 +103,9 @@
 
 2 hours
 * worked through some of the data to establish a method for recreating the main figure for the Reproducibility project.
+
+# Week 8: October 18-22
+
+1 hour
+* caught up on discussion posts from this week and reacted to them. 
+* wrote my weekly discussion post [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/62).
