@@ -1,11 +1,21 @@
 # A Log of Weekly Activities  
 
-### Week 7 | Oct 17
+### Week 8 | Oct 24
 
 Total: 
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Working with ArcGIS Notebooks: Review of My First Notebook, working through Python Fundamentals 
 -   2.25 hrs - Working with ArcGIS Notebooks: More Python Fundamentals, finished Working with Files
+
+<br/>
+
+### Week 7 | Oct 17
+
+Total: 7.25 hrs
+-   0.5 hrs - Discussion posts, comments, reactions
+-   1.5 hrs - Working with ArcGIS Notebooks: Review of My First Notebook, working through Python Fundamentals 
+-   2.25 hrs - Working with ArcGIS Notebooks: More Python Fundamentals, finished Working with Files
+-   3 hrs - Reproducibility: Data searches, website updates, and Progress Report prep
 
 <br/>
 
