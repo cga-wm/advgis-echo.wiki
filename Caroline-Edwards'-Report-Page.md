@@ -33,5 +33,5 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Monday - Wrote and posted the vocab term of the week - GPS
 * Tuesday - No class (fall break). Finished the layouts for the 4 figures that I was assigned to for the reproducibility project. I also listened and posted about VerySpatial Podcast Episode 632
 * Thursday - We did consultancy work during class
-
+## Week 9  - 10/25-10/31
 
