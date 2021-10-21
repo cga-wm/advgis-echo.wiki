@@ -188,7 +188,7 @@ To do next class:
 
 - [X] Work on Special Works 3 (30 min)
 
-- [ ] Do missed programming work
+- [ ] Do missed programming work (Files and Folders, Working with Data)
 
 - [X] Research and write outline for first video recording (60 min)
 
