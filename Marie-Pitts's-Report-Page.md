@@ -4,8 +4,12 @@
 
 Total: 
 -   0.5 hrs - Discussion posts, comments, reactions
+-   1.5 hrs - Reproducibility: Data searches (continued)
+-   2.0 hrs - Reproducibility: Analysis research
+-   2.5 hrs - Reproducibility: Presentation prep
 -   0.5 hrs - Reproducibility: Client meeting
--   1.5 hrs - Working with ArcGIS Notebooks: Working with Data 
+-   X hrs - Working with ArcGIS Notebooks: Working with Data 
+-   X hrs - Reproducibility: summary, data, and geoprocessing videos
 
 <br/>
 
@@ -15,7 +19,7 @@ Total: 7.25 hrs
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Working with ArcGIS Notebooks: Review of My First Notebook, working through Python Fundamentals 
 -   2.25 hrs - Working with ArcGIS Notebooks: More Python Fundamentals, finished Working with Files
--   3 hrs - Reproducibility: Data searches, website updates, and Progress Report prep
+-   3.0 hrs - Reproducibility: Data searches, website updates
 
 <br/>
 
