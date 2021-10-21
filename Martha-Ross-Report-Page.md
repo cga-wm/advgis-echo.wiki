@@ -209,9 +209,9 @@ __Thursday, 10/20 (80 min)__
 
 To do next class:
 
--[ ] Continue working on Special Works 3
+- [ ] Continue working on Special Works 3
 
--[ ] Tidy up consultancy website 
+- [ ] Tidy up consultancy website 
 
 
 
