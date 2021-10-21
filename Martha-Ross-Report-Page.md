@@ -164,7 +164,7 @@ __Thursday, 10/7 (80 min)__
 
 ## Week 7
 
-__Tuesday, 9/12 (80 min)__
+__Tuesday, 10/12 (80 min)__
 
 -Introduction to GIS notebooks
 
@@ -176,7 +176,7 @@ To do next class:
 
 - [X] Make sure to respond to class discussion and check past discussions.
 
-__Thursday, 9/14__
+__Thursday, 10/14__
 
 -Could not attend class
 
@@ -184,11 +184,35 @@ __Thursday, 9/14__
 
 To do next class: 
 
-- [ ] Method of the week discussion post
+- [X] Method of the week discussion post (15 min)
 
-- [ ] Work on Special Works 3
+- [X] Work on Special Works 3 (30 min)
 
 - [ ] Do missed programming work
+
+- [X] Research and write outline for first video recording (60 min)
+
+
+---------
+
+## Week 8
+
+__Tuesday, 10/18__
+
+-No class, fall break
+
+__Thursday, 10/20 (80 min)__
+
+-Worked in consultancy group and filmed the first video (article overview video detailing methods, data analysis, results)
+
+-Made a plan for next Thursday
+
+To do next class:
+
+-[ ] Continue working on Special Works 3
+
+-[ ] Tidy up consultancy website 
+
 
 
 
