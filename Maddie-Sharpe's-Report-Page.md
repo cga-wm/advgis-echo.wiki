@@ -1,6 +1,6 @@
 # Log of Weekly Activities
 
-## Week 7
+## Week 8
 * Attended class (1 hours 20 minutes)
      * Recorded first consultancy video
 * Vocab of the week (35 minutes)
