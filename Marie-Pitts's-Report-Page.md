@@ -15,9 +15,9 @@ Total:
      -   The most time would be consumed by having to learn the statistics software MaxEnt, as my statistical knowledge is tragically low at this point and you really should know both how and why you are running models in a certain way. I definitely appreciated that this paper had clear tables for the software programs, tools, and parameters used. Plus, given that MaxEnt is open source, there are currently many tutorials available for this sort of presence-only wildlife habitat suitability modeling. So if I had enough time, I could surely wrap my head around it.
 
      -   The Client Meeting went fine. Though live presentations make me nervous, it helps to force you to organize and simplify a project. It's similar to learning something better by teaching it to someone else. Overall this project does a decent job of showing just how difficult reproducing a published paper can be, which can be disappointing considering how important reproducibility is to science. This kind of experience may help influence students to be better organized in their project workflows and write more clearly in future publications.
-
--   X hrs - Working with ArcGIS Notebooks: Working with Data 
--   X hrs - Reproducibility: summary, data, and geoprocessing videos
+ 
+-   2.0 hrs - Reproducibility: summary, data, and geoprocessing videos
+-   X hrs - Working with ArcGIS Notebooks: Working with Data
 
 <br/>
 
