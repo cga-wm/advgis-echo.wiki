@@ -7,7 +7,15 @@ Total:
 -   1.5 hrs - Reproducibility: Data searches (continued)
 -   2.0 hrs - Reproducibility: Analysis research
 -   2.5 hrs - Reproducibility: Presentation prep
--   0.5 hrs - Reproducibility: Client meeting
+-   1.0 hrs - Reproducibility: Client meeting & reflection
+     -   The first difficulty I faced with the reproducibility project was trying to find a paper that was both not too intimidatingly complex and seemed like I would be able to get access to the data. While common landcover and municipal layers like LULC, waterways, and roads are easy enough to find nowadays through agency GIS data portals, the wildlife data itself was much more restricted. Often times the data was gathered by the biologists themselves and not posted online. With the limited time I was working in, I didn't want to have to rely on reaching out to the authors to request access. 
+
+Most of the data URLs listed were already broken links just a few years later. This stresses the importance of "permanent" URLs like DOIs, and why more journals are requiring that data be uploaded along with the paper. Luckily, the snake point data from EDDMapS had an easy search/filter/download tool, and with some simple Googling, the environmental layers were not too hard to find.
+
+The most time would be consumed by having to learn the statistics software MaxEnt, as my statistical knowledge is tragically low at this point and you really should know both how and why you are running models in a certain way. I definitely appreciated that this paper had clear tables for the software programs, tools, and parameters used. Plus, given that MaxEnt is open source, there are currently many tutorials available for this sort of presence-only wildlife habitat suitability modeling. So if I had enough time, I could surely wrap my head around it.
+
+The Client Meeting went fine. Though live presentations make me nervous, it helps to force you to organize and simplify a project. It's similar to learning something better by teaching it to someone else. Overall this project does a decent job of showing just how difficult reproducing a published paper can be, which can be disappointing considering how important reproducibility is to science. This kind of experience may help influence students to be better organized in their project workflows and write more clearly in future publications.
+
 -   X hrs - Working with ArcGIS Notebooks: Working with Data 
 -   X hrs - Reproducibility: summary, data, and geoprocessing videos
 
