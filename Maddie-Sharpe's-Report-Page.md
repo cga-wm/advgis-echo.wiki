@@ -1,6 +1,12 @@
 # Log of Weekly Activities
 
 ## Week 7
+* Attended class (1 hours 20 minutes)
+     * Recorded first consultancy video
+* Vocab of the week (35 minutes)
+* Edited script and presentation for first consultancy video (45 minutes)
+
+## Week 7
 * Attended Class (2 hours 40 minutes)
 * Communicated and scheduled with group a time to work on Consultancy videos (10 minutes)
      * Created a script (30 minutes)
