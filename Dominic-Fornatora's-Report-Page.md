@@ -55,3 +55,4 @@ This week I:
 * Shared a discussion about [Episode 644 of VerySpatial Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/57) (1 hr)
 * Completed notebook 3 in Arc Notebooks (.5 hrs)
 * Worked on the reproducibility project (1.5 hrs)
+* Scheduled a progress report meeting
