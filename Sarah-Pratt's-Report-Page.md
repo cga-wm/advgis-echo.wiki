@@ -1,12 +1,23 @@
 ***
 
+## Week 8
+> I used the eighth week to film our video and post a discussion for a VerySpatial Podcast...
+
+### VerySpatial Podcast
+
+ - [ ] Post to Github
+
+We filmed our first video on the paper on Thursday! It is now live on our website.
+
+***
+
 ## Week 7
 > I used the seventh week to finalize to the Article Script Google Doc, and post a discussion for a VerySpatial Podcast...
 
 ### Article Script
 
-- [ ] Write talking points
-- [ ] Practice my part of the video
+- [X] Write talking points
+- [X] Practice my part of the video
 
 ### VerySpatial Podcast
 
