@@ -42,3 +42,7 @@ This week I completed the first chunk of my work for the reproducibility progres
 
 ### Week 7 (10/12, 10/14)
 This week we worked on notebooks and built a little on the model builder knowledge from last week. Additionally I worked on more notebooks and found the geoethics podcast i want to listen to.
+***
+
+###Week 8 (10/21)
+This week was fall break! We only had one class on the 21st that was used for a consultancy group work day. I nearly finished both my chunks of work for the reproducibility project and we scheduled a meeting for our check in during class. Outside of class, I spend about an hour and a half doing geoethics work! I listened to both necessary podcasts and created two discussion posts about them.
