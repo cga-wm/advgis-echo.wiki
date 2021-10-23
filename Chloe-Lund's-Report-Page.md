@@ -22,3 +22,7 @@ This week I worked on the Special Works 2
 This week I worked on my vocab term for the week and learned an intro to notebooks
 
 # Week 7 - end 10/15
+This week I worked through the python introductions and worked with my consultancy group on the website and our presentation
+
+# Week 8 - end 10/22
+This week was fall break and then Thursday I worked with my consultancy group on starting the reproducing of the figures.
