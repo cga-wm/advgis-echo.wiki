@@ -188,7 +188,7 @@ To do next class:
 
 - [X] Work on Special Works 3 (30 min)
 
-- [ ] Do missed programming work (Files and Folders, Working with Data)
+- [X] Do missed programming work (Files and Folders, Working with Data) (80 minutes)
 
 - [X] Research and write outline for first video recording (60 min)
 
@@ -205,13 +205,16 @@ __Thursday, 10/20 (80 min)__
 
 -Worked in consultancy group and filmed the first video (article overview video detailing methods, data analysis, results)
 
--Made a plan for next Thursday
+-Made a plan for next Thursday 
 
 To do next class:
 
 - [ ] Continue working on Special Works 3
 
-- [ ] Tidy up consultancy website 
+## Week 8
+
+__Tuesday, 10/26 (80 min)__
+
 
 
 
