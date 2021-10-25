@@ -194,3 +194,6 @@ To do:
 ### **October 21, 2021**
 * Class
 * Met with Prof. Davis for 2nd Progress Report Meeting
+## **October 25, 2021**
+* Reviewed Special Works 4 - Geocoding
+* Watched [Web Scrubbing Video](https://www.youtube.com/watch?v=KcqWJdWsKlo)  
