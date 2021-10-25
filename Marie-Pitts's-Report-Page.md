@@ -3,7 +3,7 @@
 ### Week 9 | Oct 31
 
 Total: 
--   0.5 hrs - Discussion posts, comments, reactions
+-   0.75 hrs - Discussion posts, comments, reactions
 
 
 <br/>
