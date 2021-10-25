@@ -195,5 +195,5 @@ To do:
 * Class
 * Met with Prof. Davis for 2nd Progress Report Meeting
 ## **October 25, 2021**
-* Reviewed Special Works 4 - Geocoding
-* Watched [Web Scrubbing Video](https://www.youtube.com/watch?v=KcqWJdWsKlo)  
+* Reviewed [Special Works Project 4 - Geocoding](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p4) (20 minutes)
+* Watched [Web Scrubbing Video](https://www.youtube.com/watch?v=KcqWJdWsKlo) (1 hour) 
