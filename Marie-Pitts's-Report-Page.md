@@ -17,7 +17,7 @@ Total:
      -   The Client Meeting went fine. Though live presentations make me nervous, it helps to force you to organize and simplify a project. It's similar to learning something better by teaching it to someone else. Overall this project does a decent job of showing just how difficult reproducing a published paper can be, which can be disappointing considering how important reproducibility is to science. This kind of experience may help influence students to be better organized in their project workflows and write more clearly in future publications.
  
 -   2.0 hrs - Reproducibility: summary, data, and geoprocessing videos
--   X hrs - Working with ArcGIS Notebooks: Working with Data
+-   2.0 hrs - Working with ArcGIS Notebooks: Working with Data
 
 <br/>
 
