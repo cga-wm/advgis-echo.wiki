@@ -4,7 +4,7 @@
 
 Total: 
 Comments TD: 
--   0.75 hrs - Discussion posts, comments, reactions
+-   1 hrs - Discussion posts, comments, reactions
 
 
 <br/>
