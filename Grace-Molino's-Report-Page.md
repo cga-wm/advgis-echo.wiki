@@ -116,4 +116,5 @@
 
 # Week 9: October 25-29
 
+1/2 hour
 * wrote weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/68).
