@@ -5,6 +5,9 @@
 Total: 
 Comments TD: 
 -   1 hrs - Discussion posts, comments, reactions
+-   X hrs - Geoethics podcast reviews
+-   X hrs - Geoethics podcast prep
+-   X hrs - Geoethics podcast recording practice & final
 
 
 <br/>
