@@ -1,8 +1,18 @@
 # A Log of Weekly Activities  
 
-### Week 8 | Oct 24
+### Week 9 | Oct 31
 
 Total: 
+-   0.5 hrs - Discussion posts, comments, reactions
+
+
+<br/>
+
+
+
+### Week 8 | Oct 24
+
+Total: 11.5 hrs
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Reproducibility: Data searches (continued)
 -   2.0 hrs - Reproducibility: Analysis research
