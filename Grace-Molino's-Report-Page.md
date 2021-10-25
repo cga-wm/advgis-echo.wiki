@@ -109,3 +109,7 @@
 1 hour
 * caught up on discussion posts from this week and reacted to them. 
 * wrote my weekly discussion post [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/62).
+
+4 hours
+* recorded videos 2 and 3.
+* made powerpoint for client meeting.
