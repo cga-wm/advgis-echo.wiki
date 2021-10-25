@@ -3,6 +3,7 @@
 ### Week 9 | Oct 31
 
 Total: 
+Comments TD: 
 -   0.75 hrs - Discussion posts, comments, reactions
 
 
@@ -13,6 +14,7 @@ Total:
 ### Week 8 | Oct 24
 
 Total: 11.5 hrs
+Comments TD: 24
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Reproducibility: Data searches (continued)
 -   2.0 hrs - Reproducibility: Analysis research
