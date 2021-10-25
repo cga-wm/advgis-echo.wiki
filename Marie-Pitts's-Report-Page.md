@@ -14,6 +14,7 @@ Comments TD:
 ### Week 8 | Oct 24
 
 Total: 11.5 hrs
+
 Comments TD: 24  _*Need to comment 7 times/week from now on to have average be the min 5 comments per week._
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Reproducibility: Data searches (continued)
