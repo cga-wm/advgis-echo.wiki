@@ -113,3 +113,7 @@
 4 hours
 * recorded videos 2 and 3.
 * made powerpoint for client meeting.
+
+# Week 9: October 25-29
+
+* wrote weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/68).
