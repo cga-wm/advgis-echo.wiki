@@ -13,6 +13,7 @@ We spent this week fine-tuning the presentation we will present at our client me
 ### Week 7 (11 October-15 October)
 We spent the week before fall break learning some more technical and analytical skills related to GIS programming. We went over the applications of notebooks and how to maneuver data in them. While this is really interesting, I don't have any background in coding or data science and was a little overwhelmed by all the new vocabulary. I'm hoping to spend some time studying next week so I can gain a better understanding of these concepts and learn how they can improve my GIS work. 
 ### Week 8 (18 October-22 October)
+We returned from fall break this week and got started taking a deeper look into or data. I focused on a geothermal heat map while Chloe and Oliva focused on districting in the State. This was exciting and helped me feel ready for the next few steps.
 ### Week 9 (25 October-29 October)
 ### Week 10 (01 November-05 November)
 ### Week 11 (08 November-12 November)
