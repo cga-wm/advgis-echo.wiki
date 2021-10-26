@@ -1,10 +1,16 @@
 # Log of Weekly Activities
 
+## Week 9
+* Attended class (2 hours 40 minutes)
+*
+
 ## Week 8
-* Attended class (1 hours 20 minutes)
-     * Recorded first consultancy video
+* Attended class (1 hour 20 minutes)
+     * Recorded first consultancy video 
 * Vocab of the week (35 minutes)
 * Edited script and presentation for first consultancy video (45 minutes)
+* Worked on notebooks (1 hour)
+* Researched possible Geoethics sources for a consultancy podcast (25 minutes)
 
 ## Week 7
 * Attended Class (2 hours 40 minutes)
