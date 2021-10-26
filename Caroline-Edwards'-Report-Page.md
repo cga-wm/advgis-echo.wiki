@@ -34,4 +34,6 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Tuesday - No class (fall break). Finished the layouts for the 4 figures that I was assigned to for the reproducibility project. I also listened and posted about VerySpatial Podcast Episode 632
 * Thursday - We did consultancy work during class
 ## Week 9  - 10/25-10/31
-
+* Monday - Posted my Methodology of the Week & How I organize my AGOL content to Github
+* Tuesday - Discussed special works 4 during class
+* Thursday - Our consultancy group met during class to work on our reproducibility project. We took steps towards creating our videos and presentations for our project, and prepped for the Client Meeting.
