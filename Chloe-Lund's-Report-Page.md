@@ -26,3 +26,6 @@ This week I worked through the python introductions and worked with my consultan
 
 # Week 8 - end 10/22
 This week was fall break and then Thursday I worked with my consultancy group on starting the reproducing of the figures.
+
+# Week 9 - end 10/29
+This week we went over Special Works #4. I also spent some time responding to discussion posts.
