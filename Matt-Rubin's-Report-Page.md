@@ -54,3 +54,16 @@ Week 3 was spent beginning work on various projects that should continue through
 * Continued group collaboration on Carto Consulting.
 * Finished importing the necessary data shapefiles for El Paso and Loudoun counties.
 * Spent roughly three hours on above tasks.
+
+## Week 7 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Participated in the class introduction to notebooks.
+* Completed Notebook 1 and most of Notebook 4 for the checklist.
+* Continued to tweak my map for the consultancy project.
+* Spent roughly three hours on above tasks.
+
+## Week 8 Report
+* Continued consultancy work, including scheduling a client meeting.
+* Entered data into ArcGIS Pro in preparation for GWR.
+* Continued work on notebooks.
+* Spent roughly 1.5 hours on above tasks.
