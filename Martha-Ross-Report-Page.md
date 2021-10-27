@@ -209,13 +209,25 @@ __Thursday, 10/20 (80 min)__
 
 To do next class:
 
-- [ ] Continue working on Special Works 3
+- [X] Continue working on Special Works 3
 
 ## Week 8
 
 __Tuesday, 10/26 (80 min)__
 
+-Special Works 4 review
 
+-Introduced geocoding in the special works
+
+-Talked in consultancy and decided to have most of Special Works 3 done before class on Thursday
+
+To do next class:
+
+- [ ] Special Works 3 (120 min)
+
+- [ ] Geoethics podcast ideas (30 min)
+
+__Thursday, 10/28 (80 min)__
 
 
 
