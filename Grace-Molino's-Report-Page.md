@@ -118,3 +118,7 @@
 
 1/2 hour
 * wrote weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/68).
+
+1 hour
+* prepared for Client Meeting.
+* has Client Meeting with CGA Fellow. 
