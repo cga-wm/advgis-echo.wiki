@@ -121,4 +121,4 @@
 
 1 hour
 * prepared for Client Meeting.
-* has Client Meeting with CGA Fellow. 
+* had Client Meeting with CGA Fellow. 
