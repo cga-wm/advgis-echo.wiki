@@ -37,3 +37,5 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Monday - Posted my Methodology of the Week & How I organize my AGOL content to Github
 * Tuesday - Discussed special works 4 during class
 * Thursday - Our consultancy group met during class to work on our reproducibility project. We took steps towards creating our videos and presentations for our project, and prepped for the Client Meeting.
+## Week 10 - 11/1-11/7
+* Tuesday - 
