@@ -229,5 +229,12 @@ To do next class:
 
 __Thursday, 10/28 (80 min)__
 
+-Worked in consultancy groups to begin prep for the second video (data creation and collection)
 
+-Began ArcGIS Pro project
 
+-Planned to meet three times next week to complete most of reproducibility project. 
+
+To do next class:
+
+- [ ] Review paper methods 
