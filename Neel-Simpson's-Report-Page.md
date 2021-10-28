@@ -15,6 +15,7 @@ We spent the week before fall break learning some more technical and analytical 
 ### Week 8 (18 October-22 October)
 We returned from fall break this week and got started taking a deeper look into or data. I focused on a geothermal heat map while Chloe and Oliva focused on districting in the State. This was exciting and helped me feel ready for the next few steps.
 ### Week 9 (25 October-29 October)
+This was an exciting week where I learned about a lot of geoprocessing techniques and tools. We looked over special works 4 and talked specifically about geocoding. It was a really good refresher on techniques for geocoding and made me excited to explore the project more. On Thursday, I worked with my consultancy to create our maps. I'm still having a little bit of trouble creating my figure, but I think I got a little closer today. I turned my points into a raster and then a polygon feature. It somewhat resembles the image I'm aiming to recreate but definitely could benefit from some improvement.
 ### Week 10 (01 November-05 November)
 ### Week 11 (08 November-12 November)
 ### Week 12 (15 November-19 November)
