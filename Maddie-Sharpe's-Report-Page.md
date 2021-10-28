@@ -2,7 +2,8 @@
 
 ## Week 9
 * Attended class (2 hours 40 minutes)
-*
+     * Started Reproducibility project
+* Read articles to inspire our consultancy's Geoethics Podcast (45 minutes)
 
 ## Week 8
 * Attended class (1 hour 20 minutes)
