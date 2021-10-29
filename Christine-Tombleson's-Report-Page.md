@@ -216,5 +216,6 @@ To do:
 * Added music tracks to the beginning and ending of the podcast - edited as necessary
 * Exported the podcast into an mp3 file and sent a copy to Marie
 * Posted [Geoethics Podcast: Sharing location data of plants and animals  ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/78) to Discussions Github page, but first had to convert the mp3 to mp4 using [ZamZar](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)   (4 hours)
+* Posted Vocabulary of the Week [Skeletonization](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/79) (30 min)  
         
  
