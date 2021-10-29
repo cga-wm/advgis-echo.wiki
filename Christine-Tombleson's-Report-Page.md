@@ -205,7 +205,7 @@ To do:
 
 ### **October 28, 2021**
 * Read selected papers for geoethics podcast 
-* Wrote outline and then script
+* Wrote outline and then [Geoethics Podcast Sript](https://docs.google.com/document/d/1PJRDBsCrKxlvXwykiGcn_9pkhmWYboFullR1qCBgbtc/edit?usp=sharing)
 * Researched how to use zoom to make a podcast  
 * Met on Zoom with Marie Pitts and recorded the audio (8 hours) 
 
