@@ -210,7 +210,7 @@ To do:
 
 ### **October 29, 2021**
 * Researched how to put music in the beginning and ending of the audio file
-* Downloaded the Audacity software and watched some videos on how to use it
+* Downloaded the [Audacity Editing Program](https://www.audacityteam.org/download/)software and watched some videos on how to use it
 * Selected some freeware music off the internet
 * Added music tracks to the beginning and ending of the podcast - edited as necessary
 * Exported the podcast into an mp3 file and sent a copy to Marie
