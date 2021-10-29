@@ -4,14 +4,14 @@
 
 Total: 
 Comments TD: 
--   1.5 hrs - Discussion posts, comments, reactions
+-   1.0 hrs - Discussion posts, comments, reactions
 -   2.0 hrs - Geoethics VerySpatial podcast review
 -   1.0 hrs - Geoethics student podcast review
 -   0.75 hrs - Geoethics podcast: planning w/Chrstine
 -   0.75 hrs - Geoethics podcast: citation searches
 -   1.0 hrs - Geoethics podcast: outline
 -   2.0 hrs - Geoethics podcast: audio prep and recording
--   0.5 hrs - Geoethics podcast: updating websites
+-   1.0 hrs - Geoethics podcast: updating websites
 
 
 <br/>
