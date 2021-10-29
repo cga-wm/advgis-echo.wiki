@@ -56,3 +56,9 @@ This week I:
 * Completed notebook 3 in Arc Notebooks (.5 hrs)
 * Worked on the reproducibility project (1.5 hrs)
 * Scheduled a progress report meeting
+
+## Week 9
+* Shared a discussion for [Method of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/66) about the buffer tool (0.5 hr)
+* Discussed [Special Works #4](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p4) in class (1.5 hrs)
+* Completed our consultancy's video that summarizes our article (1 hr)
+* Started planning for the other vides that the consultancy has to do
