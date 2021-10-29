@@ -198,6 +198,7 @@ To do:
 * Reviewed [Special Works Project 4 - Geocoding](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p4) (20 minutes)
 * Watched [Web Scrubbing Video](https://www.youtube.com/watch?v=KcqWJdWsKlo) (1 hour) 
 
+## Week 9
 ### **October 26, 2021**
 * Class - Introduction to Geocoding (1.5 hours)
 * Researched for articles and papers for GeoEthics Podcast project and thought about what should be included  (2 hours) 
