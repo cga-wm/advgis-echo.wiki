@@ -211,11 +211,12 @@ To do:
 
 ### **October 29, 2021**
 * Researched how to put music in the beginning and ending of the audio file
-* Downloaded the [Audacity Editing Program](https://www.audacityteam.org/download/) software and watched some videos on how to use it
+* Downloaded the [**Audacity Editing Program**](https://www.audacityteam.org/download/) software and watched some videos on how to use it
 * Selected some freeware music off the internet
 * Added music tracks to the beginning and ending of the podcast - edited as necessary
 * Exported the podcast into an mp3 file and sent a copy to Marie
-* Posted [Geoethics Podcast: Sharing location data of plants and animals  ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/78) to Discussions Github page, but first had to convert the mp3 to mp4 using [ZamZar](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit#heading=h.u717u0nz03vw)   (4 hours)
-* Posted Disscussion Board Vocabulary of the Week [Skeletonization](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/79) (30 min)  
+* Posted [**Geoethics Podcast: Sharing location data of plants and animals ** ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/78) to 
+  Discussions Github page, but first had to convert the mp3 to mp4 using [ZamZar](https://www.zamzar.com/)   (4 hours)
+* Posted Discussion Board **Vocabulary of the Week** [Skeletonization](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/79) (30 min)  
         
  
