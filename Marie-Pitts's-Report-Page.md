@@ -9,8 +9,9 @@ Comments TD:
 -   1.0 hrs - Geoethics student podcast review
 -   0.75 hrs - Geoethics podcast: planning w/Chrstine
 -   0.75 hrs - Geoethics podcast: citation searches
--   X hrs - Geoethics podcast: outline
--   X hrs - Geoethics podcast recording practice & final
+-   1.0 hrs - Geoethics podcast: outline
+-   2.0 hrs - Geoethics podcast: audio prep and recording
+-   0.5 hrs - Geoethics podcast: updating websites
 
 
 <br/>
