@@ -197,3 +197,22 @@ To do:
 ### **October 25, 2021**
 * Reviewed [Special Works Project 4 - Geocoding](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p4) (20 minutes)
 * Watched [Web Scrubbing Video](https://www.youtube.com/watch?v=KcqWJdWsKlo) (1 hour) 
+
+### **October 26, 2021**
+* Class - Introduction to Geocoding (1.5 hours)
+* Researched for articles and papers for GeoEthics Podcast project and thought about what should be included  (2 hours) 
+
+### **October 28, 2021**
+* Read selected papers for geoethics podcast 
+* Wrote outline and then script
+* Researched how to use zoom to make a podcast  
+* Met on Zoom with Marie Pitts and recorded the audio   (8 hours) 
+
+### **October 29, 2021**
+* Researched how to put music in the beginning and ending of the audio file
+* Downloaded the Audacity software and watched some videos on how to use it
+* Selected some freeware music off the internet
+* Added music tracks to the beginning and ending of the podcast
+* Exported the podcast into an mp3 file and sent a copy to Marie (4 hours)
+        
+ 
