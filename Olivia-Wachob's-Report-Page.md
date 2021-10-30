@@ -29,14 +29,14 @@
 * Worked on our presentation for the client meeting and made progress on our website
 * Started to consider the geoethics section of our paper (80 mins) 
 
-#Week 7
+# Week 7
 
 
-#Week 8
+# Week 8
 
 
-#Week 9
+# Week 9
 
 
-#Week 10
+# Week 10
 
