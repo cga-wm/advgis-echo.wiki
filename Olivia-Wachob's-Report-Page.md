@@ -1,7 +1,7 @@
 # **Week 1**
 * This week I reviewed the syllabus and course schedule, joined the groupme, and participated in the icebreaker challenge.
 
-* **Time spent:** 1 hour outside class.
+* Time spent: 1 hour outside class.
 
 #  Week 2
 * This week I started going through the master checklist, and completed the getting started section (2 hours)
@@ -30,12 +30,32 @@
 * Started to consider the geoethics section of our paper (80 mins) 
 
 # Week 7
+### Tuesday
+* learned about GIS notebooks in class (80 mins)
+### Thursday 
+* learned more about Python and files and folders within notebooks (80 mins)
 
+While I have never used an AGOL notebook before, I have spent quite a bit of time with jupyter notebooks so I most has been review.  However, it is always useful.
 
 # Week 8
-
+* No class on Tuesday due to fall break
+### Thursday
+* focused on delegating tasks for our reproducibility project, I am taking the first figure of the article and likely the last as well (80 mins)
 
 # Week 9
+### Monday
+* developed and posted the Question of the Week in the discussion feed (30 mins)
+### Tuesday
+* discussed special works 4 in class (80 mins)
+### Wednesday
+* worked on Figure 1 of my article for the reproducibility project (2 hrs)
+### Thursday
+* consultancy work, continued trying to reproduce figure 1 (80 mins)
+### Sunday
+* responded to the weekly discussion posts (30 mins)
+* Completed two of the python notebooks (1 hr)
+* met with my consultancy group and worked more on recreating the figure and finding better data (30 mins)
+
 
 
 # Week 10
