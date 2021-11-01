@@ -1,9 +1,20 @@
 # A Log of Weekly Activities  
 
-### Week 9 | Oct 31
+### Week 10 | Nov 7
 
 Total: 
+
 Comments TD: 
+-   0.5 hrs - Discussion posts, comments, reactions
+-   X hrs - Managing your Data
+-   X hrs - Special Works 3:
+
+
+### Week 9 | Oct 31
+
+Total: 9.5
+
+Comments TD: 24  _*Need to comment 7 times/week
 -   1.0 hrs - Discussion posts, comments, reactions
 -   2.0 hrs - Geoethics VerySpatial podcast review
 -   1.0 hrs - Geoethics student podcast review
