@@ -1,5 +1,11 @@
 # Log of Weekly Activities
 
+## Week 10 
+* Attended class (2 hours 40 minutes)
+    * Google Takeout Challenge
+* Group work -- Reproducibility (2 hours)
+* Group work -- Special Works/Geoethics Podcast (1.5 hours)
+
 ## Week 9
 * Attended class (2 hours 40 minutes)
      * Started Reproducibility project
