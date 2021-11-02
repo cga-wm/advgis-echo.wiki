@@ -211,7 +211,7 @@ To do next class:
 
 - [X] Continue working on Special Works 3
 
-## Week 8
+## Week 9
 
 __Tuesday, 10/26 (80 min)__
 
@@ -239,7 +239,9 @@ To do next class:
 
 - [ ] Review paper methods 
 
-## Week 9
+________________
+
+## Week 10
 
 __Tuesday, 11/2 (80 min__
 
