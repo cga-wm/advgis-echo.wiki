@@ -67,3 +67,10 @@ Week 3 was spent beginning work on various projects that should continue through
 * Entered data into ArcGIS Pro in preparation for GWR.
 * Continued work on notebooks.
 * Spent roughly 1.5 hours on above tasks.
+
+## Week 9 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Asked my Data Share of the Week about the Harvard Dataverse.
+* Analyzed Special Works Project 4 in class.
+* Completed summary video for consultancy.
+* Spent roughly four hours on above tasks.
