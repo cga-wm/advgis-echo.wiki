@@ -238,3 +238,12 @@ __Thursday, 10/28 (80 min)__
 To do next class:
 
 - [ ] Review paper methods 
+
+## Week 9
+
+__Tuesday, 11/2 (80 min__
+
+-More geocoding
+
+-Walked through [Google Takeout Challenge](https://github.com/cga-wm/advgis-echo/tree/main/google_takeout_challenge)
+
