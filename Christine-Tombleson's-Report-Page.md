@@ -217,5 +217,9 @@ To do:
 * Exported [**Geoethics Podcast: Sharing location data of plants and animals**](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/78) to 
   Discussions Github page, but first had to convert the mp3 to mp4 using [ZamZar](https://www.zamzar.com/)   (4 hours)
 * Posted Discussion Board **Vocabulary of the Week** [Skeletonization](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/79) (30 min)  
+
+## **Week 10
+### **November 2, 2021**
+* Class - Learned about getting address and location information from Google and using Google Takeout. 
         
  
