@@ -249,3 +249,9 @@ __Tuesday, 11/2 (80 min__
 
 -Walked through [Google Takeout Challenge](https://github.com/cga-wm/advgis-echo/tree/main/google_takeout_challenge)
 
+Out of class:
+
+-My consultancy met Tuesday and worked on our reproducibility data collection and creation video(80 min) and we made notes and drafted our ethics podcast. We are planning on finishing our podcast in class on Thursday and completing data collection by Tuesday in preparation for our client meeting.
+
+
+
