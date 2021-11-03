@@ -221,5 +221,8 @@ To do:
 ## **Week 10
 ### **November 2, 2021**
 * Class - Learned about getting address and location information from Google and using Google Takeout. 
+
+### **November 3, 2021**  
+* Researched how to extract field site location coordinate information from Google Earth Pro.  Figured it out and posted on Discussion Page.[Extracting coordinates from location points on Google Earth Pro](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/85)
         
  
