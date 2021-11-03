@@ -129,3 +129,6 @@
 * Google takeout Challenge
 * Organized my AGOL account files and [posted about it.](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/82).
 * posted my weekly discussion post [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/83).
+
+1/2 hour
+* reacted and responded to discussion posts. 
