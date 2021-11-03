@@ -5,7 +5,7 @@
 Total: 
 
 Comments TD: 
--   0.5 hrs - Discussion posts, comments, reactions
+-   1.5 hrs - Discussion posts, comments, reactions
 -   0.5 hrs - Managing your Data
 -   1.5 hrs - Google Takeout (done in class)
 -   X hrs - Special Works 3:
