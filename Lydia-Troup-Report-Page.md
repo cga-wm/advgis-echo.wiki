@@ -44,5 +44,32 @@ This week I completed the first chunk of my work for the reproducibility progres
 This week we worked on notebooks and built a little on the model builder knowledge from last week. Additionally I worked on more notebooks and found the geoethics podcast i want to listen to.
 ***
 
-###Week 8 (10/21)
+### Week 8 (10/21)
 This week was fall break! We only had one class on the 21st that was used for a consultancy group work day. I nearly finished both my chunks of work for the reproducibility project and we scheduled a meeting for our check in during class. Outside of class, I spend about an hour and a half doing geoethics work! I listened to both necessary podcasts and created two discussion posts about them.
+***
+
+### Week 9 (10/26, 10/28)
+This week was really productive for our reproducibility project. As a group we decided on our special works project (project 4), and completed the largest video for the reproducibility project. We managed to be very productive with the in class time, so no out of class time was needed during this class. 
+***
+
+### Week 10 (11/2, 11/4) 
+This week I was only able to attend one class, because I had a meeting conflict with the class. Because of this, I completed the google takeout challenge outside of class and was shocked at how much data google stores. I had location history from all the way back to 2014. Additionally, on Thursday as a consultancy we finished the final two videos and created our resource for use in the client meeting.
+***
+
+### Week 11 (11/9, 11/11)
+
+***
+
+### Week 12 (11/16, 11/18)
+
+***
+
+### Week 13 (11/23)
+
+***
+
+### Week 14 (11/30, 12/2)
+
+***
+
+### Week 15 (12/7, 12/9)
