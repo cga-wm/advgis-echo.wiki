@@ -1,5 +1,30 @@
 ***
 
+## Week 10
+> I used the tenth week to record our podcast...
+
+###  Podcast
+24 minutes in total! Uploaded to our website using mixcloud, on the [Geoethics page](https://sites.google.com/email.wm.edu/atlas-consultancy/geoethics?authuser=3).
+
+***
+
+## Week 9
+> I used the ninth week to work on our reproducibility project...
+
+###  Workflow
+
+ - [X] Midden presence points layer
+ - [X] 600 random absence points
+ - [X] Euclidean distance to trails
+ - [X] Euclidean distance to dog trails
+ - [X] Euclidean distance to lake
+ - [X] Euclidean distance to highway
+ - [X] Euclidean distance to buildings
+ - [X] Lidar data: aspect, slope, elevation
+ - [X] Extract multi-values to points
+
+***
+
 ## Week 8
 > I used the eighth week to film our video and post a discussion for a VerySpatial Podcast...
 
@@ -40,7 +65,7 @@ We decided on Special Works 3: https://github.com/cga-wm/advgis-echo/tree/main/s
 
 * Article Script
    - [X] Finish Results section
-   - [ ] Create Slideshow: https://docs.google.com/presentation/d/1d23YO801a65AP74QrBssjlXzjHOIGY_cZAfHURmMvMk/edit#slide=id.p
+   - [X] Create Slideshow: https://docs.google.com/presentation/d/1d23YO801a65AP74QrBssjlXzjHOIGY_cZAfHURmMvMk/edit#slide=id.p
 
 My consultancy scheduled our Client meeting for 11/11 at 11am.
 
@@ -58,7 +83,7 @@ My consultancy scheduled our Client meeting for 11/11 at 11am.
    - [X] Background
    - [X] Methods
    - [X] Results
-   - [ ] First impressions
+   - [X] First impressions
 * Find a good day to Zoom to create the video: 14 October
 
 ***
