@@ -132,3 +132,8 @@
 
 1/2 hour
 * reacted and responded to discussion posts. 
+
+2 hours
+* created novel dataset in GeoJSON and file geodatabase formats. 
+* uploaded to website and AGOL.
+* wrote appropriate metadata and file description. 
