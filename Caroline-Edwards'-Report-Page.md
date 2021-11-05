@@ -40,3 +40,6 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Thursday - worked on special works project 4 - watched all of the tutorials
 ## Week 10 - 11/1-11/7
 * Tuesday - We worked on the Google Takeout challenge during class - created starred places, downloaded the data, converted the JSON to features, then added and calculated fields to make separate fields for address, business name, country, latitude, longitude.
+* Thursday - We filmed a video for our reproducibility project about the challenges we faced in reproducing our paper, and a video about the data collection.
+## Week 11 - 11/8 - 11/14
+* Tuesday - 
