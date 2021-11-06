@@ -237,13 +237,13 @@ __Thursday, 10/28 (80 min)__
 
 To do next class:
 
-- [ ] Review paper methods 
+- [X] Review paper methods 
 
 ________________
 
 ## Week 10
 
-__Tuesday, 11/2 (80 min__
+__Tuesday, 11/2 (80 min)__
 
 -More geocoding
 
@@ -253,5 +253,20 @@ Out of class:
 
 -My consultancy met Tuesday and worked on our reproducibility data collection and creation video(80 min) and we made notes and drafted our ethics podcast. We are planning on finishing our podcast in class on Thursday and completing data collection by Tuesday in preparation for our client meeting.
 
+__Thursday, 11/4 (80 min)__
+
+-We meet in the CGA to ask a couple questions regarding machine learning and the program we need for the reproducibility project.
+
+-We recorded our geoethics podcast and uploaded it to our consultancy website. The topic of the podcast was geoethics and climate change.
+
+To do next week:
+
+-[ ] Prepare for client meeting (11/11) --> make slides and organize presentation
+
+-[ ] Record second and third consultancy videos
+
+## Week 11
+
+__Tuesday, 11/9 (80 min)__
 
 
