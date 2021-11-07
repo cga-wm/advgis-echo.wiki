@@ -10,6 +10,8 @@ Comments TD:
 -   1.5 hrs - Google Takeout (done in class)
 -   1.0 hrs - SW3: Reviewing project notes and instructions, organizing workflow document
 -   1.5 hrs - SW3: Deciding on pump location and finding/downloading elevation data.
+-   1.0 hrs - SW3: Messing with projection issues.
+
 
 
 ### Week 9 | Oct 31
