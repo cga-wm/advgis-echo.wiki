@@ -1,18 +1,30 @@
 # A Log of Weekly Activities  
 
-### Week 10 | Nov 7
+### Week 11 | Nov 14
 
 Total: 
 
 Comments TD: 
+-   X hrs - Discussion posts, comments, reactions
+-   X hrs - SW3: Intermediate goals - creating model
+-   X hrs - SW3: Advanced goals - 3 alternative pump locations
+
+<br/>
+
+### Week 10 | Nov 7
+
+Total: 9 hrs
+
+Comments TD: 31
 -   1.5 hrs - Discussion posts, comments, reactions
 -   0.5 hrs - Managing your Data
 -   1.5 hrs - Google Takeout (done in class)
 -   1.0 hrs - SW3: Reviewing project notes and instructions, organizing workflow document
 -   1.5 hrs - SW3: Deciding on pump location and finding/downloading elevation data.
 -   1.0 hrs - SW3: Messing with projection issues.
+-   2.0 hrs - SW3: Running through the rest of the Basic goals to calculate watershed area.
 
-
+<br/>
 
 ### Week 9 | Oct 31
 
