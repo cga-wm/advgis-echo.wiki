@@ -29,3 +29,9 @@ This week was fall break and then Thursday I worked with my consultancy group on
 
 # Week 9 - end 10/29
 This week we went over Special Works #4. I also spent some time responding to discussion posts.
+
+# Week 10 - end 11/5
+This week we worked on our presentation for the meeting with the CGA Fellows. Additionally we worked on a python JSON google takeout challenge.
+
+# Week 11 - end 11/12
+This week we had our first day of classes with Shannon.
