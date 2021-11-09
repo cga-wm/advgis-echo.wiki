@@ -1,10 +1,20 @@
 # Log of Weekly Activities
 
+## Week 11
+* Attended class (2 hours 40 minutes)
+    * Client meeting (30 minutes)
+* Group work -- Script and tape 5 minute reproducibility challenge (1 hour)
+* Work on machine learning reproducibility (30 minutes)
+* Group work -- prepare for client meeting (2 hours)
+
 ## Week 10 
 * Attended class (2 hours 40 minutes)
     * Google Takeout Challenge
 * Group work -- Reproducibility (2 hours)
 * Group work -- Special Works/Geoethics Podcast (1.5 hours)
+* Discussion posts (1 hour)
+    * Student geoethics podcast (40 minutes)
+    * Question of the week (20 minutes)
 
 ## Week 9
 * Attended class (2 hours 40 minutes)
