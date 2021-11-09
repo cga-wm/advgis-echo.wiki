@@ -1,5 +1,16 @@
 ***
 
+## Week 11
+> I used the eleventh week to record our video about a challenge we faced in the reproducibility project...
+
+###  Video
+Uploaded to our website, on the page about our paper!
+
+### Client Meeting
+Our meeting is Thursday! We are creating a visual for the client and we divided up what we will talk about during the presentation.
+
+***
+
 ## Week 10
 > I used the tenth week to record our podcast...
 
