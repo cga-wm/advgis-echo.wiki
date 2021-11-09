@@ -67,7 +67,7 @@ This week I was unable to do much work out of class time so I will highlight wha
 ### Sunday
 * responded and went through all the discussion posts from the week (20 mins)
 
-#Week 11
+# Week 11
 ### Tuesday
 * Went through adding servers in ArcPro (80 mins)
 * Created my discussion post for the week and responded to other discussion posts (30 mins)
