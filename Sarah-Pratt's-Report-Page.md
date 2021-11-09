@@ -30,7 +30,7 @@
 
 ### VerySpatial Podcast
 
- - [ ] Post to Github
+ - [X] Post to Github
 
 We filmed our first video on the paper on Thursday! It is now live on our website.
 
