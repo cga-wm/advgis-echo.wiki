@@ -74,3 +74,12 @@ Week 3 was spent beginning work on various projects that should continue through
 * Analyzed Special Works Project 4 in class.
 * Completed summary video for consultancy.
 * Spent roughly four hours on above tasks.
+
+## Week 10 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Completed 10 minute video on data findings for consultancy.
+* Completed 5 minute video on challenges faced for consultancy.
+* Finished the first three notebooks in ArcGIS Online.
+* Completed the Google Takeout Challenge.
+* Finished organizing my ArcGIS workspace.
+* Spent roughly three hours on above tasks.
