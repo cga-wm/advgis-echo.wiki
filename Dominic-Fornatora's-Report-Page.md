@@ -67,3 +67,6 @@ This week I:
 * Shared a discussion for [Vocab of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/80) about georeferencing (0.5 hrs)
 * Completed the [Google Takeout Challenge](https://github.com/cga-wm/advgis-echo/tree/main/google_takeout_challenge) in class on Tuesday (1  hr)
 * Completed the video on data collection/creation with my consultancy
+
+## Week 11
+* Worked on [Special Works #4](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p4) (1 hr)
