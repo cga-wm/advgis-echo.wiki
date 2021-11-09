@@ -59,4 +59,11 @@ While I have never used an AGOL notebook before, I have spent quite a bit of tim
 
 
 # Week 10
+This week I was unable to do much work out of class time so I will highlight what I did during class time
+### Tuesday
+* went through the google takeout challenge exercise in class (80 mins)
+### Thursday
+* worked on the reproducibility project with my consultancy in class (80 mins)
+### Sunday
+* responded and went through all the discussion posts from the week (20 mins)
 
