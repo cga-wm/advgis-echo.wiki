@@ -261,12 +261,19 @@ __Thursday, 11/4 (80 min)__
 
 To do next week:
 
--[ ] Prepare for client meeting (11/11) --> make slides and organize presentation
-
--[ ] Record second and third consultancy videos
+-[X] Record geoprocessing challenges video
 
 ## Week 11
 
 __Tuesday, 11/9 (80 min)__
 
+- Worked in AGOL Notebooks (Geoprocessing with ArcGIS API for Python)
+
+- __Outside of class__: Recorded geoprocessing challenges consultancy video (30 min), worked on reproducibility project/predictive modeling (60 min)
+
+To do next class:
+
+-[ ] Prepare for client meeting (11/11) --> make slides and organize presentation
+
+-[ ] Complete Google Takeout Challenge and share data
 
