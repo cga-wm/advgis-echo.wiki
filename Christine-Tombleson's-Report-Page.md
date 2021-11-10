@@ -231,6 +231,8 @@ To do:
 
 ### **November 10, 2021**
 * Methodology of the Week [Finding the closest locations](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/101) (45 min)
+* Listened to [Fireside Chats Student Geoethics Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/102) (30 minutes)
+* Wrote some responses in my [Performance Accomplishments Document](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit?usp=sharing) document (1 hour) 
 * Review Consultancy check list items
 *   Continue to find data from my paper 
  
