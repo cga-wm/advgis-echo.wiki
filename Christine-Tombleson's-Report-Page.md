@@ -218,11 +218,23 @@ To do:
   Discussions Github page, but first had to convert the mp3 to mp4 using [ZamZar](https://www.zamzar.com/)   (4 hours)
 * Posted Discussion Board **Vocabulary of the Week** [Skeletonization](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/79) (30 min)  
 
-## **Week 10
+## **Week 10**
 ### **November 2, 2021**
-* Class - Learned about getting address and location information from Google and using Google Takeout. 
+* Class - Learned about getting address and location information from Google and using Google Takeout. (1.5 hrs)
 
 ### **November 3, 2021**  
-* Researched how to extract field site location coordinate information from Google Earth Pro.  Figured it out and posted on Discussion Page.[Extracting coordinates from location points on Google Earth Pro](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/85)
+* Researched how to extract field site location coordinate information from Google Earth Pro.  Figured it out and posted on Discussion Page.[Extracting coordinates from location points on Google Earth Pro](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/85) (1 hr)
+
+## **Week 11**
+### **November 9, 2021**
+* Class - Learned how to use the rest services of VGIN and bring into ArcGIS Pro (very cool!) (1.5 hours)
+
+### **November 10, 2021**
+* Methodology of the Week
+* Review Consultancy check list items
+*   Review Paper
+ 
+
+
         
  
