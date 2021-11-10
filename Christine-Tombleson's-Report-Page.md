@@ -232,7 +232,7 @@ To do:
 ### **November 10, 2021**
 * Methodology of the Week [Finding the closest locations](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/101) (45 min)
 * Review Consultancy check list items
-*   Review Paper
+*   Continue to find data from my paper 
  
 
 
