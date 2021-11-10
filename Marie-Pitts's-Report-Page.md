@@ -17,7 +17,6 @@ Comments TD:
 
 Total: 9 hrs
 
-Comments TD: 31
 -   1.5 hrs - Discussion posts, comments, reactions
 -   0.5 hrs - Managing your Data
 -   1.5 hrs - Google Takeout (done in class)
@@ -32,7 +31,6 @@ Comments TD: 31
 
 Total: 9.5
 
-Comments TD: 24  _*Need to comment 7 times/week
 -   1.0 hrs - Discussion posts, comments, reactions
 -   2.0 hrs - Geoethics VerySpatial podcast review
 -   1.0 hrs - Geoethics student podcast review
@@ -51,7 +49,6 @@ Comments TD: 24  _*Need to comment 7 times/week
 
 Total: 11.5 hrs
 
-Comments TD: 24  _*Need to comment 7 times/week from now on to have average be the min 5 comments per week._
 -   0.5 hrs - Discussion posts, comments, reactions
 -   1.5 hrs - Reproducibility: Data searches (continued)
 -   2.0 hrs - Reproducibility: Analysis research
