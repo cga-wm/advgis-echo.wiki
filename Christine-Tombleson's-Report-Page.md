@@ -230,7 +230,7 @@ To do:
 * Class - Learned how to use the rest services of VGIN and bring into ArcGIS Pro (very cool!) (1.5 hours)
 
 ### **November 10, 2021**
-* Methodology of the Week
+* Methodology of the Week [Finding the closest locations](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/101) (45 min)
 * Review Consultancy check list items
 *   Review Paper
  
