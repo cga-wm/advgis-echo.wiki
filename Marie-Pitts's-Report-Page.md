@@ -9,6 +9,7 @@ Total:
 -   1.0 hrs - Performance Accomplishments work & updates 
 -   X hrs - SW3: Intermediate goals - creating model
 -   X hrs - SW3: Advanced goals - 3 alternative pump locations
+-   X hrs - SW3: Tutorial
 
 <br/>
 
