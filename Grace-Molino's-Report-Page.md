@@ -145,3 +145,6 @@
 
 1/2 hour
 * wrote weekly discussion post [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/103).
+
+2 hours
+* did some research on my geoethics podcast and wrote draft of my script.
