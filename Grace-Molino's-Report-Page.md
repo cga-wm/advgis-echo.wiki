@@ -137,3 +137,11 @@
 * created novel dataset in GeoJSON and file geodatabase formats. 
 * uploaded to website and AGOL.
 * wrote appropriate metadata and file description. 
+
+4 hours
+* worked on Special Works 4.
+
+# Week 11: November 8-12
+
+1/2 hour
+* wrote weekly discussion post [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/103).
