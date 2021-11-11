@@ -261,7 +261,7 @@ __Thursday, 11/4 (80 min)__
 
 To do next week:
 
--[X] Record geoprocessing challenges video
+- [X] Record geoprocessing challenges video
 
 ## Week 11
 
