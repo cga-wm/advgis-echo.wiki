@@ -9,6 +9,9 @@ Uploaded to our website, on the page about our paper!
 ### Client Meeting
 Our meeting is Thursday! We are creating a visual for the client and we divided up what we will talk about during the presentation.
 
+We completed our client meeting on 11/11 at 11AM:
+I thought the meeting went really well! We all prepared different sections to speak about and covered an introduction to the paper and methods, our workflow and steps we still need to take, as well as some of the biggest challenges we faced throughout the project so far. I thought that the client meeting was well set up by the videos we had to make for the project so far. We incorporated lots of info from the first video and video about a challenge which helped us in the presentation since we were already familiar with the info we had to present. I also appreciated the questions that we got from our "client", she asked about some of the technical aspects of our paper which allowed us to think about areas that we would have to explain better for someone who doesn't understand GIS.
+
 ***
 
 ## Week 10
