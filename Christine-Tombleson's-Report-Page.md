@@ -234,7 +234,7 @@ To do:
 * Listened to [Fireside Chats Student Geoethics Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/102) and posted a summary on Discussion board (30 minutes)
 * Wrote some responses in my [Performance Accomplishments Document](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit?usp=sharing) document (1 hour) 
 * Reviewed Consultancy check list items
-*   Continue to find data from my paper 
+*   Worked on developing power point presentation for Client Meeting presentation (Paper title, background, what is GIS, Where is the Two Medicine Formation located, what is suitability analysis) and updating blog on website (5 hours)   
  
 
 
