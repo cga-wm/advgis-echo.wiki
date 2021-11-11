@@ -4,7 +4,7 @@
 
 Total: 
 
--   0.5 hrs - Discussion posts, comments, reactions
+-   0.75 hrs - Discussion posts, comments, reactions
 -   1.0 hrs - Working with ArcGIS Notebooks: Geoprocessing with the ArcGIS API
 -   1.0 hrs - Performance Accomplishments work & updates 
 -   0.75 hrs - SW3: Tried different irrigation pump input method (txt file) 
