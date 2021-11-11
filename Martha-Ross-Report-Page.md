@@ -273,7 +273,7 @@ __Tuesday, 11/9 (80 min)__
 
 To do next class:
 
--[X] Prepare for client meeting (11/11) --> make slides and organize presentation
+- [X] Prepare for client meeting (11/11) --> make slides and organize presentation
 
 __Thursday, 11/11__
 
