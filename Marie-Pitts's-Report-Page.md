@@ -8,7 +8,7 @@ Total:
 -   1.0 hrs - Working with ArcGIS Notebooks: Geoprocessing with the ArcGIS API
 -   1.0 hrs - Performance Accomplishments work & updates 
 -   0.75 hrs - SW3: Tried different irrigation pump input method (txt file) 
--   X hrs - SW3: Intermediate goals - creating model
+-   3.0 hrs - SW3: Intermediate goals - creating model
 -   X hrs - SW3: Advanced goals - 3 alternative pump locations
 -   X hrs - SW3: Tutorial
 
