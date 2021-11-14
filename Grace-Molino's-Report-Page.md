@@ -149,5 +149,5 @@
 2 hours
 * did some research on my geoethics podcast and wrote draft of my script.
 
-2.5 hours
+3.5 hours
 * recorded video of two methods for Special Works project. Video uploaded to my website under "Other Files". 
