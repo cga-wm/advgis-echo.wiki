@@ -9,8 +9,10 @@ Total:
 -   1.0 hrs - Performance Accomplishments work & updates 
 -   0.75 hrs - SW3: Tried different irrigation pump input method (txt file) 
 -   3.5 hrs - SW3: Intermediate goals - creating and running model
+-   1.5 hrs - SW3: Method 2 - running a python script outside of Arc Pro
+-   0.5 hrs - SW3: Tutorial editing
 -   X hrs - SW3: Advanced goals - 3 alternative pump locations
--   X hrs - SW3: Tutorial
+
 
 <br/>
 
