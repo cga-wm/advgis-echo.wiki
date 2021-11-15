@@ -72,3 +72,11 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Went through adding servers in ArcPro (80 mins)
 * Created my discussion post for the week and responded to other discussion posts (30 mins)
 * Went through some of the notebooks,  organized my AGOL account, posted about how I organized my AGOL account (2 hrs)
+
+### Thursday
+* Finished up our in-class exercise and decided on what we needed to prepare for our progress report meeting for the reproducibility project(80 mins)
+
+### Sunday
+* Read all of the discussion posts from this week and responded appropriately (20 mins)
+* Created and uploaded my [Vocab of the week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/112) discussion post (30 mins)
+* Started on one of my chosen tutorials that I have to go through for the checklist (30 mins)
