@@ -4,7 +4,7 @@
 
 Total: 
 
--   X hrs - Discussion posts, comments, reactions
+-   0.25 hrs - Discussion posts, comments, reactions
 -   X hrs - SW3: Method 2 (cont) - importing and running a python script outside of ArcGIS Pro (ArcGIS Online Notebooks)
 -   X hrs - SW3: Advanced goals - 3 alternative pump locations
 -   0.5 hrs - Performance Accomplishments updates
