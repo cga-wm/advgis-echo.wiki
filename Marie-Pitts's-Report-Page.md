@@ -1,15 +1,28 @@
 # A Log of Weekly Activities  
 
-### Week 11 | Nov 14
+### Week 12 | Nov 21
 
 Total: 
+
+-   X hrs - Discussion posts, comments, reactions
+-   X hrs - SW3: Method 2 (cont) - importing and running a python script outside of ArcGIS Pro (ArcGIS Online Notebooks)
+-   X hrs - SW3: Advanced goals - 3 alternative pump locations
+
+
+<br/>
+
+
+
+### Week 11 | Nov 14
+
+Total: 11.75 hrs
 
 -   1.0 hrs - Discussion posts, comments, reactions
 -   1.0 hrs - Working with ArcGIS Notebooks: Geoprocessing with the ArcGIS API
 -   1.0 hrs - Performance Accomplishments work & updates 
 -   0.75 hrs - SW3: Tried different irrigation pump input method (txt file) 
 -   3.5 hrs - SW3: Intermediate goals - creating and running model
--   1.5 hrs - SW3: Method 2 - running a python script outside of Arc Pro
+-   4.0 hrs - SW3: Method 2 - importing and running a python script inside of ArcGIS Pro
 -   0.5 hrs - SW3: Tutorial editing
 -   X hrs - SW3: Advanced goals - 3 alternative pump locations
 
