@@ -57,6 +57,9 @@ This week I was only able to attend one class, because I had a meeting conflict 
 ***
 
 ### Week 11 (11/9, 11/11)
+This week we officially finished our special works project and I did my vocab term of the week discussion board. I'm up to 79 checks (81 after doing this weekly report) on the checklist which I feel like is a good place to be at for this point in the semester. 
+Thoughts on the Reproducibility project:
+We haven't had our client meeting yet, but we've completed the rest of our reproducibility project so I think it will go well. As for the rest of the project, our group worked really well together and we were able to reproduce the process and results pretty well. Although not completely, because it there were some inputs not specified that made reproducing certain sections harder. I think we split the work up well and I got to challenge myself a bit trying to reproduce the charts section.
 
 ***
 
