@@ -279,3 +279,8 @@ __Thursday, 11/11__
 
 -Today we had our client meeting for our consultancy.
 * I found that the client meeting was very helpful in the reproducibility process. It was very beneficial to get feedback and practice explaining methods and results to someone without previous GIS or scientific knowledge. Completing this project has made me more aware of the importance of reproducibility in research and of outlining every method and result. Reproducibility can allow one study to be applied to multiple species, study areas, or whatever the topic of study is. This project has also pushed me to consider the importance of open source data and software. Because my consultancy could not access some of the software used in our paper's methods, we are not able to fully reproduce the methods and results of the data. 
+
+## Week 12
+
+__Tuesday, 11/16 (80 min)__
+
