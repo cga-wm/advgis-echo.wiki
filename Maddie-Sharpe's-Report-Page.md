@@ -1,11 +1,15 @@
 # Log of Weekly Activities
 
+## Week 12
+* Attend class (2 hours and 40 minutes)
+
 ## Week 11
 * Attended class (2 hours 40 minutes)
     * Client meeting (30 minutes)
 * Group work -- Script and tape 5 minute reproducibility challenge (1 hour)
 * Work on machine learning reproducibility (30 minutes)
-* Group work -- prepare for client meeting (2 hours)
+* Group work -- prepare for and debrief client meeting (2 hours and 30 minutes)
+* Group work -- look for novel datasets (20 minutes)
 
 ## Week 10 
 * Attended class (2 hours 40 minutes)
