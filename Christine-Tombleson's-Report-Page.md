@@ -250,7 +250,8 @@ To do:
 * Searched for and downloaded the national elevation datasets for the study area and the 2000 Road Tiger Line Data (5 hours)
 * Updated Consultancy website blog and weekly write-up in Github    
 
-
-
+### **November 16, 2021**
+* Started developing PowerPoint presentation of Data Collection and Creation for Reproducibility project to become the video for the check list requirement and part of my client presentation (2.5 hours) 
+* Class - Novel datasets, geodatabase and folder organization, and domains and subtypes (1.5 hours)
         
  
