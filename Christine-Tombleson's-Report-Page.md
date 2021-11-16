@@ -246,7 +246,7 @@ To do:
 * Worked on searching for and downloading data for reproducibility project. 
 
 ### **November 15, 2021**
-* Reclassified the Geology rasters to identify the Two Medicine Formation geology.  Unfortunately, text and symbology in the raster caused data holes in the geology formation. I spent a great deal of time on trying to figure out how to reclassify a selection of raster cells, but have not yet figured it out.
+* Reclassified the Geology rasters to identify the Two Medicine Formation geology data.  Unfortunately, text and symbology in the raster caused data holes in the geology formation. I spent a great deal of time on trying to figure out how to reclassify a selection of raster cells, but have not yet figured it out.
 * Searched for and downloaded the national elevation datasets for the study area and the 2000 Road Tiger Line Data (5 hours)
 * Updated Consultancy website blog and weekly write-up in Github    
 
