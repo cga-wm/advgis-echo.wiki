@@ -83,3 +83,13 @@ Week 3 was spent beginning work on various projects that should continue through
 * Completed the Google Takeout Challenge.
 * Finished organizing my ArcGIS workspace.
 * Spent roughly three hours on above tasks.
+
+## Week 11 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Found and presented geoethics article for Ethics of the Week.
+* Learned how to properly use ModelBuilder in ArcGIS Pro.
+* Completed optional RevealJS Presentations Notebook.
+* Rated consultancy paper's reproducibility as marginal.
+* Completed basic and intermediate solutions for two methods of Special Works Project 4.
+* Began brainstorming for novel dataset.
+* Spent roughly five hours on above tasks.
