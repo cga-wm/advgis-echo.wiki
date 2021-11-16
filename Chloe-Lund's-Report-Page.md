@@ -35,3 +35,9 @@ This week we worked on our presentation for the meeting with the CGA Fellows. Ad
 
 # Week 11 - end 11/12
 This week we had our first day of classes with Shannon.
+
+# Week 12 - end 11/19
+This week my consultancy met with CGA Fellow, Maddy, for our client meeting. 
+* It was a very interesting meeting. It made me see how much I actually learned from this reproducibility project.
+* It was cool to answer specific questions and explain where our roadblocks were.
+* Ultimately, we are in a good spot with our figures.
