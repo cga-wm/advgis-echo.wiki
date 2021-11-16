@@ -56,7 +56,7 @@ Week 3 was spent beginning work on various projects that should continue through
 * Spent roughly three hours on above tasks.
 
 ## Week 7 Report
-* Responded to one post and reacted to others on the weekly questions page.
+* Responded to two posts and reacted to others on the weekly questions page.
 * Participated in the class introduction to notebooks.
 * Completed Notebook 1 and most of Notebook 4 for the checklist.
 * Continued to tweak my map for the consultancy project.
@@ -69,7 +69,7 @@ Week 3 was spent beginning work on various projects that should continue through
 * Spent roughly 1.5 hours on above tasks.
 
 ## Week 9 Report
-* Responded to one post and reacted to others on the weekly questions page.
+* Responded to two posts and reacted to others on the weekly questions page.
 * Asked my Data Share of the Week about the Harvard Dataverse.
 * Analyzed Special Works Project 4 in class.
 * Completed summary video for consultancy.
