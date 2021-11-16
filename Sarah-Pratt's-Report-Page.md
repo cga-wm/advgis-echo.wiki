@@ -1,3 +1,22 @@
+## Week 12
+> I used the twelfth week to finish my discussion posts and work on the Specials Works project with my consultancy...
+
+###  Discussion Posts
+All five are now complete:
+
+[Data Share of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/98)
+
+[Ethics of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/113)
+
+[Question of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/107)
+
+[Vocab of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/114)
+
+[Methodology of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/115)
+
+### Special Works
+My consultancy worked on the Special Works project on Thursday both before and during class.
+
 ***
 
 ## Week 11
