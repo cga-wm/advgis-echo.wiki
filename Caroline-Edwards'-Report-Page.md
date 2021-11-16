@@ -41,6 +41,8 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 ## Week 10 - 11/1-11/7
 * Tuesday - We worked on the Google Takeout challenge during class - created starred places, downloaded the data, converted the JSON to features, then added and calculated fields to make separate fields for address, business name, country, latitude, longitude.
 * Thursday - We filmed a video for our reproducibility project about the challenges we faced in reproducing our paper, and a video about the data collection.
-## Week 11 - 11/8 - 11/14
+## Week 11 - 11/8-11/14
 * Tuesday - We had our first class with Shannon. We got adjusted to this new class structure and learned how to use rest services of VGIN on ArcGIS Pro 
 * Thursday - For the first half of class we continued our demo from last class and learned how to use model builder to create buffers. At the end of class I used the remaining time to complete my layouts for the reproducibility project.
+## Week 12 - 11/15-11/21
+* Tuesday - We talked about the novel dataset.
