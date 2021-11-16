@@ -88,7 +88,7 @@ Week 3 was spent beginning work on various projects that should continue through
 * Responded to one post and reacted to others on the weekly questions page.
 * Found and presented geoethics article for Ethics of the Week.
 * Learned how to properly use ModelBuilder in ArcGIS Pro.
-* Completed optional RevealJS Presentations Notebook.
+* Completed the Files and Folders notebook and the optional RevealJS Presentations Notebook.
 * Rated consultancy paper's reproducibility as marginal.
 * Completed basic and intermediate solutions for two methods of Special Works Project 4.
 * Began brainstorming for novel dataset.
