@@ -234,8 +234,22 @@ To do:
 * Listened to [Fireside Chats Student Geoethics Podcast](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/102) and posted a summary on Discussion board (30 minutes)
 * Wrote some responses in my [Performance Accomplishments Document](https://docs.google.com/document/d/1wwzzaN7fpTeo1sCJhWvP2algMPc5IM_N-dJlDEMLJTk/edit?usp=sharing) document (1 hour) 
 * Reviewed Consultancy check list items
-*   Worked on developing power point presentation for Client Meeting presentation (Paper title, background, what is GIS, Where is the Two Medicine Formation located, what is suitability analysis) and updating blog on website (5 hours)   
- 
+*   Worked on developing power point presentation for Client Meeting presentation (Paper title, background, what is GIS, Where is the Two Medicine Formation located, what is suitability analysis) and updating blog on website (5 hours)  
+
+### **November 11, 2021**  
+* Took Suitability Modeling: Creating a Weighted Suitability Model (In ArcGIS Pro).  I completed about 3 hours of the tutorial  [ESRI Suitability Model: Creating A Weighted Suitability Model Tutorial](https://www.esri.com/training/catalog/5fab469601141948c3ce17c6/suitability-modeling%3A-creating-a-weighted-suitability-model/) 
+* Class - We went over using Model Builder (1.5 hours)
+
+## **Week 12**
+### **November 12, 2021**
+* Continued [ESRI Suitability Model: Creating A Weighted Suitability Model Tutorial](https://www.esri.com/training/catalog/5fab469601141948c3ce17c6/suitability-modeling%3A-creating-a-weighted-suitability-model/) but got stuck on the transformation section and could not resolve it.  The tutorial lacked explanation I could understand. 
+* Worked on searching for and downloading data for reproducibility project. 
+
+### **November 15, 2021**
+* Reclassified the Geology rasters to identify the Two Medicine Formation geology.  Unfortunately, text and symbology in the raster caused data holes in the geology formation. I spent a great deal of time on trying to figure out how to reclassify a selection of raster cells, but have not yet figured it out.
+* Searched for and downloaded the national elevation datasets for the study area and the 2000 Road Tiger Line Data (5 hours)
+* Updated Consultancy website blog and weekly write-up in Github    
+
 
 
         
