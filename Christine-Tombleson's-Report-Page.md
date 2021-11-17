@@ -240,7 +240,6 @@ To do:
 * Took Suitability Modeling: Creating a Weighted Suitability Model (In ArcGIS Pro).  I completed about 3 hours of the tutorial  [ESRI Suitability Model: Creating A Weighted Suitability Model Tutorial](https://www.esri.com/training/catalog/5fab469601141948c3ce17c6/suitability-modeling%3A-creating-a-weighted-suitability-model/) 
 * Class - We went over using Model Builder (1.5 hours)
 
-## **Week 12**
 ### **November 12, 2021**
 * Continued [ESRI Suitability Model: Creating A Weighted Suitability Model Tutorial](https://www.esri.com/training/catalog/5fab469601141948c3ce17c6/suitability-modeling%3A-creating-a-weighted-suitability-model/) but got stuck on the transformation section and could not resolve it.  The tutorial lacked explanation I could understand. 
 * Worked on searching for and downloading data for reproducibility project. 
@@ -250,6 +249,7 @@ To do:
 * Searched for and downloaded the national elevation datasets for the study area and the 2000 Road Tiger Line Data (5 hours)
 * Updated Consultancy website blog and weekly write-up in Github    
 
+## **Week 12**
 ### **November 16, 2021**
 * Started developing PowerPoint presentation of Data Collection and Creation for Reproducibility project to become the video for the check list requirement and part of my client presentation (3 hours) 
 * Class - Novel datasets, geodatabase and folder organization, and domains and subtypes (1.5 hours)
