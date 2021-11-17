@@ -254,4 +254,7 @@ To do:
 * Started developing PowerPoint presentation of Data Collection and Creation for Reproducibility project to become the video for the check list requirement and part of my client presentation (3 hours) 
 * Class - Novel datasets, geodatabase and folder organization, and domains and subtypes (1.5 hours)
         
- 
+### **November 17, 2021**
+* Reviewed the conversion of E00 files into feature class to bring into ArcGIS Pro that Shannon and I went over yesterday.  Started to create a PowerPoint of the process to use for my Geoprocessing challenge video for my consultancy project. (2 hours)
+* Posted Data Share of the Week:[E00 Files and Coverage ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/116) (15 minutes)
+* Continuing to work on my geoprocessing challenge and my reproducibility project
