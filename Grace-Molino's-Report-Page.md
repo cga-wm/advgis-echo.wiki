@@ -151,3 +151,8 @@
 
 3.5 hours
 * recorded video of two methods for Special Works project. Video uploaded to my website under "Other Files". 
+
+# Week 12: November 15-19
+
+0.5 hours
+* wrote my [weekly discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/117).
