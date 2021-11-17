@@ -80,3 +80,14 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Read all of the discussion posts from this week and responded appropriately (20 mins)
 * Created and uploaded my [Vocab of the week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/112) discussion post (30 mins)
 * Started on one of my chosen tutorials that I have to go through for the checklist (30 mins)
+
+# Week 12
+### Monday
+* Prepared for our client meeting by finishing the slides for our presentation, getting the zoom link ready, making final changes to some of the figures (2 hrs)
+### Tuesday
+* Had our client meeting.(30 mins).  It actually went pretty smoothly considering how many roadblocks we had throughout the reproducibility project. It was difficult because some members definitely didn't spend as much time on the project as others, and the difference in skill levels was almost too big in some parts because it had been a while for some people have used GIS.  I agree with our overall rating of the project and think that all the points we made were very solid, I just wish we could have gotten closer on some of the figures and felt like we should have continued working more on some parts of the analysis.  I think that we should have taken a better look at the article before selecting it, but I really think this project helped to strengthen my data collection skills which is really cool because I feel like I do a lot of data collection.  It also made me a lot more familiar with geospatial sources and where to find geospatial data.
+* Continued on some of the tutorials I am working on (30 mins)
+* Learned about novel data sets in the remaining portion of class we were able to make after the client meeting (40 mins)
+
+### Wednesday
+* Wrote the final report for our client meeting, updated the slides into our website, Wrote my Methodology of the Week discussion post, and went through the discussion posts that have been made so far this week (1 hr)
