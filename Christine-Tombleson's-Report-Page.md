@@ -257,4 +257,5 @@ To do:
 ### **November 17, 2021**
 * Reviewed the conversion of E00 files into feature class to bring into ArcGIS Pro that Shannon and I went over yesterday.  Started to create a PowerPoint of the process to use for my Geoprocessing challenge video for my consultancy project. (2 hours)
 * Posted Data Share of the Week: [E00 Files and Coverage ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/116). Updated my Checklist. (15 minutes)
-* Continuing to work on my geoprocessing challenge and my reproducibility project
+* Continued to work on my geoprocessing challenge and my reproducibility project (2 hour)
+* Updated Consultancy webpage & blog (1 hour)
