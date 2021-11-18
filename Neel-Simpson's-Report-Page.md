@@ -19,7 +19,9 @@ This was an exciting week where I learned about a lot of geoprocessing technique
 ### Week 10 (01 November-05 November)
 I can't believe it's already week 10! We ran into a bit of a bump in the road this week, where all three of us got stuck trying to reproduce our figures. It was cool turning my points into a feature class into a polygon, but I couldn't get it to resemble the figure in the map and I didn't know how to fix it. However, our discussions were really interesting and I enjoyed learning about special works 4 and geocoding, so I'm excited to keep learning about it!
 ### Week 11 (08 November-12 November)
+This week we learned a little bit more about geoprocessing and using coding to speed up these processes. It was really helpful to better understand and visualize the processes and the interactions of workbooks, notebooks, and models.
 ### Week 12 (15 November-19 November)
+This was a very busy week for our consultancy team as we prepared for and executed our client meeting. We had a great meeting with Maddy from the CGA and determined that our paper was only at a marginal level of reproducibility. We later filmed and recorded more material for our website. 
 ### Week 13 (22 November-26 November)
 ### Week 14 (29 November- 03 December)
 ### Week 15 (06 December- 10 December)
