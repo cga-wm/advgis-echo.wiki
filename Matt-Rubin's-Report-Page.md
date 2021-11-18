@@ -93,3 +93,13 @@ Week 3 was spent beginning work on various projects that should continue through
 * Completed basic and intermediate solutions for two methods of Special Works Project 4.
 * Began brainstorming for novel dataset.
 * Spent roughly five hours on above tasks.
+
+## Week 12 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Learned how to create a geodatabase for our consultancy's novel dataset.
+* Participated in the Carto Consulting client meeting with Lindsey.
+* I felt this project and client meeting went very smoothly. Our group worked well together and we were able to complete most of the required tasks with little difficulty. We were able to reproduce most of the data with the exception of one map as a result of insufficient parameters from the original paper. The client meeting was a bit nerve-wracking, as it was difficult to prepare a presentation for an audience of GIS non-experts, but we managed to navigate the challenge quite well and explained everything very thoroughly. Overall, the experience of working through this project was very much worthwhile and I am glad I participated.
+* Listened to Episode 613 of VerySpatial Podcast and uploaded response to GitHub.
+* Completed the fifth notebook regarding Working With Data.
+* Completed first tutorial mapping snowplows in Salt Lake City.
+* Spent roughly four hours on above tasks.
