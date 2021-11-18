@@ -91,3 +91,7 @@ This week I was unable to do much work out of class time so I will highlight wha
 
 ### Wednesday
 * Wrote the final report for our client meeting, updated the slides into our website, Wrote my Methodology of the Week discussion post, and went through the discussion posts that have been made so far this week (1 hr)
+* Went through the second tutorial which was all about Volcano Shelter Access in Hawaiian (90 mins)
+
+### Thursday 
+* Recorded our article summary for our reproducibility project and uploaded it to our website (45 mins)
