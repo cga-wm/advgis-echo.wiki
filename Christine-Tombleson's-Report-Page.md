@@ -259,3 +259,9 @@ To do:
 * Posted Data Share of the Week: [E00 Files and Coverage ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/116). Updated my Checklist. (15 minutes)
 * Continued to work on my geoprocessing challenge and my reproducibility project (2 hour)
 * Updated Consultancy webpage & blog (1 hour)
+
+## **November 18, 2021**
+* Watched some videos on Euclidian Distance in GIS videos:
+  * [ArcGISPro Using Euclidean Distance and Reclassify on Line Data](https://www.youtube.com/watch?v=zr12GzxQsQs)
+  * [Euclidian Distance from Road in ArcMap](https://www.youtube.com/watch?v=4k4K8zMQwlc)
+  * [Euclidian Distance GIS](https://www.youtube.com/watch?v=oGJe77sBzQQ)
