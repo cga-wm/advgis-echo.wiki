@@ -95,3 +95,4 @@ This week I was unable to do much work out of class time so I will highlight wha
 
 ### Thursday 
 * Recorded our article summary for our reproducibility project and uploaded it to our website (45 mins)
+* Recorded our voice memo on a common challenge we faced throughout the reproducibility project and uploaded it to the website (uploading was trickier than I thought (30 mins)
