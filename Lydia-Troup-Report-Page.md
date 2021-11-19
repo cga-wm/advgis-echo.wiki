@@ -64,6 +64,7 @@ We haven't had our client meeting yet, but we've completed the rest of our repro
 ***
 
 ### Week 12 (11/16, 11/18)
+This week I worked on the novel dataset with my consultancy group and we had our client meeting with Lindsey. The meeting went really well and we were able to present our final results for the reproducibility project and they were very well received!
 
 ***
 
