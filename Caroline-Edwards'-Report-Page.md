@@ -46,3 +46,4 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Thursday - For the first half of class we continued our demo from last class and learned how to use model builder to create buffers. At the end of class I used the remaining time to complete my layouts for the reproducibility project.
 ## Week 12 - 11/15-11/21
 * Tuesday - We talked about the novel dataset.
+* Thursday - We had our client meeting which went well! After the client meeting we began collecting data for the novel dataset and brainstorming for our Podcast!
