@@ -97,3 +97,6 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Recorded our article summary for our reproducibility project and uploaded it to our website (45 mins)
 * Recorded our voice memo on a common challenge we faced throughout the reproducibility project and uploaded it to the website (uploading was trickier than I thought (30 mins)
 * Listened to another VerySpatial podcast because I forgot to post on github the last time I listened to one. Listened to a student example podcast and uploaded a discussion post to github for that as well. (2 hrs)
+
+### Friday
+* Finished my third tutorial, Evaluate Equitable Drinking Fountain Distribution (1hr)
