@@ -156,3 +156,6 @@
 
 0.5 hours
 * wrote my [weekly discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/117).
+
+1 hour
+* recorded my geoethics podcast. Upload audio file and script to my website under "Other Files" tab.
