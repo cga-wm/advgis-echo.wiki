@@ -90,13 +90,15 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Learned about novel data sets in the remaining portion of class we were able to make after the client meeting (40 mins)
 
 ### Wednesday
-* Wrote the final report for our client meeting, updated the slides into our website, Wrote my Methodology of the Week discussion post, and went through the discussion posts that have been made so far this week (1 hr)
+* Wrote the final report for our client meeting, updated the slides into our website, Wrote my [Methodology of the Week ](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/118) discussion post, and went through the discussion posts that have been made so far this week (1 hr)
 * Went through the second tutorial which was all about Volcano Shelter Access in Hawaiian (90 mins)
 
 ### Thursday 
 * Recorded our article summary for our reproducibility project and uploaded it to our website (45 mins)
 * Recorded our voice memo on a common challenge we faced throughout the reproducibility project and uploaded it to the website (uploading was trickier than I thought (30 mins)
-* Listened to another VerySpatial podcast because I forgot to post on github the last time I listened to one. Listened to a student example podcast and uploaded a discussion post to github for that as well. (2 hrs)
+* Listened to another VerySpatial podcast because I forgot to post on github the last time I listened to one. Posted summary of podcast [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/121) Listened to a [Student Example](https://cga-wm.github.io/course/adv-gis/2020-08-03-podcasts-vlogs.html) podcast and uploaded a discussion post to github for that [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/122) . (2 hrs)
 
 ### Friday
-* Finished my third tutorial, Evaluate Equitable Drinking Fountain Distribution (1hr)
+* Finished my third tutorial, [Evauate equitable drinking fountain distribution](https://learn.arcgis.com/en/projects/evaluate-equitable-drinking-fountain-distribution/) (1hr)
+### Sunday
+* Completed my fourth tutorial, [Access attributes from another layer with ArcGIS arcade](https://learn.arcgis.com/en/projects/access-attributes-from-another-layer-with-arcade/) (45 mins)
