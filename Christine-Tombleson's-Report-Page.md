@@ -260,16 +260,18 @@ To do:
 * Continued to work on my geoprocessing challenge and my reproducibility project (2 hour)
 * Updated Consultancy webpage & blog (1 hour)
 
-## **November 18, 2021**
+### **November 18, 2021**
 * Watched some videos on Euclidian Distance in GIS videos:
   * [ArcGISPro Using Euclidean Distance and Reclassify on Line Data](https://www.youtube.com/watch?v=zr12GzxQsQs)
   * [Euclidian Distance from Road in ArcMap](https://www.youtube.com/watch?v=4k4K8zMQwlc)
   * [Euclidian Distance GIS](https://www.youtube.com/watch?v=oGJe77sBzQQ)
   * [Weighted Overlay in GIS](https://www.youtube.com/watch?v=qyNkZ2FRLb8)
 
-## **November 19, 2021**
+### **November 19, 2021**
   * Worked on finalizing reproducibility of geospatial methods in paper for reproducibility project.  Corrected some mistakes discovered (2 hours)
+  * Updated blog and other pages on consultancy website (1 hour) 
 
-## **November 20, 2021**
+### **November 20, 2021**
  * Worked on power point presentation for client meeting and for my background, methods and results video.  (5 hours) 
+ * Updated blog
    
