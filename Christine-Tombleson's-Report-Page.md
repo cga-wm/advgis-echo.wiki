@@ -275,3 +275,5 @@ To do:
  * Worked on power point presentation for client meeting and for my background, methods and results video.  (5 hours) 
  * Updated blog
    
+### **November 21, 2021**
+  * Power point for Client meeting and reproducibility video (3 hours)
