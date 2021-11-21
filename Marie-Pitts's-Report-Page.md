@@ -1,14 +1,29 @@
 # A Log of Weekly Activities  
 
+### Week 13 | Nov 28
+
+Total:
+
+-   X hrs - Discussion posts, comments, reactions
+-   X hrs - SW6: Basic & Intermediate Goals
+-   X hrs - SW6: Adv goal - model creation
+-   X hrs - SW6: Practice presentation
+-   X hrs - Performance Accomplishments updates
+-   X hrs - Novel dataset: Project prep/planning
+
+
+<br/>
+
+
 ### Week 12 | Nov 21
 
-Total: 
+Total: 8.0
 
--   0.25 hrs - Discussion posts, comments, reactions
+-   0.5 hrs - Discussion posts, comments, reactions
 -   2.0 hrs - SW3: Method 2 (cont) - importing and running a python script outside of ArcGIS Pro and in AGOL Notebooks
 -   3.0 hrs - SW3: Advanced goals - 3 alternative pump locations
 -   0.5 hrs - Novel dataset: Project prep/planning
--   X hrs - SW6: Review scenario, set up workflow and project files.
+-   1.5 hrs - SW6: Review scenario, set up workflow and project files, data acquisition
 -   0.5 hrs - Performance Accomplishments updates
 
 
