@@ -266,3 +266,10 @@ To do:
   * [Euclidian Distance from Road in ArcMap](https://www.youtube.com/watch?v=4k4K8zMQwlc)
   * [Euclidian Distance GIS](https://www.youtube.com/watch?v=oGJe77sBzQQ)
   * [Weighted Overlay in GIS](https://www.youtube.com/watch?v=qyNkZ2FRLb8)
+
+## **November 19, 2021**
+  * Worked on finalizing reproducibility of geospatial methods in paper for reproducibility project.  Corrected some mistakes discovered (2 hours)
+
+## **November 20, 2021**
+ * Worked on power point presentation for client meeting and for my background, methods and results video.  (5 hours) 
+   
