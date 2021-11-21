@@ -278,3 +278,4 @@ To do:
 ### **November 21, 2021**
   * Power point for Client meeting (2 hours)
   * Video summarizing [Background, Methods, and Results of Reproducibility Paper](https://youtu.be/ojuCWw98Y08) (6 hours)* 
+  * Updated [Geolytics Solutions Website](http://geolyticsolutions.weebly.com/) with video. Researched how to upload video to Weebly through YouTube. 
