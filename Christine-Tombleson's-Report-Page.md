@@ -277,4 +277,4 @@ To do:
    
 ### **November 21, 2021**
   * Power point for Client meeting (2 hours)
-  * Video summarizing [Video of Background, Methods, and Results of Reproducibility Paper](https://youtu.be/ojuCWw98Y08) (6 hours)* 
+  * Video summarizing [Background, Methods, and Results of Reproducibility Paper](https://youtu.be/ojuCWw98Y08) (6 hours)* 
