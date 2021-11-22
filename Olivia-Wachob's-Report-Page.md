@@ -105,4 +105,5 @@ This week I was unable to do much work out of class time so I will highlight wha
 
 # Week 13
 ### Monday
-* Started and completed my fifth tutorial, [Forest-Based Classification: Predict Asthma Rates](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=fdfd63215386477a840675cbd6a2bced#) (1hr)
+* Started and completed my fifth tutorial, [Forest-Based Classification: Predict Asthma Rates](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=fdfd63215386477a840675cbd6a2bced#) (1 hr)
+* Started researching, collecting, and organizing the sources for my Geoethics podcast (1 hr)
