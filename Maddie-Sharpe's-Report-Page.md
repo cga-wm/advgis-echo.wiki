@@ -1,7 +1,13 @@
 # Log of Weekly Activities
 
+## Week 13 - Thanksgiving
+* Geoethics of the week
+* Class (1 hour 20 minutes)
+
 ## Week 12
 * Attend class (2 hours and 40 minutes)
+* Work on notebooks (2 hours)
+* Finish takeout challenge (30 minutes)
 
 ## Week 11
 * Attended class (2 hours 40 minutes)
