@@ -102,3 +102,7 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Finished my third tutorial, [Evauate equitable drinking fountain distribution](https://learn.arcgis.com/en/projects/evaluate-equitable-drinking-fountain-distribution/) (1hr)
 ### Sunday
 * Completed my fourth tutorial, [Access attributes from another layer with ArcGIS arcade](https://learn.arcgis.com/en/projects/access-attributes-from-another-layer-with-arcade/) (45 mins)
+
+# Week 13
+### Monday
+* Started and completed my fifth tutorial, [Forest-Based Classification: Predict Asthma Rates](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=fdfd63215386477a840675cbd6a2bced#) (1hr)
