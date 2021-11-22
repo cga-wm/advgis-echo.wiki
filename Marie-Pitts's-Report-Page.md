@@ -17,9 +17,9 @@ Total:
 
 ### Week 12 | Nov 21
 
-Total: 8.0 hrs
+Total: 8.5 hrs
 
--   0.5 hrs - Discussion posts, comments, reactions
+-   1.0 hrs - Discussion posts, comments, reactions
 -   2.0 hrs - SW3: Method 2 (cont) - importing and running a python script outside of ArcGIS Pro and in AGOL Notebooks
 -   3.0 hrs - SW3: Advanced goals - 3 alternative pump locations
 -   0.5 hrs - Novel dataset: Project prep/planning
