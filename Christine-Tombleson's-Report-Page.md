@@ -282,3 +282,7 @@ To do:
   * Created power point presentation for Geoprocessing Issues for Reproducibility Project. Created a [Geoprocessing Issues Video](https://youtu.be/zi7yR4VfTP0) for my Consultancy Website. (4 hours)  Tried to update Blog on website, but the page would not load.
   * Put a title and picture on my Geoethics page of my Consultancy webpage.  Researched how to add an audio file to the free Weebly site so that I could add the Geoethics podcast Marie and I did on Sharing Wildlife Location data. I found out if you save the audio file in Box you can share it using an HTML link. Download this link into a button on the Weebly webpage. Geoethics podcast on Weebly webpage [Geoethics Podcast on Consultancy Webpage](https://wm1693.app.box.com/s/11e95l2hb7pmqrlwooxzl5pmzchbumeq)  
 [Geoethics Page on Consultancy Website](http://geolyticsolutions.weebly.com/geoethics.html)
+
+### **November 22, 2021**
+  * Finished (and reviewed) power point for Data Collection and Creation video; created video [Data Collection and Creation for Reproducibility Project ](https://youtu.be/StH3742g73A); uploaded to YouTube, and downloaded to my Consultancy website.
+  * Tried to update my Weekly Blog on my website for my consultancy, but my blog page is not loading on Weebly. This has happened before and is frustrating.  
