@@ -164,3 +164,6 @@
 
 0.5 hours
 * wrote my weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/125).
+
+1 hour
+* wrote Objective 3 on my Performance Accomplishment document.
