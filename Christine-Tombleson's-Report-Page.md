@@ -276,7 +276,7 @@ To do:
  * Updated blog
    
 ### **November 21, 2021**
-  * Power point for Client meeting (2 hours)
-  * Video summarizing [Background, Methods, and Results of Reproducibility Paper](https://youtu.be/ojuCWw98Y08) (6 hours)* 
+  * Worked on Power point for Client meeting (1 hour)
+  * Created Video summarizing [Background, Methods, and Results of Reproducibility Paper](https://youtu.be/ojuCWw98Y08) (3 hours) 
   * Updated [Geolytics Solutions Website](http://geolyticsolutions.weebly.com/) with video. Researched how to upload video to Weebly through YouTube. 
-  * Created power point presentation for Geoprocessing Issues for Reproducibility Project. Created a [Geoprocessing Issues Video](https://youtu.be/zi7yR4VfTP0) for my Consultancy Website.  
+  * Created power point presentation for Geoprocessing Issues for Reproducibility Project. Created a [Geoprocessing Issues Video](https://youtu.be/zi7yR4VfTP0) for my Consultancy Website.(4 hours)  
