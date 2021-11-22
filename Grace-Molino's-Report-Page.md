@@ -159,3 +159,8 @@
 
 1 hour
 * recorded my geoethics podcast. Upload audio file and script to my website under "Other Files" tab.
+
+# Week 13: November 22-26
+
+0.5 hours
+* wrote my weekly [discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/125).
