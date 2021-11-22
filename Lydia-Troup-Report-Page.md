@@ -64,11 +64,12 @@ We haven't had our client meeting yet, but we've completed the rest of our repro
 ***
 
 ### Week 12 (11/16, 11/18)
-This week I worked on the novel dataset with my consultancy group and we had our client meeting with Lindsey. The meeting went really well and we were able to present our final results for the reproducibility project and they were very well received!
+This week I worked on the novel dataset with my consultancy group and we had our client meeting with Lindsey. The meeting went really well and we were able to present our final results for the reproducibility project and they were very well received! On Friday I finished up the novel dataset, and got it posted on our site along with a brief explanation of what it is, the metadata, and techniques used in its creation.
 
 ***
 
 ### Week 13 (11/23)
+This week we only had one class because of the thanksgiving holiday! It was a zoom class because many people had already headed home for the holiday. I posted my final discussion on the discussion board (method of the week). I finally feel like my checklist is at a good point and I'm making the progress I need to be done in time and not have a lot to catch up on at the end of break.
 
 ***
 
