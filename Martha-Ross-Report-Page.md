@@ -284,3 +284,9 @@ __Thursday, 11/11__
 
 __Tuesday, 11/16 (80 min)__
 
+-Today we discussed the creation of novel datasets.
+
+
+__Thursday, 11/18 (80 min)__
+
+-My consultancy group met in the CGA during class time today to work on our novel dataset. We used google maps to save certain coordinates and then used google takeout to export those points to ArcGIS pro.
