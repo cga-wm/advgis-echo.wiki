@@ -76,3 +76,7 @@ This week I:
 ## Week 12
 * Discussed the novel dataset in class on Tuesday (1.5 hrs)
 * Completed our client progress meeting on Thursday: Overall, the project was a good experience to go through. It was interesting to see how someone used GIS in their paper and finding out how reproducible their methods were. The client progress meeting was good practice in presenting updates on a project and having to explain your work to someone.
+* Consultancy posted our discussion on our novel dataset
+
+## Week 13
+* Worked on some Notebooks and tutorials
