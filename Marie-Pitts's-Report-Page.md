@@ -5,7 +5,7 @@
 Total:
 
 -   X hrs - Discussion posts, comments, reactions
--   X hrs - SW6: Basic & Intermediate Goals
+-   0.5 hrs - SW6: Basic & Intermediate Goals
 -   X hrs - SW6: Adv goal - model creation
 -   X hrs - SW6: Practice presentation
 -   X hrs - Performance Accomplishments updates
