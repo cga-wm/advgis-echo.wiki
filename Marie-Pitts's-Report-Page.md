@@ -5,7 +5,7 @@
 Total:
 
 -   X hrs - Discussion posts, comments, reactions
--   0.5 hrs - SW6: Basic & Intermediate Goals
+-   2.5 hrs - SW6: Data collection and issues and struggling with spatial join tool
 -   X hrs - SW6: Adv goal - model creation
 -   X hrs - SW6: Practice presentation
 -   X hrs - Performance Accomplishments updates
