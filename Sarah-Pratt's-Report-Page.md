@@ -15,7 +15,7 @@ All five are now complete:
 [Methodology of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/115)
 
 ### Special Works
-My consultancy worked on the Special Works project on Thursday both before and during class.
+My consultancy worked on the Novel Dataset on Thursday both before and during class.
 
 ***
 
@@ -79,7 +79,7 @@ We filmed our first video on the paper on Thursday! It is now live on our websit
 
 ### VerySpatial Podcast
 
- - [ ] Post to Github
+ - [X] Post to Github
 
 Unfortunately we didn't have Thursday of this week to devote to Consultancy work so we postponed filming our video.
 
