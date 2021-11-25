@@ -286,3 +286,14 @@ To do:
 ### **November 22, 2021**
   * Finished (and reviewed) power point for Data Collection and Creation video; created video [Data Collection and Creation for Reproducibility Project](https://youtu.be/StH3742g73A);uploaded to YouTube, and downloaded to my Consultancy website.
   * Tried to update my Weekly Blog on my website for my consultancy, but my blog page is not loading on Weebly. This has happened before and is frustrating.  
+
+## **Week 13**
+
+### **November 23, 2021**
+* Class - Discussed Special Works Project 5 - Driving Distance Matrix (1.5 hr)
+* Researched on the internet network analysis, near tool to figure out how to create a driving matrix (1 hour)   
+
+### **November 24, 2021**
+Watched the entire [GIS Workflow Tutorial in ArcGIS and Python for Wetland Delineation](https://www.youtube.com/playlist?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) and recreated in ArcGIS Pro as I watched - very helpful and informative! (8 hours)
+
+
