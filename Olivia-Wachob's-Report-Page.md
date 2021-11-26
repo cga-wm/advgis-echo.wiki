@@ -110,3 +110,5 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Completed my final tutorial, [Examine racial inequities in unsolved murder cases](https://learn.arcgis.com/en/projects/examine-racial-inequities-in-unsolved-murder-cases/) which I thought was by far the most interesting one so far. I really like how before I did this we were given background on geoethics because this helped me appreciate the tutorial more! (1 hr)
 ### Tuesday 
 * Finished researching, writing, and recording my student podcast which can be found [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/129) as well as on the discussion page (3hrs).
+### Friday
+* Completed my course evaluation for this class (10 mins)
