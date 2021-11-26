@@ -284,7 +284,7 @@ To do:
 [Geoethics Page on Consultancy Website](http://geolyticsolutions.weebly.com/geoethics.html)
 
 ### **November 22, 2021**
-  * Finished (and reviewed) power point for Data Collection and Creation video; created video [Data Collection and Creation for Reproducibility Project](https://youtu.be/StH3742g73A);uploaded to YouTube, and downloaded to my Consultancy website.
+  * Finished (and reviewed) power point for Data Collection and Creation video; created video [Data Collection and Creation for Reproducibility Project](https://youtu.be/StH3742g73A); uploaded to YouTube, and downloaded to my Consultancy website.
   * Tried to update my Weekly Blog on my website for my consultancy, but my blog page is not loading on Weebly. This has happened before and is frustrating.  
 
 ## **Week 13**
@@ -294,7 +294,7 @@ To do:
 * Researched on the internet network analysis, near tool to figure out how to create a driving matrix (1 hour)   
 
 ### **November 24, 2021**
-* Watched the 11 of the [GIS Workflow Tutorial in ArcGIS and Python for Wetland Delineation](https://www.youtube.com/playlist?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) and recreated in ArcGIS Pro as I watched - very helpful and informative! (8 hours)
+* Watched 11 of the [GIS Workflow Tutorial in ArcGIS and Python for Wetland Delineation](https://www.youtube.com/playlist?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) videos and recreated in ArcGIS Pro as I watched - very helpful and informative! (8 hours)
 
 ## **November 25, 2021**
 * Watched the remaining [GIS Workflow Tutorial in ArcGIS and Python for Watershed Delineation](https://www.youtube.com/playlist?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) (2 hours)
