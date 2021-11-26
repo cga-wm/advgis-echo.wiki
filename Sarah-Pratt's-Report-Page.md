@@ -1,5 +1,13 @@
+## Week 13
+> I used the thirteenth week to finish my extra tutorials and the notebooks...
+
+###  Novel Dataset
+My consultancy needs to finish putting the dataset in the right format, then we will post it on both Github and our website.
+
+***
+
 ## Week 12
-> I used the twelfth week to finish my discussion posts and work on the Specials Works project with my consultancy...
+> I used the twelfth week to finish my discussion posts and work on the Novel Dataset with my consultancy...
 
 ###  Discussion Posts
 All five are now complete:
@@ -14,7 +22,7 @@ All five are now complete:
 
 [Methodology of the Week](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/115)
 
-### Special Works
+### Novel Dataset
 My consultancy worked on the Novel Dataset on Thursday both before and during class.
 
 ***
@@ -186,7 +194,7 @@ Our next steps:
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
 
-![40%](https://progress-bar.dev/40)
+![40%](https://progress-bar.dev/70)
 
 I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes.
 
