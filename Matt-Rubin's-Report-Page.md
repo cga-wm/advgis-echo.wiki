@@ -103,3 +103,9 @@ Week 3 was spent beginning work on various projects that should continue through
 * Completed the fifth notebook regarding Working With Data.
 * Completed first tutorial mapping snowplows in Salt Lake City.
 * Spent roughly four hours on above tasks.
+
+## Week 13 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Completed Method of the Week regarding the Find Centroids tool.
+* Completed tutorial for Getting Started with Python in ArcGIS Pro.
+* Spent roughly 45 minutes on above tasks.
