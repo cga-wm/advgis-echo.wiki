@@ -298,10 +298,11 @@ To do:
 
 ## **November 25, 2021**
 * Watched the remaining [GIS Workflow Tutorial in ArcGIS and Python for Watershed Delineation](https://www.youtube.com/playlist?list=PLbIkNQKCuzMPSwHHGZ4nFncmlw52l57fv) (2 hours)
-* Worked creating my model builder for the watershed delineation special works project. (2 hours)
+* Worked creating my model builder for the watershed delineation special works project. (1.5 hours)
+* I am doing the watershed delineation SPW for my in class presentation. I practiced doing the steps in an  ArcGIS Pro project. (1 hour)
 
 ## **November 26, 2021**
-* Worked on the Advanced Level section of the Watershed Delineation special works project to provide three alternative outlets (pump locations) within 10 mile radius of the existing pump house.  I first created a 10 mile radius circle, then mosaicked all of the elevation datasets together. My next thought process was to use the fill tool, flow direction and flow accumulation to get the flow accumulation values in the raster. However, I got an error that there was a failure in creating the fill raster on the mosaicked raster that I am trying to solve.    
+* Worked on the Advanced Level section of the Watershed Delineation special works project to provide three alternative outlets (pump locations) within 10 mile radius of the existing pump house.  I first created a 10 mile radius circle, then mosaicked all of the elevation datasets together. My next thought process was to use the fill tool, flow direction and flow accumulation to get the flow accumulation values in the raster. However, I got an error that there was a failure in creating the fill raster on the mosaicked raster that I am trying to solve. (2 hours)    
  
 
 
