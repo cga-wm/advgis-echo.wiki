@@ -47,3 +47,6 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 ## Week 12 - 11/15-11/21
 * Tuesday - We talked about the novel dataset.
 * Thursday - We had our client meeting which went well! After the client meeting we began collecting data for the novel dataset and brainstorming for our Podcast!
+## Week 13 - 11/21-11/28
+* Tuesday - optional class
+* Thursday - Thanksgiving!
