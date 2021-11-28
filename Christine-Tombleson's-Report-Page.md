@@ -308,6 +308,10 @@ To do:
 * Watched the first 4 videos of the [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1) (30 minutes)
 * Completed the first three Getting Started with Notebook tutorials shared on ArcGIS Online
 
+* Read 2 chapters in My Ptyon Basics: A Practical Introduction to Python 3 book 
+  * Downloaded pyton 3 on my computer
+  * Downloaded Ghostwriter - Markdown editor to my computer [GhostWriter_Editor](https://opensourcemusings.com/writing-in-markdown-with-ghostwriter) 
+
   * [My First Notebook](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=8dbee2a575ff41e58dfe5c08ce2f5199#)
   * [Python Fundamentals](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=1c6cd1a68d664b5da69fc16c6fe0263b)  
   * [More Python Fundamentals ](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=7fc45f2a88184d00bc35c6e0175a79c6) 
