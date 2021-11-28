@@ -308,9 +308,9 @@ To do:
 * Watched the first 4 videos of the [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1) (30 minutes)
 * Completed the first three Getting Started with Notebook tutorials shared on ArcGIS Online
  
-  * [My First Notebook](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=8dbee2a575ff41e58dfe5c08ce2f5199#) (15 min)
-  * [Python Fundamentals](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=1c6cd1a68d664b5da69fc16c6fe0263b) (35 min)  
-  * [More Python Fundamentals ](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=7fc45f2a88184d00bc35c6e0175a79c6) (35 min)
+  * [My First Notebook](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=8dbee2a575ff41e58dfe5c08ce2f5199#) (20 min)
+  * [Python Fundamentals](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=1c6cd1a68d664b5da69fc16c6fe0263b) (40 min)  
+  * [More Python Fundamentals ](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=7fc45f2a88184d00bc35c6e0175a79c6) (45 min)
 
 * Read first 3 chapters in my [Python Basics - A Practical Introduction to Python 3](https://realpython.com/products/python-basics-book/) book (1 hour)
   * Downloaded [Python 3.10.0](https://www.python.org/downloads/release/python-3100/) on my computer (10 min) 
@@ -318,6 +318,7 @@ To do:
 
 ## **November 28, 2021**
 
+* Completed the first half of the [AdvGIS Notebook 4 - Files and Folders  ](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=f0fdfa9a2aad4d23b40395f9a18f4051#) (40 min)
 * Watched [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1)
  
 
