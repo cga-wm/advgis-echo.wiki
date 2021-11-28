@@ -3,6 +3,8 @@
 ## Week 13 - Thanksgiving
 * Geoethics of the week
 * Class (1 hour 20 minutes)
+* Organized my AGOL content (30 minutes)
+* Novel dataset (1 hour)
 
 ## Week 12
 * Attend class (2 hours and 40 minutes)
