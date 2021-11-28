@@ -321,6 +321,7 @@ To do:
 ### **November 28, 2021**
 
 * Completed the first half of the [AdvGIS Notebook 4 - Files and Folders  ](https://wm-gis.maps.arcgis.com/home/notebook/notebook.html?id=f0fdfa9a2aad4d23b40395f9a18f4051#) (40 min)
-* Watched [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1)
+* Watched the remainder of the [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1) and followed along with my notebook (3 hours).  I need to figure out how to code in the loop and save the information to a file.
+* Completed [ESRI Location-Enabling Data ](https://www.esri.com/training/catalog/5d93abcfea17287deea89a7c/location-enabling-data/)(1 hr 15 min)  
  
 
