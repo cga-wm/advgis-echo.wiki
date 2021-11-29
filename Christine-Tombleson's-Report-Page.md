@@ -326,5 +326,5 @@ To do:
  
 ### **November 29**
 
-* Completed [ESRI Training Convert a list of historic places on a map - using geocoding web course) (45 min)
+* Completed [ESRI Training Convert a list of historic places on a map - using geocoding web course](https://learn.arcgis.com/en/projects/convert-a-list-of-historic-places-into-a-map/arcgis-pro/) (45 min)
 * Started [ESRI Mapping Addresses and Places Web Course](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C5db86f75e5aa0452315ddfa6-21384%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C5db86f75e5aa0452315ddfa6-21384%21VersionId%7C0&tracking=True&forceReview=False) 
