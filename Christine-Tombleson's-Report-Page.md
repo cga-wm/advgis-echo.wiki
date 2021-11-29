@@ -324,4 +324,8 @@ To do:
 * Watched the remainder of the [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1) and followed along with my notebook (3 hours).  I need to figure out how to code in the loop and save the information to a file.
 * Completed [ESRI Location-Enabling Data ](https://www.esri.com/training/catalog/5d93abcfea17287deea89a7c/location-enabling-data/)(1 hr 15 min)  
  
+### **November 29**
 
+* Completed [ESRI Training Location-Enabling Data Web Course](https://www.esri.com/training/catalog/5d93abcfea17287deea89a7c/location-enabling-data/) (1 hour 15 min)
+* Completed [ESRI Training Convert a list of historic places on a map - using geocoding web course) (45 min)
+* Started [ESRI Mapping Addresses and Places Web Course](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C5db86f75e5aa0452315ddfa6-21384%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C5db86f75e5aa0452315ddfa6-21384%21VersionId%7C0&tracking=True&forceReview=False) 
