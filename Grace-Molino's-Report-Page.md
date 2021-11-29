@@ -170,3 +170,7 @@
 
 0.5 hours
 * completed my course evaluation.
+
+# Week 14: November 29-December 3
+
+* posted my weekly discussion [post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/134).
