@@ -1,17 +1,26 @@
 # A Log of Weekly Activities  
 
-### Week 13 | Nov 28
+### Week 13 | Dec 4
 
 Total:
+
+-   X hrs - Discussion posts, comments, reactions
+-   X hrs - SW6: 
+-   X hrs - SW6: Practice presentation
+-   X hrs - Performance Accomplishments updates
+
+
+<br/>
+
+
+### Week 13 | Nov 28
+
+Total: 8.5 hrs
 
 -   0.5 hrs - Discussion posts, comments, reactions
 -   2.5 hrs - SW6: Data collection and issues and struggling with spatial join tool
 -   3.0 hrs - Novel dataset: Created empty file geodatabase, domains, and sub-types in ArcGIS Pro. Struggled with being able to save the domains and having them show up the way I wanted. 
--   X hrs - Novel dataset: Upload FGDB into AGOL and create a Field Map form/app.
-------------
--   X hrs - SW6: Adv goal - model creation
--   X hrs - SW6: Practice presentation
--   X hrs - Performance Accomplishments updates
+-   2.5 hrs - Novel dataset: Upload FGDB into AGOL and create a Field Map form/app.
 
 
 <br/>
