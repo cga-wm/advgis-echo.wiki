@@ -4,7 +4,7 @@
 
 Total:
 
--   X hrs - Discussion posts, comments, reactions
+-   0.5 hrs - Discussion posts, comments, reactions
 -   2.5 hrs - SW6: Data collection and issues and struggling with spatial join tool
 -   3.0 hrs - Novel dataset: Created empty file geodatabase, domains, and sub-types in ArcGIS Pro. Struggled with being able to save the domains and having them show up the way I wanted. 
 -   X hrs - Novel dataset: Upload FGDB into AGOL and create a Field Map form/app.
