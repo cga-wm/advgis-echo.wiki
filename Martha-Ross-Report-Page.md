@@ -21,7 +21,6 @@ __Tuesday, 9/7 (80 min)__
 
 -Created own copy of master checklist
 
-------
 
 __Thursday, 9/9 (80 min)__
 
@@ -29,7 +28,7 @@ __Thursday, 9/9 (80 min)__
 
 -Created weekly report sheet
 
--------
+
 To do next week:
 
 - [x] Organize due dates for discussion participation
@@ -53,8 +52,6 @@ To do next class:
 - [x]  Work on Special Works 1
 
 - [x] Start working on schedule for the semester
-
----------
 
 
 __Thursday, 9/16 (80 min)__
@@ -86,7 +83,6 @@ To do next class (30 min):
 
 - [x] Respond to discussion post for the week.
 
-----------
 
 __Thursday, 9/23 (80 min)__
 
@@ -131,7 +127,6 @@ To do next class:
 
 - [x] Brainstorm ethics of the week discussion post. See discussion link [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussion)
 
---------
 
 ## Week 6
 
@@ -160,7 +155,6 @@ __Thursday, 10/7 (80 min)__
 
 - [x] Mastering markdown and familiarizing myself with markdown (15 min)
 
------
 
 ## Week 7
 
@@ -193,8 +187,6 @@ To do next class:
 - [X] Research and write outline for first video recording (60 min)
 
 
----------
-
 ## Week 8
 
 __Tuesday, 10/18__
@@ -210,7 +202,7 @@ __Thursday, 10/20 (80 min)__
 To do next class:
 
 - [X] Continue working on Special Works 3
--------
+
 
 ## Week 9
 
@@ -240,7 +232,6 @@ To do next class:
 
 - [X] Review paper methods 
 
--------
 
 ## Week 10
 
@@ -264,7 +255,6 @@ To do next week:
 
 - [X] Record geoprocessing challenges video
 
----------
 
 ## Week 11
 
@@ -283,7 +273,6 @@ __Thursday, 11/11__
 -Today we had our client meeting for our consultancy.
 * I found that the client meeting was very helpful in the reproducibility process. It was very beneficial to get feedback and practice explaining methods and results to someone without previous GIS or scientific knowledge. Completing this project has made me more aware of the importance of reproducibility in research and of outlining every method and result. Reproducibility can allow one study to be applied to multiple species, study areas, or whatever the topic of study is. This project has also pushed me to consider the importance of open source data and software. Because my consultancy could not access some of the software used in our paper's methods, we are not able to fully reproduce the methods and results of the data. 
 
----------
 
 ## Week 12
 
@@ -296,7 +285,6 @@ __Thursday, 11/18 (80 min)__
 
 -My consultancy group met in the CGA during class time today to work on our novel dataset. We used google maps to save certain coordinates and then used google takeout to export those points to ArcGIS pro.
 
---------
 
 ## Week 13
 
