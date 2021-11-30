@@ -290,3 +290,11 @@ __Tuesday, 11/16 (80 min)__
 __Thursday, 11/18 (80 min)__
 
 -My consultancy group met in the CGA during class time today to work on our novel dataset. We used google maps to save certain coordinates and then used google takeout to export those points to ArcGIS pro.
+
+## Week 13
+
+__Tuesday, 11/30 (80 min)__
+
+-My consultancy group met before class for 80 minutes to work on our novel dataset. We completed our data creation and spatial analysis, but we still need to export our data.
+
+-In class we worked on Special Works 6 and discussed what the final exam would look like.
