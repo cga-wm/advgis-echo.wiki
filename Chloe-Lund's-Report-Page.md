@@ -41,3 +41,10 @@ This week my consultancy met with CGA Fellow, Maddy, for our client meeting.
 * It was a very interesting meeting. It made me see how much I actually learned from this reproducibility project.
 * It was cool to answer specific questions and explain where our roadblocks were.
 * Ultimately, we are in a good spot with our figures.
+
+# Week 13 - end 11/26
+This week we had Thanksgiving break, but I was able to work on some Notebooks!
+
+# Week 14 - end 12/3
+
+# Week 15 - end 12/10
