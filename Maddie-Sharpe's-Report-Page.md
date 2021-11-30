@@ -1,5 +1,9 @@
 # Log of Weekly Activities
 
+## Week 14
+* Class (2 hours and 40 minutes)
+* Group Work -- Complete and post novel dataset (2 hours)
+
 ## Week 13 - Thanksgiving
 * Geoethics of the week
 * Class (1 hour 20 minutes)
