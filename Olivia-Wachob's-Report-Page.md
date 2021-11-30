@@ -112,3 +112,6 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Finished researching, writing, and recording my student podcast which can be found [here](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/129) as well as on the discussion page (3hrs).
 ### Friday
 * Completed my course evaluation for this class (10 mins)
+
+# Week 14
+* Went through and read, listened, and responded to the discussion board posts from the past week (20 mins)
