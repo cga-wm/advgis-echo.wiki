@@ -1,3 +1,16 @@
+***
+
+## Week 14
+> I used the fourteenth week to finish more notebooks...
+
+###  Novel Dataset
+My consultancy almost finished the novel dataset, once we finalize it we will post it on both Github and our website.
+
+### Special Works
+My consultancy is now moving on to working on our Special Works project to try and finish it before finals!
+
+***
+
 ## Week 13
 > I used the thirteenth week to finish my extra tutorials and the notebooks...
 
