@@ -50,3 +50,9 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 ## Week 13 - 11/21-11/28
 * Tuesday - optional class
 * Thursday - Thanksgiving!
+## Week 14 - 11/30-12/5
+* Tuesday - I watched the youtube video provided for special works 6, then during class we began searching for the data, downloading the correct data, and starting geoprocessing (XY point to feature, joins)
+* Thursday - We listened to the presentation then recorded our podcast with the remaining time.
+## Week 15 - 12/5-12/10
+* Tuesday - 
+* Thursday - LDOC
