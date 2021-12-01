@@ -324,7 +324,21 @@ To do:
 * Watched the remainder of the [Geocoding Tutorial ](https://www.youtube.com/playlist?list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1) and followed along with my notebook (3 hours).  I need to figure out how to code in the loop and save the information to a file.
 * Completed [ESRI Location-Enabling Data ](https://www.esri.com/training/catalog/5d93abcfea17287deea89a7c/location-enabling-data/)(1 hr 15 min)  
  
-### **November 29**
+### **November 29, 2021**
 
 * Completed [ESRI Training Convert a list of historic places on a map - using geocoding web course](https://learn.arcgis.com/en/projects/convert-a-list-of-historic-places-into-a-map/arcgis-pro/) (45 min)
 * Started [ESRI Mapping Addresses and Places Web Course](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C5db86f75e5aa0452315ddfa6-21384%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C5db86f75e5aa0452315ddfa6-21384%21VersionId%7C0&tracking=True&forceReview=False) 
+
+### **November 30, 2021**
+* Revised client meeting presentation (1 hour)
+* Class - Went over part of Special Works Project 6 - Shark encounters and joins (1.5 hrs)
+* Met with Shannon to ask about the issue of using the Fill tool on the mosaicked DEM raster for the Watershed Delineation project (1.5 hrs)
+* Continued to revised client meeting presentation and practice (1 hour)  
+* Ran Fill tool on individual DEM rasters (10 mile area) for Watershed Delineation Special Works Project. I then mosaicked them, but the Flow Direction and Flow Accumulation tools did not turn out correctly.  Wrote an email to Grace asking how she completed this part.  She only used the main Napa DEM.  (1 hour)
+
+## **Week 14**
+
+### *December 1, 2021## 
+
+* Reviewed client meeting presentation (1 hour)
+* Had client meeting with Lindsey! (40 minutes)
