@@ -342,7 +342,8 @@ To do:
 
 * Reviewed client meeting presentation (1 hour)
 * Had client meeting with Lindsey! (40 minutes)
-
+* Watched videos, sent emails, searched the internet, tried different scenarios and tools to figure out why the Fill, Flow Dir and Watershed tool would not work correctly with my mosaicked DEM layer used to find alternative pump stations for the Watershed Delineation Special Works project.  I FINALLY figured it out.  I was using a pixel type of 32 bit signed.  The layer was actually 32 bit float. I changed the re made a mosaicked layer with 32 bit float...AND ALL OF THE TOOLS WORKED!!!!  (2 hours)
+  
 ## **December 2, 2021**
 
 *Class - Grace live GIS demonstration - Geocoding (1 hour)
