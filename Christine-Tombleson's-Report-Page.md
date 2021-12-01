@@ -333,7 +333,7 @@ To do:
 
 ### **November 30, 2021**
 * Revised client meeting presentation (1 hour)
-* Class - Went over part of Special Works Project 6 - Shark encounters and joins (1.5 hrs)
+* Class - Went over part of [Special Works Project 6 - Table Queries and Joins](https://github.com/cga-wm/advgis-echo/tree/main/special_works/p6)(1.5 hrs)
 * Met with Shannon to ask about the issue of using the Fill tool on the mosaicked DEM raster for the Watershed Delineation project (1.5 hrs)
 * Continued to revised client meeting presentation and practice (1 hour)  
 * Ran Fill tool on individual DEM rasters (10 mile area) for Watershed Delineation Special Works Project. I then mosaicked them, but the Flow Direction and Flow Accumulation tools did not turn out correctly.  Wrote an email to Grace asking how she completed this part.  She only used the main Napa DEM.  (1 hour)
