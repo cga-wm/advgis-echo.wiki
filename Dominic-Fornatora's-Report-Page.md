@@ -80,3 +80,6 @@ This week I:
 
 ## Week 13
 * Worked on some Notebooks and tutorials
+
+## Week 14
+* Discussed and worked on special works 6 in class on Tuesday (1.5 hrs)
