@@ -288,8 +288,26 @@ __Thursday, 11/18 (80 min)__
 
 ## Week 13
 
+__Tuesday, 11/23 (80 min)__
+
+-There was optional class due to Thanksgiving break. 
+
+-Those who went to class reviewed Special Works 5.
+
+__Thursday, 11/25__
+
+-No class, Thanksgiving Break
+
+## Week 14
+
 __Tuesday, 11/30 (80 min)__
 
 -My consultancy group met before class for 80 minutes to work on our novel dataset. We completed our data creation and spatial analysis, but we still need to export our data.
 
 -In class we worked on Special Works 6 and discussed what the final exam would look like.
+
+__Thursday, 12/2 (80 min)__
+
+-One of the graduate students gave a presentation.
+
+-The rest of the class my consultancy completed our novel dataset and our Special Works.
