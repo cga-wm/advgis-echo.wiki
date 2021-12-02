@@ -51,8 +51,8 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Tuesday - optional class
 * Thursday - Thanksgiving!
 ## Week 14 - 11/30-12/5
-* Tuesday - I watched the youtube video provided for special works 6, then during class we began searching for the data, downloading the correct data, and starting geoprocessing (XY point to feature, joins)
-* Thursday - We listened to the presentation then recorded our podcast with the remaining time.
+* Tuesday - I watched the YouTube video provided for special works 6, then during class we began searching for the data, downloading the correct data, and starting geoprocessing (XY point to feature, joins)
+* Thursday - We listened to the presentation given by Grace about special works 4 (geocoding). Then Shannon taught us about credits and enriched layers.
 ## Week 15 - 12/5-12/10
 * Tuesday - 
 * Thursday - LDOC
