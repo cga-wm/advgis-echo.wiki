@@ -308,6 +308,6 @@ __Tuesday, 11/30 (80 min)__
 
 __Thursday, 12/2 (80 min)__
 
--One of the graduate students gave a presentation.
+-One of the graduate students walked through how to complete Special Works 4 to the beginner, intermediate, and advanced levels.
 
 -The rest of the class my consultancy completed our novel dataset and our Special Works.
