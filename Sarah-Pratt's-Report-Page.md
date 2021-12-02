@@ -1,5 +1,23 @@
 ***
 
+## Week 15
+> I used the last week to finish the checklist and work on finalizing the Special Works project...
+
+###  Master Checklist
+I just need to finish some of the Notebooks:
+- [ ] More Python Fundamentals
+- [ ] Files and Folders
+- [ ] Working With Data
+- [ ] The File Geodatabase
+- [ ] Geoprocessing with the ArcGIS API
+- [ ] Geoprocessing with arcpy
+- [ ] RevealJS Presentations Notebook
+
+### Special Works
+We added our Special Works to our website!
+
+***
+
 ## Week 14
 > I used the fourteenth week to finish more notebooks...
 
@@ -207,7 +225,7 @@ Our next steps:
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
 
-![40%](https://progress-bar.dev/75)
+![40%](https://progress-bar.dev/80)
 
 I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes.
 
