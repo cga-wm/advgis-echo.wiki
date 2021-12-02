@@ -311,3 +311,10 @@ __Thursday, 12/2 (80 min)__
 -One of the graduate students walked through how to complete Special Works 4 to the beginner, intermediate, and advanced levels.
 
 -The rest of the class my consultancy completed our novel dataset and our Special Works.
+
+## Week 15
+
+__Tuesday, 11/7 (80 min)__
+
+-We walked through Special Works 7 and using GIS notebooks.
+
