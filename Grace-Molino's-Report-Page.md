@@ -176,5 +176,6 @@
 0.5 hours
 * posted my weekly discussion [post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/134).
 
-2 hours
+3 hours
 * prepared for special works in-class demo.
+* gave in-class demo.
