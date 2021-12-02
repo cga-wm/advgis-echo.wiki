@@ -173,4 +173,8 @@
 
 # Week 14: November 29-December 3
 
+0.5 hours
 * posted my weekly discussion [post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/134).
+
+2 hours
+* prepared for special works in-class demo.
