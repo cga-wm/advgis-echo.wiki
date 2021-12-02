@@ -117,3 +117,5 @@ This week I was unable to do much work out of class time so I will highlight wha
 ### Monday
 * Went through and read, listened, and responded to the discussion board posts from the past week (20 mins)
 * Updated our ethics section of the consultancy website to reflect more specific examples for our reproducibility project (30 mins)
+### Tuesday
+* Went through special works 6 in class (80 mins)
