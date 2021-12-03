@@ -74,6 +74,7 @@ This week we only had one class because of the thanksgiving holiday! It was a zo
 ***
 
 ### Week 14 (11/30, 12/2)
+This week I didn't do any work outside of class for this class! Our consultancy finished all of the work we needed to do prior to the break, so now all that is left to complete is the weekly reports and tutorials (if wanted). If i have time next week I may complete another tutorial, but as of now I have to much else on my plate to take the hour out of my day for that- tbd.
 
 ***
 
