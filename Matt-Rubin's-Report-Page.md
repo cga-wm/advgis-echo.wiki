@@ -109,3 +109,13 @@ Week 3 was spent beginning work on various projects that should continue through
 * Completed Method of the Week regarding the Find Centroids tool.
 * Completed tutorial for Getting Started with Python in ArcGIS Pro.
 * Spent roughly 45 minutes on above tasks.
+
+## Week 14 Report
+* Responded to one post and reacted to others on the weekly questions page.
+* Reviewed Special Works Project 6 in class.
+* Listened to a student podcast on geofencing and shared a discussion.
+* Completed The File Geodatabase and Geoprocessing with the ArcGIS API notebooks.
+* Finished Explore earthquakes in an underground local scene tutorial.
+* Completed Map hurricane storm surges tutorial.
+* Took Swem selfie and posted a discussion.
+* Spent roughly three hours on above tasks.
