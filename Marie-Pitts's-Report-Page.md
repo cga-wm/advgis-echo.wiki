@@ -6,7 +6,7 @@ Total:
 
 -   0.5 hrs - Discussion posts, comments, reactions
 -   0.75 hrs - Performance Accomplishments updates
--   4.75 hrs - SW6: Joining initial weather data and struggling with how to join missing weather data.
+-   5.25 hrs - SW6: Joining initial weather data and struggling with how to join missing weather data.
 -   X hrs - SW6: 
 
 
