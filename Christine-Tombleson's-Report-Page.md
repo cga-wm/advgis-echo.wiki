@@ -346,7 +346,8 @@ To do:
   
 ### **December 2, 2021**
 
-*Class - Grace live GIS demonstration - Geocoding (1 hour)
+* Practiced doing watershed delineation special works from scratch for presentation (2 hours)  
+* Class - Grace live GIS demonstration - Geocoding (1 hour)
 
 ### **December 4, 2021**
  * Watched [ArcPy: An Introduction](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C60109e2a8106ed0454f90b54-108342%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C60109e2a8106ed0454f90b54-108342%21VersionId%7C1&tracking=True&forceReview=False) (40 min)
