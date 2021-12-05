@@ -247,7 +247,7 @@ To do:
 ### **November 15, 2021**
 * Reclassified the Geology rasters to identify the Two Medicine Formation geology data.  Unfortunately, text and symbology in the raster caused data holes in the geology formation. I spent a great deal of time on trying to figure out how to reclassify a selection of raster cells, but have not yet figured it out.
 * Searched for and downloaded the national elevation datasets for the study area and the 2000 Road Tiger Line Data (5 hours)
-* Updated Consultancy website blog and weekly write-up in Github    
+* Updated [Consultancy website](http://geolyticsolutions.weebly.com/) blog and weekly write-up in Github    
 
 ## **Week 12**
 ### **November 16, 2021**
@@ -342,6 +342,7 @@ To do:
 
 * Reviewed client meeting presentation (1 hour)
 * Had client meeting with Lindsey! (40 minutes)
+* Updated my client weekly log on my [Geolytics Solutions consultancy website](http://geolyticsolutions.weebly.com/) (5 min)
 * Watched videos, sent emails, searched the internet, tried different scenarios and tools to figure out why the Fill, Flow Dir and Watershed tools would not work correctly with my mosaicked DEM layer used to find alternative pump stations for the Watershed Delineation Special Works project.  I FINALLY figured it out.  I was using a pixel type of 32 bit signed.  The layer was actually 32 bit float. I changed the re made a mosaicked layer with 32 bit float...AND ALL OF THE TOOLS WORKED!!!!  (2 hours)
   
 ### **December 2, 2021**
