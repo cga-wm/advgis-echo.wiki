@@ -344,10 +344,10 @@ To do:
 * Had client meeting with Lindsey! (40 minutes)
 * Watched videos, sent emails, searched the internet, tried different scenarios and tools to figure out why the Fill, Flow Dir and Watershed tools would not work correctly with my mosaicked DEM layer used to find alternative pump stations for the Watershed Delineation Special Works project.  I FINALLY figured it out.  I was using a pixel type of 32 bit signed.  The layer was actually 32 bit float. I changed the re made a mosaicked layer with 32 bit float...AND ALL OF THE TOOLS WORKED!!!!  (2 hours)
   
-## **December 2, 2021**
+# **December 2, 2021**
 
 *Class - Grace live GIS demonstration - Geocoding (1 hour)
 
-## **December 4, 2021**
+# **December 4, 2021**
  * Watched [ArcPy: An Introduction](https://www.esri.com/training/Engine/defaultui/player/modern.html?configuration=ReturnUrl%7C&preventRightClick=False&cc=en-US&ieCompatibilityMode=none&cache=20.1.10.206&playerConfUrl=%2Ftraining%2FEngine%2FPlayerConfiguration.aspx&registration=InstanceId%7C0%21LearningObjectId%7C60109e2a8106ed0454f90b54-108342%21UserId%7Cchristine_ccrm&package=LearningObjectId%7C60109e2a8106ed0454f90b54-108342%21VersionId%7C1&tracking=True&forceReview=False) (40 min)
 
