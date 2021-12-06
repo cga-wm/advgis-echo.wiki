@@ -119,3 +119,8 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Updated our ethics section of the consultancy website to reflect more specific examples for our reproducibility project (30 mins)
 ### Tuesday
 * Went through special works 6 in class (80 mins)
+### Thursday
+* Watched the tutorials for certificate student Grace, which was super easy and I thought she looked like a pro/made special works 4 look super easy so props to her! (70 mins)
+* Our consultancy recorded our data collection video and uploaded it to our website [here](https://sites.google.com/email.wm.edu/crunchconsulting/data-collection) (20 mins)
+### Sunday
+* Walked around campus, uploaded our coordinates, created novel dataset, worked together to create the github post/post on consultancy page (2.5 hrs)
