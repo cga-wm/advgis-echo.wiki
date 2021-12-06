@@ -355,3 +355,6 @@ To do:
 
 ## **Week 15**
  
+### **December 6, 2021**
+ * Watched [AdvGIS Geocoding Video Part 7](https://www.youtube.com/watch?v=CaTR3Fnjxnw&list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1&index=7) (30 min)
+   
