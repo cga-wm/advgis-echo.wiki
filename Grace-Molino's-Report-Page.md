@@ -179,3 +179,9 @@
 3 hours
 * prepared for special works in-class demo.
 * gave in-class demo.
+
+# Week 15: December 6-10
+
+0.5 hours
+* post [weekly discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/148) and react to other posts.
+
