@@ -55,4 +55,4 @@ This week we did class on zoom - we talked about special works #1 on Tuesday, an
 * Thursday - We listened to the presentation given by Grace about special works 4 (geocoding). Then Shannon taught us about credits and enriched layers.
 ## Week 15 - 12/5-12/10
 * Tuesday - 
-* Thursday - LDOC
+* Thursday - Marie & Christine gave their final presentations
