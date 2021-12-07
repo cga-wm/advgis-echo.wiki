@@ -46,5 +46,7 @@ This week my consultancy met with CGA Fellow, Maddy, for our client meeting.
 This week we had Thanksgiving break, but I was able to work on some Notebooks!
 
 # Week 14 - end 12/3
+This week my consultancy filmed our data collection video and I worked through my notebooks and tutorials for the master checklist!
 
 # Week 15 - end 12/10
+This week my consultancy completed our novel dataset and our special works!
