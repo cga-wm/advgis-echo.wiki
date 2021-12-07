@@ -357,4 +357,6 @@ To do:
  
 ### **December 6, 2021**
  * Watched [AdvGIS Geocoding Video Part 7](https://www.youtube.com/watch?v=CaTR3Fnjxnw&list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1&index=7) (30 min)
+ * Watched [AdvGIS Geocoding Video Part 8](https://www.youtube.com/watch?v=bjTYq_lUCTM&list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1&index=8) (30 min)
+ * Formatted my excel file for geocoding and ran the ArcGISonline Geocoder. I saved the map and will create an official map tomorrow.     
    
