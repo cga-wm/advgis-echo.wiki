@@ -1,14 +1,24 @@
 # A Log of Weekly Activities  
 
-### Last Weeks 13/14 | Dec 11
+### Week 14 | Dec 11
 
 Total:
 
 -   0.5 hrs - Discussion posts, comments, reactions
--   0.75 hrs - Performance Accomplishments updates
--   5.25 hrs - SW6: Joining initial weather data and struggling with how to join missing weather data.
 -   2.25 hrs - SW6: Meeting with Dr. White about project plan.
 -   X hrs - SW6: 
+-   X hrs - Performance Accomplishments updates
+
+
+<br/>
+
+### Week 13 | Dec 4
+
+Total: 6.5 hrs
+
+-   0.5 hrs - Discussion posts, comments, reactions
+-   0.75 hrs - Performance Accomplishments updates
+-   5.25 hrs - SW6: Joining initial weather data and struggling with how to join missing weather data.
 
 
 <br/>
