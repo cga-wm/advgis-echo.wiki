@@ -1,5 +1,9 @@
 # Log of Weekly Activities
 
+## Week 15
+* Class (2 hours and 40 minutes)
+* Group Work -- Special Works (1 hour)
+
 ## Week 14
 * Class (2 hours and 40 minutes)
 * Group Work -- Complete and post novel dataset (2 hours)
