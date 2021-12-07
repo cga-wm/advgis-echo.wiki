@@ -185,3 +185,12 @@
 0.5 hours
 * post [weekly discussion post](https://github.com/orgs/cga-wm/teams/echo-squad/discussions/148) and react to other posts.
 
+3 hours
+* reviewed Progress Report before it was due for Final Meeting.
+
+0.5 hours
+* Updated Master Checklist to reflect tasks completed this semester.
+
+1 hour
+* updated the metadata for several new files added the AGOL.
+
