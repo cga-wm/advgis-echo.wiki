@@ -316,7 +316,7 @@ __Thursday, 12/2 (80 min)__
 
 __Tuesday, 11/7 (80 min)__
 
--We walked through Special Works 7 and using GIS notebooks.
+-We worked on our Special Works as a consultancy. The two methods we are attempting to complete the Special Works are by model builder and by using Python.
 
 -Over the weekend and before class I completed 2 [Learn ArcGIS Online Tutorials](https://learn-arcgis-learngis.hub.arcgis.com/) as part of my Master Checklist. It took about 2 and a half hours.
 
