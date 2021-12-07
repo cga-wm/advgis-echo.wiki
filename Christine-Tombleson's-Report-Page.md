@@ -360,3 +360,8 @@ To do:
  * Watched [AdvGIS Geocoding Video Part 8](https://www.youtube.com/watch?v=bjTYq_lUCTM&list=PLbIkNQKCuzMOSgHamvzS0KaEGaJ3goke1&index=8) (30 min)
  * Formatted my excel file for geocoding and ran the ArcGISonline Geocoder. I saved the map and will create an official map tomorrow.     
    
+### **December 7, 2021**
+ * Drove an hour round trip, bridge open, but class cancelled.
+ * Created Novel Dataset, created [GeoJSON file of dataset](https://wm1693.app.box.com/s/4zagqu38glqfrp34xze7e239o4ygl62t) (2 hours) 
+ * Shared Novel Dataset in [ArcGIS Pro project](https://www.arcgis.com/home/item.html?id=438137dde2634bf0a1dcac337f44a1cd) with description and metadata 
+   on my consultancy website [Novel Dataset](http://geolyticsolutions.weebly.com/novel-dataset.html) webpage   
