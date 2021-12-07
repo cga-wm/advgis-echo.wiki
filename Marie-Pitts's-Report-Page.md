@@ -7,6 +7,7 @@ Total:
 -   0.5 hrs - Discussion posts, comments, reactions
 -   0.75 hrs - Performance Accomplishments updates
 -   5.25 hrs - SW6: Joining initial weather data and struggling with how to join missing weather data.
+-   2.25 hrs - SW6: Meeting with Dr. White about project plan.
 -   X hrs - SW6: 
 
 
