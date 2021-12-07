@@ -365,4 +365,5 @@ To do:
  * Created Novel Dataset, created [GeoJSON file of dataset](https://wm1693.app.box.com/s/4zagqu38glqfrp34xze7e239o4ygl62t) (2 hours) 
  * Shared Novel Dataset in [ArcGIS Pro project](https://www.arcgis.com/home/item.html?id=438137dde2634bf0a1dcac337f44a1cd) with description and metadata 
    on my consultancy website [Novel Dataset](http://geolyticsolutions.weebly.com/novel-dataset.html) webpage (3 hours)    
- * Update [My Master Checklist](https://github.com/cga-wm/advgis-echo/issues/16) (15 minutes)   
+ * Update [My Master Checklist](https://github.com/cga-wm/advgis-echo/issues/16) (15 minutes) 
+ * [Completed Solutions 1 & 2 of Geoprocessing Special Works Project 4](http://geolyticsolutions.weebly.com/uploads/5/6/7/4/56745131/geocoding_instructions.pdf) and posted on [my consultancy website](http://geolyticsolutions.weebly.com/special-works-project-solutions.html) (3 hours)  
