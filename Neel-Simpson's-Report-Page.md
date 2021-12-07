@@ -30,3 +30,5 @@ This week also provided some time to reflect on our project and our client meeti
 
 Time really flies! I can't believe this is my second to last weekly report for advanced gis. I'm reflecting on what I've learned and what I would like to know more about. This past week, we focused on our data collection report and I worked on some more tutorials. I am very interested in remote sensing, so I followed a few tutorials for arc online that I found interesting and informative
 ### Week 15 (06 December- 10 December)
+
+I can't believe it is our last week of classes. I'm not sure how I feel about this course. While I did get some valuable skills like working in a consultancy and problem solving in GIS, I really don't feel like I gained many tangible and directly applicable GIS skills. I think the notebooks were by far the most informative aspects of the class, and felt like what I was expecting to sign up for. I'm glad that I'll have them as a resource in the future, but wish there had been more emphasis on the theory and practice of GIS analytics and programming. 
