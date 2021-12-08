@@ -124,3 +124,8 @@ This week I was unable to do much work out of class time so I will highlight wha
 * Our consultancy recorded our data collection video and uploaded it to our website [here](https://sites.google.com/email.wm.edu/crunchconsulting/data-collection) (20 mins)
 ### Sunday
 * Walked around campus, uploaded our coordinates, created novel dataset, worked together to create the github post/post on consultancy page (2.5 hrs)
+# Week 15
+### Tuesday
+* During consultancy time in class, we finished special works 6 to the intermediate level. We only had the time to solve it one way but we were able to start writing up our methodologies and conclusions to our website. (80 mins)
+### Wednesday
+* Updated the sharing parameters for things on the checklist such as the notebooks and tutorials, edited our website a bit to make sure everything was in order (1 hr). I am excited and feel accomplished as the checklist gets to a close!
