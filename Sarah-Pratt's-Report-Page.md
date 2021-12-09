@@ -225,7 +225,7 @@ Our next steps:
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
 
-![40%](https://progress-bar.dev/98)
+![40%](https://progress-bar.dev/100)
 
 I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes.
 
