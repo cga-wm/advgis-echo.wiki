@@ -5,13 +5,13 @@
 
 ###  Master Checklist
 I just need to finish some of the Notebooks:
-- [ ] More Python Fundamentals
-- [ ] Files and Folders
-- [ ] Working With Data
-- [ ] The File Geodatabase
-- [ ] Geoprocessing with the ArcGIS API
-- [ ] Geoprocessing with arcpy
-- [ ] RevealJS Presentations Notebook
+- [X] More Python Fundamentals
+- [X] Files and Folders
+- [X] Working With Data
+- [X] The File Geodatabase
+- [X] Geoprocessing with the ArcGIS API
+- [X] Geoprocessing with arcpy
+- [X] RevealJS Presentations Notebook
 
 ### Special Works
 We added our Special Works to our website!
@@ -131,7 +131,7 @@ Unfortunately we didn't have Thursday of this week to devote to Consultancy work
 
 We decided on Special Works 3: https://github.com/cga-wm/advgis-echo/tree/main/special_works/p3
    - [X] Find Data
-   - [ ] Clip the Raster
+   - [X] Clip the Raster
 
 ### Paper
 
@@ -202,20 +202,20 @@ Our next steps:
 * Finish these tasks by Week 6
 
 - [X] Listen to [Geoethics Lecture](https://cga-wm.github.io/course/adv-gis/lectures/geoethics/#/what-are-geoethics)
-- [ ] Complete 2 additional tutorials
-- [ ] Complete 3 notebooks
+- [X] Complete 2 additional tutorials
+- [X] Complete 3 notebooks
 
 * Finish these tasks by Week 6
 
 - [X] Read about [Metadata](https://cga-wm.github.io/course/intro/chapter-3-data.html#metadata)
-- [ ] Complete 2 additional tutorials
-- [ ] Complete 3 notebooks
+- [X] Complete 2 additional tutorials
+- [X] Complete 3 notebooks
 
 * Finish these tasks by Week 6
 
 - [X] Listen to a [VerySpatial Podcast](https://veryspatial.com/)
-- [ ] Complete 2 additional tutorials
-- [ ] Complete 3 notebooks
+- [X] Complete 2 additional tutorials
+- [X] Complete 3 notebooks
 
 ***
 
@@ -225,7 +225,7 @@ Our next steps:
 - [x] Created an account
 - [x] Made my own [Master Checklist](https://github.com/cga-wm/advgis-echo/issues/22) and started checking things off
 
-![40%](https://progress-bar.dev/92)
+![40%](https://progress-bar.dev/98)
 
 I have never taken a class that uses a checklist so I am _very_ excited to track my progress. I will update the progress bar above to reflect my grade as it changes.
 
