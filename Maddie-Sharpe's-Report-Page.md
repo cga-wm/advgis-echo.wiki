@@ -2,7 +2,8 @@
 
 ## Week 15
 * Class (2 hours and 40 minutes)
-* Group Work -- Special Works (1 hour)
+* Group Work -- Special Works (3 hour)
+* Tutorials (3 hours)
 
 ## Week 14
 * Class (2 hours and 40 minutes)
