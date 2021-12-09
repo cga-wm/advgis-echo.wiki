@@ -7,7 +7,7 @@ Total: 10.75 hrs
 -   0.5 hrs - Discussion posts, comments, reactions
 -   2.25 hrs - SW6: Meeting with Dr. White about project plan.
 -   5.0 hrs - SW6: Finishing up intermediate and advanced workflows (Suitability Modeler)
--   3.0 hrs - SW6: Practicing presentation
+-   3.0 hrs - SW6: Editing presentation notes and practicing
 
 
 <br/>
