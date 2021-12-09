@@ -129,5 +129,6 @@ This week I was unable to do much work out of class time so I will highlight wha
 * During consultancy time in class, we finished special works 6 to the intermediate level. We only had the time to solve it one way but we were able to start writing up our methodologies and conclusions to our website. (80 mins)
 ### Wednesday
 * Updated the sharing parameters for things on the checklist such as the notebooks and tutorials, edited our website a bit to make sure everything was in order (1 hr). I am excited and feel accomplished as the checklist gets to a close!
+* Finished up the special works write up and posted to github and rechecked the website (1.5 hrs)
 ### Thursday
 * Watched the tutorials of the special works projects by the certificate students to round out class! I had a great time and am really glad.I took this class, it was my favorite course this semester. (80 mins)
