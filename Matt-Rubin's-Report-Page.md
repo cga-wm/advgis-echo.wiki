@@ -119,3 +119,13 @@ Week 3 was spent beginning work on various projects that should continue through
 * Completed Map hurricane storm surges tutorial.
 * Took Swem selfie and posted a discussion.
 * Spent roughly three hours on above tasks.
+
+## Week 15 Report
+* Reacted to posts on the weekly questions page.
+* Finished Geoprocessing with arcpy notebook.
+* Reviewed Special Works Project 7 in class.
+* Completed Create a scene tutorial.
+* Signed up for CGA listserve.
+* Filled out course evaluation.
+* Listened to graduate student final presentations.
+* Spent roughly two hours on above tasks.
