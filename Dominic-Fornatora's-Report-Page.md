@@ -83,3 +83,8 @@ This week I:
 
 ## Week 14
 * Discussed and worked on special works 6 in class on Tuesday (1.5 hrs)
+
+## Week 15
+Last week of class!
+On Tuesday, we had time to work on consultancy work or other work for class.
+On Thursday, we listened to Marie and Christine share their solutions for their Special Works.
