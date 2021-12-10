@@ -74,8 +74,9 @@ This week we only had one class because of the thanksgiving holiday! It was a zo
 ***
 
 ### Week 14 (11/30, 12/2)
-This week I didn't do any work outside of class for this class! Our consultancy finished all of the work we needed to do prior to the break, so now all that is left to complete is the weekly reports and tutorials (if wanted). If i have time next week I may complete another tutorial, but as of now I have to much else on my plate to take the hour out of my day for that- tbd.
+This week I didn't do any work outside of class for this class! Our consultancy finished all of the work we needed to do prior to the break, so now all that is left to complete is the weekly reports and tutorials (if wanted). If i have time next week I may complete another tutorial, but as of now I have to much else on my plate to take the hour out of my day for that- tbd. I ended up completing another short tutorial over the weekend to give me a little buffer room in my grade.
 
 ***
 
 ### Week 15 (12/7, 12/9)
+Last week of classes!!!! This week I also didn't do any work for this class. I listened to the final certificate student presentation and learned more about the special works projects that I didn't complete. Also, I filled out my course evaluation (for the right professor this time). I really enjoyed the format of this class and the work at your own pace set up. It never felt overwhelming or like I didn't have the resources to get things done. 
